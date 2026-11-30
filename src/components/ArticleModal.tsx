@@ -77,6 +77,45 @@ export function ArticleModal({ article, onClose, onOpenBooking }: ArticleModalPr
         );
       }
 
+      // Tabla markdown: | a | b | con fila separadora |---|
+      if (trimmed.startsWith('|') && trimmed.endsWith('|')) {
+        const rows = trimmed
+          .split('\n')
+          .map((line) => line.trim())
+          .filter((line) => line.startsWith('|') && line.endsWith('|'))
+          .filter((line) => !/^\|[\s:\-|]+\|$/.test(line))
+          .map((line) => line.slice(1, -1).split('|').map((cell) => cell.trim()));
+        if (rows.length >= 2) {
+          const [head, ...body] = rows;
+          return (
+            <div key={index} className="my-6 overflow-x-auto">
+              <table className="w-full text-left border-collapse text-[15px]">
+                <thead>
+                  <tr>
+                    {head.map((cell, i) => (
+                      <th key={i} className="border-b-2 border-stone-300 bg-stone-100 px-3 py-2 font-serif font-semibold text-stone-900">
+                        {cell}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {body.map((row, ri) => (
+                    <tr key={ri} className="odd:bg-white even:bg-stone-50">
+                      {row.map((cell, ci) => (
+                        <td key={ci} className="border-b border-stone-200 px-3 py-2 text-stone-800">
+                          {cell}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          );
+        }
+      }
+
       return (
         <p
           key={index}

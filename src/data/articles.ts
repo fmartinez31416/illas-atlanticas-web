@@ -75,6 +75,74 @@ Después de comer, los 230 m² del ático, la chimenea y la terraza frente al pu
   },
 
   {
+    id: '22',
+    slug: 'centolla-temporada-ria-arousa',
+    category: 'Tratado de Producto & Lonja',
+    title: 'Centolla: temporada, tiempos de cocción y compra en Ribeira',
+    excerpt: 'La centolla es el rey del invierno en la ría de Arousa: temporada, tabla de tiempos de cocción y dónde comprarla fresca en Ribeira.',
+    readTime: '5 min de lectura',
+    date: 'Diciembre 2026',
+    author: 'Cuaderno Atlántico',
+    tags: ['Centolla', 'Marisco', 'Invierno', 'Ría de Arousa'],
+    featured: false,
+    cover: 'https://illasatlanticasatico.es/fotos/cocina_centollas_08.jpg',
+    content: `# Centolla de la ría de Arousa: temporada y dónde comprarla
+
+La centolla es el rey del invierno en la ría de Arousa. Con el agua fría, la carne se aprieta, el caparazón se llena y la pieza llega a la mesa en su mejor momento. Este año la temporada ya está en marcha: la veda se levantó el **lunes 9 de noviembre de 2026** en la zona A del litoral gallego —la que va desde la desembocadura del Miño hasta cabo Corrubedo y abarca Aguiño y toda la ría de Arousa—, confirmado por la Consellería do Mar y publicado en el DOG.
+
+A diez minutos a pie de la lonja y con la Plaza de Abastos de Ribeira a un paso en coche, el ático de Illas Atlánticas está en el sitio exacto para comprarla fresca, cocerla bien y comerla sin prisa.
+
+![Centollas recién capturadas en Aguiño](/fotos/centollas_frescas_aguino.jpg)
+
+## La temporada: de noviembre a la primavera
+
+La centolla gallega descansa en veda durante los meses cálidos y vuelve a autorizarse en otoño, cuando el frío del Atlántico ya ha hecho su trabajo. Los meses de **noviembre a marzo** concentran las mejores piezas: más llenas, más firmes y con más sabor. No es solo cuestión de calendario: el estado del mar y las capturas de cada jornada deciden la oferta real de cada día.
+
+Una buena pieza se reconoce por el peso y por la firmeza: al cogerla debe notarse densa, con el vientre prieto y sin sensación de agua. El tamaño no lo es todo: una pieza mediana y maciza supera casi siempre a una grande y hueca.
+
+## Centolla y centollo: no son lo mismo
+
+![Centollo y centolla: la diferencia está en la tapa del abdomen](/laminas/centolla-centollo.webp)
+
+Centolla y centollo son la misma especie (*Maja squinado*), pero el sexo cambia el plato. La **centolla es la hembra**: tapa abdominal ancha y redondeada, patas más finas, y en temporada viene cargada de **coral** —las huevas que al cocer se vuelven naranjas y que muchos consideran el mejor bocado—. Su carne es más suave, más jugosa y con sabor intenso a mar. El **centollo es el macho**: tapa estrecha, alargada y puntiaguda, patas y pinzas más grandes y robustas. No tiene coral, pero su carne es más firme, más fibrosa y de sabor fino; la mejor, en las pinzas.
+
+Distinguirlos en la plaza es fácil: se les da la vuelta y se mira la tapa del vientre. Estrecha y puntiaguda, centollo; ancha y redondeada, centolla. Los placeros de Ribeira los separan sin problema: basta preguntar si conviene coral o carne.
+
+## Dónde comprarla: la Plaza de Abastos de Ribeira
+
+Un apunte importante: la lonja de Aguiño subasta para profesionales y **no vende al público**. El sitio correcto para comprar centolla fresca es la **Plaza de Abastos de Ribeira** (Avenida do Malecón, 39), en el frente marítimo de Santa Uxía, a unos diez minutos en coche del ático. Son más de veinte puestos de pescado y marisco, con género de la ría y plaza de día, y en la planta superior hay una terraza con vistas al puerto.
+
+Conviene ir sin prisa y preguntar: los placeros saben qué entró por la mañana, qué pieza conviene según los comensales y cómo está cotizando la centolla ese día. El precio se mueve a diario con la subasta —tamaño, calidad y capturas mandan—, así que la mejor referencia siempre la da el puesto, no una cifra fija aprendida de antemano.
+
+## Cómo cocerla en el ático
+
+La regla de oro depende de si la pieza está viva o muerta:
+
+1. **Viva**: se introduce en agua **fría** ya con la sal, se enciende el fuego y el tiempo se cuenta desde que rompe a hervir. Así se evita el shock térmico y que suelte las patas.
+2. **Muerta**: se espera a que el agua hierva, se introduce la pieza y el tiempo se cuenta desde que vuelve a hervir.
+
+En ambos casos se cuece **con las patas hacia arriba** —el caparazón abajo—, para que los jugos y el coral se queden dentro y no se pierda ni una gota del caldo. Agua de mar o unos 60-70 g de sal por litro. Estos son los tiempos, contados siempre desde que el agua hierve:
+
+| Peso de la pieza | Tiempo de cocción (desde que hierve) |
+| --- | --- |
+| Menos de 1 kg | 15-17 minutos |
+| De 1 a 1,25 kg | 18-20 minutos |
+| De 1,25 a 1,5 kg | 23-25 minutos |
+| Más de 1,5 kg | 27-29 minutos |
+
+Después se saca y se deja reposar patas arriba antes de abrir. En la cocina del ático —grande, equipada y con vistas a la ría— hay sitio de sobra para la olla, la bandeja y un par de copas mientras el agua hierve.
+
+## Cómo comerla
+
+Con las manos, un martillo pequeño o una pinza de marisco, y todo el tiempo del mundo. El orden clásico empieza por las patas —la carne se saca en piezas largas y dulces—, sigue por las articulaciones y termina en el centro: en la centolla espera el coral, que se come con una cuchara o mojando pan. Un albariño de la casa, frío, acompaña mejor que cualquier otra cosa; en la ría de Arousa lo de «albariño y centolla» no es un lema, es una costumbre con siglos.
+
+## El plan de día perfecto
+
+La ruta completa desde el ático cabe en una mañana tranquila: plaza de Abastos de Ribeira para elegir la pieza, vuelta por la carretera de la costa con la ría a un lado, cocción sin prisa en casa y mesa puesta frente al agua. Si el día acompaña, la sobremesa se alarga hasta que el sol cae detrás de Sálvora.
+
+La centolla de invierno es una de las razones por las que Aguiño, en los meses fríos, se disfruta más que en verano. Y en casa, con la ría delante, el plan se redondea solo.`,
+  },
+  {
     id: '20',
     slug: 'corrubedo-en-invierno',
     cover: 'https://illasatlanticasatico.es/laminas/corrubedo-invierno_v.webp',
