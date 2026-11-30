@@ -44,6 +44,8 @@ AddDefaultCharset utf-8
 
   # Rutas internas /paginas/... (nunca públicas; Google llegó a rastrearlas por el
   # prerender antiguo) -> consolidan a su URL canónica.
+  # THE_REQUEST: solo peticiones REALES del cliente, no los rewrites internos de la regla 3.
+  RewriteCond %{THE_REQUEST} \s/+paginas/(\S+)
   RewriteRule ^paginas/(.+?)/?$ /$1 [R=301,L]
 
   # Artículos: solo existe la versión ES (contenido único, canonical ES);
