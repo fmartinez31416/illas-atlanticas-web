@@ -10,3 +10,5 @@ node_modules/
 build/
 dist/
 coverage/
+scripts/preflight_web.py
+soporte_hostinger_28nov.md
