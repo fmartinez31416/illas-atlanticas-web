@@ -42,6 +42,10 @@ AddDefaultCharset utf-8
   RewriteRule ^es/?$ / [R=301,L]
   RewriteRule ^es/(.+?)/?$ /$1 [R=301,L]
 
+  # Rutas internas /paginas/... (nunca públicas; Google llegó a rastrearlas por el
+  # prerender antiguo) -> consolidan a su URL canónica.
+  RewriteRule ^paginas/(.+?)/?$ /$1 [R=301,L]
+
   # Artículos: solo existe la versión ES (contenido único, canonical ES);
   # las rutas /en/ y /gl/ de la bitácora consolidan en / (301).
   RewriteRule ^(en|gl)/bitacora/(.+?)/?$ /bitacora/$2 [R=301,L]

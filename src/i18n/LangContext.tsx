@@ -80,7 +80,7 @@ export const VIEW_META: Record<Lang, Record<string, { title: string; description
     },
     lonja: {
       title: 'LonjaLens · Guía de la lonja y el marisco de Aguiño',
-      description: 'Guía de la lonja de Aguiño a 350 metros del ático: horarios de subasta, percebes de la ría, especies de temporada y dónde comprar marisco fresco de las Rías Baixas.',
+      description: 'Guía de la lonja de Aguiño, a 350 metros del ático: horarios de subasta, percebes de la ría, especies de temporada y marisco fresco.',
     },
     bitacora: {
       title: 'Cuaderno de Bitácora · Crónicas del Atlántico desde Aguiño',
@@ -108,10 +108,10 @@ export const VIEW_META: Record<Lang, Record<string, { title: string; description
     },
     club: {
       title: 'Club de Huéspedes · Illas Atlánticas Ático',
-      description: 'Únete gratis al Club de Huéspedes: 5 % de descuento en tu primera reserva directa y 10 % en crédito por cada amigo que traigas. Sin cuotas y con condiciones claras.',
+      description: 'Únete gratis al Club de Huéspedes: 5 % de descuento en tu primera reserva directa y 10 % en crédito por cada amigo que traigas.',
     },
     planificador: {
-      title: 'Qué hacer en Aguiño y Ribeira: plan a tu medida · Illas Atlánticas Ático',
+      title: 'Qué hacer en Aguiño y Ribeira: plan a tu medida',
       description: 'Qué hacer en Aguiño y Ribeira (Rías Baixas): lonja, islas de Sálvora y Ons, calas, playas y restaurantes. Plan personalizado para tu estancia en el ático.',
     },
     colaboraciones: {
@@ -161,8 +161,8 @@ export const VIEW_META: Record<Lang, Record<string, { title: string; description
       description: 'Join the Guest Club free: 5 % off your first direct booking and 10 % credit for every friend you bring. No fees, clear terms.',
     },
     planificador: {
-      title: 'Things to do in Aguiño and Ribeira: a plan made for you · Illas Atlánticas Ático',
-      description: 'Things to do in Aguiño and Ribeira (Rías Baixas): the fish auction, Sálvora and Ons islands, coves, beaches and restaurants. A plan tailored to your stay in the penthouse.',
+      title: 'Things to do in Aguiño and Ribeira: a plan made for you',
+      description: 'Things to do in Aguiño and Ribeira (Rías Baixas): fish auction, Sálvora and Ons islands, coves, beaches and restaurants, planned around your stay.',
     },
     colaboraciones: {
       title: 'Collaborations · Media and blogs about Aguiño',
@@ -208,10 +208,10 @@ export const VIEW_META: Record<Lang, Record<string, { title: string; description
     },
     club: {
       title: 'Club de Hóspedes · Illas Atlánticas Ático',
-      description: 'Únete gratis ao Club de Hóspedes: 5 % de desconto na túa primeira reserva directa e 10 % en crédito por cada amigo que traias. Sen cotas e con condicións claras.',
+      description: 'Únete gratis ao Club de Hóspedes: 5 % de desconto na túa primeira reserva directa e 10 % en crédito por cada amigo que traias.',
     },
     planificador: {
-      title: 'Que facer en Aguiño e Ribeira: plan á túa medida · Illas Atlánticas Ático',
+      title: 'Que facer en Aguiño e Ribeira: plan á túa medida',
       description: 'Que facer en Aguiño e Ribeira (Rías Baixas): lonxa, illas de Sálvora e Ons, calas, praias e restaurantes. Plan personalizado para a túa estadía no ático.',
     },
     colaboraciones: {
