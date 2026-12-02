@@ -376,6 +376,10 @@ function cuerpoVista(lang: Lang, key: string): string {
       gl: 'O Índice G agrega as puntuacións públicas de Peñín, Tim Atkin, Wine Advocate, James Suckling e Decanter sobre as cinco denominacións de orixe de Galicia — Rías Baixas, Ribeiro, Ribeira Sacra, Monterrei e Valdeorras — con método reproducible: G = P̂ − 1,5·σ. Bandas: Excepcional ≥ 92 · Notable ≥ 88 · Moi bo ≥ 84 · Bo ≥ 80. Cada nota liga á súa ficha pública.',
     },
     topH: { es: 'Los diez mejor puntuados hoy', en: 'Today\u2019s top ten', gl: 'Os dez mellor puntuados hoxe' },
+    porDOH: { es: 'Todas las fichas, por denominación de origen', en: 'All listings, by denomination of origin', gl: 'Todas as fichas, por denominación de orixe' },
+    datoUnicoL: { es: 'Dato único · G provisional', en: 'Single source · provisional G', gl: 'Dato único · G provisional' },
+    historicaL: { es: 'Añada histórica', en: 'Historic vintage', gl: 'Anada histórica' },
+    sinG: { es: 'sin G todavía', en: 'no G yet', gl: 'sen G aínda' },
     vinL1: { es: 'Cómo puntuamos', en: 'How we score', gl: 'Como puntuamos' },
     vinL2: { es: 'Gastronomía del Barbanza', en: 'Barbanza gastronomy', gl: 'Gastronomía do Barbanza' },
     legL: { es: 'Condiciones de reserva', en: 'Booking conditions', gl: 'Condicións de reserva' },
@@ -458,7 +462,28 @@ function cuerpoVista(lang: Lang, key: string): string {
     const items = top.map((x, i) =>
       li(`${i + 1}. <strong>${esc(x.nombre)}</strong> ${x.anada ? esc(x.anada) : ''} — ${esc(x.bodega)} (${esc(x.do)}) · ${x.g} · ${banda(x.g as number)}`)
     ).join('\n');
+    // Catálogo COMPLETO en el HTML estático, agrupado por D.O. — la larga cola
+    // («Sorte O Soro puntuación», «mejores albariños de tal subzona»…) vive aquí:
+    // sin esto, Google solo veía el top-10 y no tenía dónde posicionar las fichas.
+    const orden = ['Rías Baixas', 'Ribeiro', 'Ribeira Sacra', 'Monterrei', 'Valdeorras'];
+    const grupos = orden.map((do_) => {
+      const vinos = VINOS.filter((x) => x.do === do_).sort((a, b) => (b.g ?? -1) - (a.g ?? -1));
+      if (!vinos.length) return '';
+      const filas = vinos.map((x) => {
+        const estado = x.g === null
+          ? ` <em>${b('historicaL')}</em>`
+          : x.nf === 1 ? ` <em>${b('datoUnicoL')}</em>` : '';
+        const nota = x.nota ? ` — <small>${esc(x.nota)}</small>` : '';
+        const fuentes = x.fuentes && x.fuentes.length
+          ? ` <small>${x.fuentes.map((f) => `<a href="${esc(f.url)}" rel="noopener">${esc(f.fn)}${f.raw !== null ? ' ' + f.raw : ''}${f.anada ? ' ' + esc(f.anada) : ''}</a>`).join(' · ')}</small>`
+          : '';
+        const gTxt = x.g !== null ? `<strong>G ${x.g}</strong> · ${banda(x.g)}` : b('sinG');
+        return li(`${esc(x.nombre)} ${x.anada ? esc(x.anada) + ' · ' : ''}${esc(x.bodega)}${x.subzona ? ' · ' + esc(x.subzona) : ''} — ${gTxt}${estado}${nota}${fuentes}`);
+      }).join('\n');
+      return `<h3 ${H}>${esc(do_)} · ${vinos.length}</h3><ul ${L}>\n${filas}\n</ul>`;
+    }).join('\n');
     return p(b('vinT')) + `<h2 ${H}>${b('topH')}</h2><ol ${L}>\n${items}\n</ol>` +
+      `<h2 ${H}>${b('porDOH')}</h2>\n${grupos}` +
       p(`${a(v('gastronomia/metodologia'), b('vinL1'))} → &nbsp;·&nbsp; ${a(v('gastronomia'), b('vinL2'))} →`);
   }
   if (key === 'legal') return p(b('legalT')) + p(`${a(v('condiciones'), b('legL'))} → &nbsp;·&nbsp; ${a(v('bitacora'), b('bitL'))} →`);
@@ -511,16 +536,16 @@ function pieEnlacesHtml(lang: Lang): string {
 }
 
 // ItemList para /vinos (Letaido clasifica la guía como página de producto):
-// lista pública de los diez mejores, sin notas en el marcado (cero mentiras).
+// catálogo completo, sin notas en el marcado (cero mentiras).
 function itemListLd(): string {
-  const top = VINOS.filter((x) => x.g !== null).slice(0, 10);
-  const items = top.map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: `${x.nombre} — ${x.bodega} (${x.do})`, url: x.fuentes?.[0]?.url ?? `${BASE}/vinos` }));
+  const todos = VINOS;
+  const items = todos.map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: `${x.nombre} — ${x.bodega} (${x.do})`, url: x.fuentes?.[0]?.url ?? `${BASE}/vinos` }));
   return `    <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "ItemList",
-      "name": "Índice G — los diez mejor puntuados",
-      "numberOfItems": 10,
+      "name": "Índice G — guía del vino de Galicia",
+      "numberOfItems": ${todos.length},
       "itemListElement": ${JSON.stringify(items)}
     }
     </script>

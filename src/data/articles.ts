@@ -63,7 +63,7 @@ Un marisco bien escogido necesita atención, no artificio. Los percebes agradece
 
 Las salsas tienen su sitio, pero conviene que no oculten el producto. Si pides almejas a la marinera, busca equilibrio. Y con el limón, mejor empezar probando el marisco solo.
 
-Para acompañar, un blanco de la zona puede encajar bien. También el agua: no hace falta complicar lo que ya funciona.
+Para acompañar, un blanco de la zona puede encajar bien — [nuestra guía de vinos con el Índice G](/vinos) puntúa los mejores de las cinco denominaciones gallegas. También el agua: no hace falta complicar lo que ya funciona.
 
 ## Aguiño: del puerto a una sobremesa tranquila
 
