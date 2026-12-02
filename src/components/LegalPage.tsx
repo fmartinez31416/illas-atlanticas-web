@@ -79,6 +79,9 @@ export function LegalPage({ onBack }: LegalPageProps) {
             <p className="mb-3">
               {t("legal.cookies.sin")}
             </p>
+            <p className="mb-3">
+              {t("legal.cookies.ga4")}
+            </p>
             <p>
               {t("legal.cookies.salida")}
             </p>
