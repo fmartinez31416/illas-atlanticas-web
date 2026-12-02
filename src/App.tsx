@@ -16,6 +16,7 @@ const BlogSection = lazy(() => import('./components/BlogSection').then(m => ({ d
 const LocationAndSurroundings = lazy(() => import('./components/LocationAndSurroundings').then(m => ({ default: m.LocationAndSurroundings })));
 const FaqSection = lazy(() => import('./components/FaqSection').then(m => ({ default: m.FaqSection })));
 const ConsentBanner = lazy(() => import('./components/ConsentBanner').then(m => ({ default: m.ConsentBanner })));
+const VinosTeaser = lazy(() => import('./components/VinosTeaser').then(m => ({ default: m.VinosTeaser })));
 const NiaSection = lazy(() => import('./components/NiaSection').then(m => ({ default: m.NiaSection })));
 const BitacoraPage = lazy(() => import('./components/BitacoraPage').then(m => ({ default: m.BitacoraPage })));
 const LonjaLens = lazy(() => import('./components/LonjaLens').then(m => ({ default: m.LonjaLens })));
@@ -400,6 +401,10 @@ function AppInner() {
 
         {/* Acceso elegante a la Bitácora */}
         <Suspense fallback={null}><BlogSection onOpenBitacora={() => setCurrentView('bitacora')} /></Suspense>
+
+        {/* Guía del vino: Índice G en la portada, al nivel de la Bitácora */}
+        <Suspense fallback={null}><VinosTeaser onOpenVinos={() => setCurrentView('vinos')} /></Suspense>
+
         <Suspense fallback={null}><NiaSection /></Suspense>
 
         {/* Cierre emocional: fotografía real de la ría y UNA sola CTA de conversión final */}
