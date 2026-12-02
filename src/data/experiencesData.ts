@@ -7,12 +7,12 @@ export const EXPERIENCES_DATA: GastroExperience[] = [
     subtitle: 'El percebe de Aguiño y el marisco de la ría, a 4 minutos a pie (350 m)',
     category: 'lonja',
     image: '/fotos/cocina_percebes_01.jpg',
-    description: 'El puerto y la lonja de Aguiño están a unos minutos a pie del ático. Allí se subasta lo que trae la flota: percebe de los bajíos de Sálvora, centolla, nécora, pulpo, navaja y pescado del día. Te contamos cómo funciona la subasta, qué días hay más producto y los trucos de Fernando para cocerlo todo en su punto.',
+    description: 'El puerto y la lonja de Aguiño están a unos minutos a pie del ático. Allí se subasta lo que trae la flota: percebe de los bajíos de Sálvora, centolla, nécora, pulpo, navaja y pescado del día. Te contamos cómo funciona la subasta, qué días hay más producto y los trucos de Fernando para cocerlo todo en su punto (el marisco se compra en la plaza de abastos de Ribeira o en las marisquerías del pueblo).',
     highlights: [
       'Lonja de Aguiño a 4 minutos a pie (350 m)',
       'Te explicamos cómo se subasta y cuándo hay más producto',
       'Tiempos de cocción tradicionales, con agua de mar',
-      'Barcos a Sálvora y Ons desde el propio Aguiño'
+      'Barcos a Sálvora y Ons desde el propio Aguiño',
     ],
     curatorTip: 'Consejo de Fernando: Si tu estancia coincide con marea viva, pregunta por el percebe de piedra y disfrútalo en la terraza con la luz del atardecer.'
   },
@@ -27,7 +27,7 @@ export const EXPERIENCES_DATA: GastroExperience[] = [
       'Lista de bodegas de la zona que te pasamos al reservar',
       'En la casa, copas adecuadas para blanco y tinto',
       'Frigorífico para enfriar tus botellas al punto',
-      'Maridajes sugeridos con el marisco de la lonja'
+      'Maridajes sugeridos con el marisco de la ría'
     ],
     curatorTip: 'Prueba un Albariño con crianza sobre lías para acompañar los mariscos de concha cocidos en su punto.'
   },

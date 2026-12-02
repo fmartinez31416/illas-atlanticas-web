@@ -57,7 +57,7 @@ interface Pagina {
   breadcrumb: { name: string; url: string }[];
   listaArticulos?: string;  // HTML estático con <a> a los artículos (solo shells de /bitacora)
   cuerpo?: string;          // HTML estático de refuerzo para vistas con poco texto (SEO primer byte)
-  article?: { headline: string; description: string; author: string; datePublished?: string };
+  article?: { headline: string; description: string; author: string; datePublished?: string; image?: string };
 }
 
 function esc(s: string): string {
@@ -204,9 +204,9 @@ function articleLd(p: Pagina): string {
       "publisher": { "@type": "Organization", "name": "Illas Atlánticas Ático", "logo": { "@type": "ImageObject", "url": "${BASE}/logo.png" } },
       "mainEntityOfPage": "${p.url}",
       "url": "${p.url}",
-      "image": "${BASE}/mirador-pedra-da-ra-ribeira-atlantico.webp",
+      "image": "${a.image ?? `${BASE}/mirador-pedra-da-ra-ribeira-atlantico.webp`}",
       "dateModified": "${HOY}",
-      "inLanguage": "es"${pub}
+      "inLanguage": "${p.lang}"${pub}
     }
     </script>`;
 }
@@ -263,6 +263,9 @@ for (const lang of LANGS) {
 }
 
 // 2. Vistas trilingües
+// Guías editoriales con schema Article (posicionamiento en respuestas de IA).
+// Se excluyen: bitacora (índice/listado), legal, condiciones, planificador (herramienta), club, colaboraciones.
+const GUÍAS_CON_ARTICLE = new Set(['puente', 'lonja', 'gastronomia', 'gastronomia/ribeira', 'gastronomia/metodologia', 'musica', 'vinos']);
 for (const view of VIEWS) {
   for (const lang of LANGS) {
     const meta = metaDe(lang, view);
@@ -281,6 +284,9 @@ for (const view of VIEWS) {
         { name: view.path.split('/')[0], url: urlDe(lang, view.path.split('/')[0]) },
       ],
       cuerpo: cuerpoVista(lang, view.key ?? ''),
+      article: GUÍAS_CON_ARTICLE.has(view.path)
+        ? { headline: meta.title, description: meta.description, author: 'Cuaderno Atlántico' }
+        : undefined,
     });
   }
 }

@@ -383,7 +383,7 @@ function AppInner() {
           />
           <div className="absolute inset-0 bg-stone-950/65"></div>
           <div className="relative z-10 max-w-3xl mx-auto px-6 py-24 text-center flex flex-col items-center gap-7">
-            <p className="font-serif italic text-stone-200 text-lg sm:text-xl">{t("Elige tus fechas. Nosotros ponemos la luz sobre Sálvora.")}</p>
+            <p className="font-serif italic text-stone-200 text-lg sm:text-xl">{t("«Elige tus fechas. Nosotros ponemos la luz sobre Sálvora.»")}</p>
             <h2 className="text-4xl sm:text-6xl font-serif text-white font-normal tracking-tight leading-[1.1] drop-shadow-md">
               {t("El Atlántico te espera.")}
             </h2>

@@ -318,9 +318,9 @@ export const SPACES_DATA: Space[] = [
       '/fotos/cocina_percebes_01.jpg',
       '/fotos/cocina_centollas_08.jpg'
     ],
-    description: 'Cocina abierta al salón y a la terraza, con isla de piedra. Se ve la terraza y el mar. Pensada para la lonja: cazuelas grandes, todo el menaje y una nevera amplia para guardar lo que compres en la subasta.',
+    description: 'Cocina abierta al salón y a la terraza, con isla de piedra. Se ve la terraza y el mar. Pensada para el marisco: cazuelas grandes, todo el menaje y una nevera amplia para conservar lo que compres en la plaza de abastos de Ribeira o en las marisquerías del pueblo.',
     highlights: [
-      'Nevera amplia y congelador para la compra de la lonja',
+      'Nevera amplia y congelador para el marisco fresco',
       'Placa de inducción y campana extractora',
       'Cafetera con café de bienvenida',
       'Menaje completo: cazuelas grandes, ollas y sartenes'

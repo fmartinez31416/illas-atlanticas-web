@@ -73,7 +73,7 @@ export const ACTIVIDADES: Actividad[] = [
     lat: 42.5759, lng: -9.0870,
     tipo: 'naturaleza', franjas: ['manana', 'tarde'], duracion: '3 h',
     precio: 0, fiabilidad: 'confirmado',
-    nota: 'A 20 km en coche. La duna móvil más grande de Galicia.',
+    nota: 'A 10 minutos en coche. La duna móvil más grande de Galicia.',
     lluvia: 'evitar', altId: 'dolmen',
     desc: 'La duna viva más grande de Galicia y el faro más alto de la costa: viento, arena y océano abierto.',
   },
@@ -106,7 +106,7 @@ export const ACTIVIDADES: Actividad[] = [
     tipo: 'cultura', franjas: ['tarde', 'noche'], duracion: '1 h',
     precio: 0, fiabilidad: 'recomendacion',
     lluvia: 'ok',
-    desc: 'El puerto pesquero más importante de bajura de España: atardecer entre grúas, gaviotas y sabor a sal.',
+    desc: 'El puerto pesquero de bajura más importante de Europa: atardecer entre grúas, gaviotas y sabor a sal.',
   },
   {
     id: 'castro',
@@ -154,13 +154,13 @@ export const ACTIVIDADES: Actividad[] = [
   },
   {
     id: 'terraza',
-    nombre: 'Puesta de sol desde la terraza del ático',
+    nombre: 'La luz del atardecer desde la terraza',
     lugar: 'Illas Atlánticas Ático',
     lat: 42.5222, lng: -9.0194,
     tipo: 'celebracion', franjas: ['tarde', 'noche'], duracion: '1 h',
     precio: 0, fiabilidad: 'confirmado',
     lluvia: 'cubierto',
-    desc: 'El plan de cada tarde: Sálvora al fondo, el sol cayendo al Atlántico. Sin moverte de casa.',
+    desc: 'El plan de cada tarde: Sálvora al fondo y la luz del atardecer sobre la ría. Sin moverte de casa.',
   },
   {
     id: 'cena',

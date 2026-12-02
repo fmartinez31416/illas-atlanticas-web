@@ -13,7 +13,7 @@ export const POINTS_OF_INTEREST: PointOfInterest[] = [
   {
     id: 'isla-salvora',
     name: 'Isla de Sálvora (Parque Nacional)',
-    distance: 'Frente al ático · Salida en lancha a 400 m',
+    distance: 'Frente al ático · Salida en lancha a 300 m',
     type: 'naturaleza',
     description: 'Archipiélago virgen del Parque Nacional de las Islas Atlánticas con playas desiertas y faro histórico.',
     image: '/fotos/salvora_panorama.jpg',

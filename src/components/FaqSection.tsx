@@ -8,7 +8,7 @@ function getFaqItems() { return [
   },
   {
     q: t('¿Cuántas personas pueden alojarse?'),
-    a: t('El ático tiene licencia para 8 plazas (VUT-CO-007656): 3 dormitorios —dos de ellos en suite— y 3 baños completos, en 230 m². Lo comercializamos para 6 personas para que todo el mundo vaya sobrado de espacio.'),
+    a: t('El ático admite 6 personas (VUT-CO-007656): 3 dormitorios —dos de ellos en suite—, 3 baños completos y 230 m² para que todo el mundo vaya sobrado de espacio.'),
   },
   {
     q: t('¿Cómo funciona la reserva directa y el pago?'),

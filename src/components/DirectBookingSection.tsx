@@ -26,7 +26,7 @@ export function DirectBookingSection({ onOpenBooking, onOpenBitacora, onOpenLonj
                 {t("El mejor precio de compra, garantizado.")}
               </h2>
               <p className="text-stone-600 mt-4 leading-relaxed max-w-xl">
-                {t("La mejor tarifa, la atención personal del anfitrión y unas condiciones claras desde el primer momento. Sin intermediarios: la casa, tú y nosotros.")}
+                {t("La mejor tarifa, la atención personal de Fernando y unas condiciones claras desde el primer momento. Sin intermediarios: la casa, tú y nosotros.")}
               </p>
               <p className="text-[#D4A017] text-sm italic font-serif mt-3">
                 {t("«Elige tus fechas. Nosotros ponemos la luz sobre Sálvora.»")}

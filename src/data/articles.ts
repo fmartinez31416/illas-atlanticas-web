@@ -22,7 +22,7 @@ export const ARTICLES: Article[] = [
     category: 'Tratado de Producto & Lonja',
     title: 'Mariscada de invierno en la ría de Arousa: qué pedir y vedas',
     excerpt: 'Guía para componer una mariscada de invierno en Aguiño: qué pedir, respetar las vedas y por qué el mejor marisco pregunta por su origen.',
-    readTime: '6 min de lectura',
+    readTime: '4 min de lectura',
     date: 'Noviembre 2026',
     tags: ['Mariscada', 'Gastronomía', 'Invierno', 'Aguiño'],
     featured: false,
@@ -150,7 +150,7 @@ La centolla de invierno es una de las razones por las que Aguiño, en los meses 
     category: 'Guías & Entorno',
     title: 'Corrubedo en invierno: dunas, lagunas y aves a 10 minutos',
     excerpt: 'Dunas vivas, dos lagunas y aves de invernada en el Parque Natural de Corrubedo, a diez minutos de la casa: el plan de día perfecto del invierno.',
-    readTime: '4 min de lectura',
+    readTime: '3 min de lectura',
     date: 'Noviembre 2026',
     author: 'Cuaderno Atlántico',
     tags: ['Corrubedo', 'Naturaleza', 'Invierno', 'Ría de Arousa'],
@@ -213,12 +213,12 @@ Fuera sigue habiendo vida de pueblo: la lonja a 350 metros, la flota entrando, e
 Quien viene en invierno no viene de vacaciones: viene a terminar algo. Un libro pendiente, una memoria, un plan que no avanzaba en casa. En noviembre la casa vale por su interior y por lo que no tiene: ni ruido, ni prisa, ni agenda.
 
 Trabajar mirando al Atlántico
-La casa tiene 230 m²: tres dormitorios —dos con baño en suite—, salón con chimenea, cocina equipada y un despacho con fibra de 1 Gb. Se teletrabaja de verdad, no «con wifi decente». Y cuando la pantalla cansa, la ría resuelve el día: la lonja se ve desde la terraza, la cocina y el dormitorio principal, y su subasta es por la mañana, según la marea; de cerca, se sigue desde el malecón. El marisco se compra en la plaza de abastos de Ribeira, a cinco minutos, y se cocina en casa.
+La casa tiene 230 m²: tres dormitorios —dos con baño en suite—, salón con chimenea, cocina equipada y un despacho con fibra de 1 Gb. Se teletrabaja de verdad, no «con wifi decente». Y cuando la pantalla cansa, la ría resuelve el día: la lonja se ve desde la terraza, la cocina y el dormitorio principal, y cuando vuelve la flota se ve la descarga del marisco; de cerca, se sigue desde el malecón. El marisco se compra en la plaza de abastos de Ribeira, a diez minutos, y se cocina en casa.
 
 Cómo se alquila
 Reserva directa en [illasatlanticasatico.es](https://illasatlanticasatico.es): noviembre desde 95 € la noche, y las estancias largas de invierno tienen descuento. Hay un código de descuento que no publicamos aquí: lo da Nía, la anfitriona digital del chat de la web, a quien se lo pide. Y si encuentras la casa más barata en un portal oficial, se iguala el precio y se añade un 5 % de descuento.
 
-*Fuentes: datos verificados con Fernando Martínez, propietario: distancias (mar a 20 m, lonja a 350 m, Ribeira a 5 min), orientación y vistas de cada estancia, horario de la subasta y condiciones del código. Precios de noviembre de 2026 según el motor de reserva.*`
+*Fuentes: datos verificados con Fernando Martínez, propietario: distancias (mar a 20 m, lonja a 350 m, Ribeira a 10 min), vistas de cada estancia (la lonja y la descarga del marisco se ven desde la casa) y condiciones del código. Precios de noviembre de 2026 según el motor de reserva.*`
   },
   {
     id: '17',
@@ -253,7 +253,7 @@ Algunos ven una amenaza en la IA. Para mí ha sido una oportunidad, y estoy enca
     category: 'Guías & Entorno',
     title: 'Alquiler vacacional en Ribeira: la guía para acertar',
     excerpt: 'Ribeira es el puerto pesquero más vivo de la ría de Arousa, con la mayor lonja de bajura de Europa y el Parque Nacional enfrente. Guía para elegir zona y casa.',
-    readTime: '2 min de lectura',
+    readTime: '4 min de lectura',
     date: 'Otoño 2026',
     author: 'Cuaderno Atlántico',
     tags: ['Ribeira', 'Aguiño', 'Alquiler Vacacional'],
@@ -280,7 +280,7 @@ Somos propietarios, no una agencia: Illas Atlánticas Ático es nuestra casa y l
 
 - **3 dormitorios y 3 baños, hasta 6 personas** — espacio real, no un sofá cama contado como habitación.
 - **Terraza panorámica de 50 m²** frente a Sálvora y Ons, a 20 metros del agua.
-- **A 4 minutos andando de la lonja** (350 m): la subasta del día, casi sin desplazarse; para tu mesa, la plaza de abastos de Ribeira.
+- **A 4 minutos andando de la lonja** (350 m): el pulso del puerto, casi sin desplazarte; para tu mesa, la plaza de abastos de Ribeira.
 - **Registro oficial VUT-CO-007656** y **9,5 sobre 10 en 54 reseñas verificadas**.
 - Playas a 3 minutos andando; Corrubedo a 10 minutos en coche; Santiago a 50 minutos.
 
@@ -316,7 +316,7 @@ Si buscas mar auténtico, marisco del día y una casa espaciosa con vistas a las
     category: 'Guías & Entorno',
     title: 'Cortegada: la isla regalada a un rey y su gran lauredal',
     excerpt: 'De aldea expropiada a regalo real: la historia de Cortegada, la isla que perdió a sus 211 colonos y ganó el mayor bosque de laurel de Europa.',
-    readTime: '2 min de lectura',
+    readTime: '5 min de lectura',
     date: 'Otoño 2026',
     author: 'Cuaderno Atlántico',
     tags: ['Cortegada', 'Naturaleza', 'Parque Nacional'],
@@ -369,7 +369,7 @@ Cortegada no es una isla abandonada. Es una isla que fue abandonada y volvió a 
     category: 'Historia & Navegación',
     title: 'La sirena de Sálvora: leyenda de los Mariño y O Almacén',
     excerpt: 'La estatua de la playa de O Almacén, la leyenda de Mariña y la estirpe de los Mariño, y la fábrica de salazón levantada en Sálvora en 1770.',
-    readTime: '2 min de lectura',
+    readTime: '5 min de lectura',
     date: 'Otoño 2026',
     author: 'Cuaderno Atlántico',
     tags: ['Sálvora', 'Leyendas', 'Patrimonio'],
@@ -420,7 +420,7 @@ La sirena sigue allí, mirando a la ría que trajo navegantes, salazoneros y vis
     category: 'Historia & Navegación',
     title: 'Tesoros de Rande: corsarios, Drake y el galeón de las Cíes',
     excerpt: 'La tradición dice que bajo las Cíes duerme el Santo Cristo de Maracaibo, cargado de oro. Los documentos: el barco hundido en 1702 iba casi vacío.',
-    readTime: '2 min de lectura',
+    readTime: '5 min de lectura',
     date: 'Otoño 2026',
     author: 'Cuaderno Atlántico',
     tags: ['Cíes', 'Historia Marítima', 'Arqueología'],
@@ -475,7 +475,7 @@ El valor de esta historia no está en el oro. Está en el método: una tradició
     category: 'Oceanografía & Ría',
     title: 'O Buraco do Inferno: la furna que ruge en la costa de Ons',
     excerpt: 'La costa oeste de Ons: un frente de acantilados donde el mar excavó decenas de furnas. Historia natural del Buraco do Inferno y sus leyendas.',
-    readTime: '2 min de lectura',
+    readTime: '5 min de lectura',
     date: 'Otoño 2026',
     author: 'Cuaderno Atlántico',
     tags: ['Ons', 'Geología', 'Leyendas'],
@@ -521,7 +521,7 @@ El Buraco ya no ruge como antes, porque el derrumbe le tapó parte de la gargant
     category: 'Historia & Navegación',
     title: 'A Laxe do Crego: la sepultura tallada en la roca de Ons',
     excerpt: 'En la costa oriental de Ons, junto a Area dos Cans, una roca guarda una sepultura antropomorfa altomedieval. La hipótesis del eremita y el monasterio engullido.',
-    readTime: '2 min de lectura',
+    readTime: '5 min de lectura',
     date: 'Otoño 2026',
     author: 'Cuaderno Atlántico',
     tags: ['Ons', 'Arqueología', 'Leyendas'],
@@ -572,7 +572,7 @@ La sepultura está vacía y no hay inscripción que nombre a su ocupante. Todo l
     category: 'Historia & Navegación',
     title: 'Julio César en las Cíes: los herminios y el cerco por hambre',
     excerpt: 'La tradición sitúa a Julio César en las Cíes persiguiendo a los herminios y rindiéndolos por hambre. Dión Casio cuenta parte; el resto, la erudición romántica.',
-    readTime: '2 min de lectura',
+    readTime: '5 min de lectura',
     date: 'Otoño 2026',
     author: 'Cuaderno Atlántico',
     tags: ['Cíes', 'Historia', 'Leyendas'],
@@ -725,7 +725,7 @@ La regla tradicional sentencia: *«Auga que ferve, percebes bota; auga que ferve
     category: 'Oceanografía & Ría',
     title: 'Mejillón de Arousa: afloramiento, bateas y ciclo biológico',
     excerpt: 'Por qué la Ría de Arousa es el ecosistema marino más productivo de Europa: afloramiento (upwelling), vigas de eucalipto en salmuera y el ciclo del mejillón.',
-    readTime: '4 min de lectura',
+    readTime: '1 min de lectura',
     date: 'Verano 2026',
     author: 'Cuaderno Atlántico',
     tags: ['Bateas', 'Ría de Arousa', 'Oceanografía'],
@@ -837,7 +837,7 @@ A escasas millas náuticas de Aguiño emerge Sálvora, la joya salvaje del Parqu
 
 La despensa marina de Aguiño no admite intermediarios: el percebe de las rompientes, extraído en las piedras más batidas por los percebeiros de la lonja local, y el marisco de proximidad —pulpo de roca, nécoras, almejas y el mejillón de batea—, directos del barco a la mesa.
 
-Dónde probarlos, sitio a sitio y con reseñas verificadas: la guía Dónde comer en Aguiño (/gastronomia), a un paso del ático.
+Dónde probarlos, sitio a sitio y con reseñas verificadas: la guía [Dónde comer en Aguiño](/gastronomia), a un paso del ático.
 
 **Web oficial del Parque Nacional Marítimo-Terrestre das Illas Atlánticas de Galicia:** [illasatlanticas.gal · Visita Sálvora](https://illasatlanticas.gal/es/visita-el-parque/visita-salvora) — autorizaciones, navieras y normas de visita, siempre actualizadas.
 
@@ -882,7 +882,7 @@ La pieza más nueva del sistema es un agente de inteligencia artificial, Hermes,
 
 ### VI. La arquitectura, pieza a pieza
 
-El sistema no cabe en una sola máquina. El agente y los servicios internos —la puerta de entrada, los vigilantes programados, el cerebro del [agente de a bordo](https://nia.illasatlanticasatico.es/)— corren en un servidor propio de Contabo, la firma alemana de alojamiento. La web pública se sirve desde Hostinger, con despliegue automático desde el [repositorio del código en GitHub](https://github.com/fmartinez31416/illas-atlanticas-web): cada cambio pasa antes por una versión previa y solo sube a producción tras la revisión del anfitrión.
+El sistema no cabe en una sola máquina. El agente y los servicios internos —la puerta de entrada, los vigilantes programados, el cerebro del [agente de a bordo](https://nia.illasatlanticasatico.es/)— corren en un servidor propio de Contabo, la firma alemana de alojamiento. La web pública se sirve desde Hostinger, con despliegue automático desde el [repositorio del código en GitHub](https://github.com/fmartinez31416/illas-atlanticas-web): cada cambio pasa antes por una versión previa y solo sube a producción tras la revisión del propietario.
 
 Sobre esa base se apilan las piezas: Beds24 como motor de reservas; PriceLabs para el precio dinámico, con suelo, base y techo; Partee para el registro legal de huéspedes; Stripe y PayPal para el cobro; un bot propio en Telegram que informa al propietario; y una analítica privada, sin rastreadores de terceros. La meteorología del Puente cruza tres fuentes —AEMET, Google Weather y Open-Meteo— y el agente de a bordo conversa con los huéspedes mediante un modelo de lenguaje servido a través de una pasarela propia, con OpenRouter como respaldo multimodal.
 
@@ -962,7 +962,7 @@ Toda la puntuación se construye en seis pasos, y cada paso queda publicado en l
 
 1. **Normalización.** Google y TripAdvisor puntúan sobre 5; TheFork sobre 10. Todo se lleva a una escala común de 0 a 100. Un 9,3 en TheFork y un 4,65 en Google son exactamente lo mismo: 93,0. Solo entonces se comparan.
 
-2. **Muestra efectiva.** No todas las reseñas pesan igual. Cada fuente tiene una fiabilidad publicada (Google 0,95; TripAdvisor 0,90; Facebook 0,55; la verificación directa del anfitrión, 1,00) y los datos envejecen: una extracción pierde la mitad de su peso cada 540 días, porque un local cambia de dueño, de cocinero o de carta.
+2. **Muestra efectiva.** No todas las reseñas pesan igual. Cada fuente tiene una fiabilidad publicada (Google 0,95; TripAdvisor 0,90; Facebook 0,55; la verificación directa del propietario, 1,00) y los datos envejecen: una extracción pierde la mitad de su peso cada 540 días, porque un local cambia de dueño, de cocinero o de carta.
 
 3. **Encogimiento bayesiano.** Cada local se ancla a la media del corredor con una fuerza de 25 reseñas equivalentes. Con mucha muestra, el ancla apenas se nota; con poca, protege de los espejismos. O Furón, con sus cuatro reseñas, queda cerca de la media del corredor por muy buenas que sean. Es intencional.
 
@@ -982,7 +982,7 @@ Las fórmulas completas, la tabla de fiabilidades de las catorce fuentes y la li
 
 Un índice no sustituye a una comida en la barra del puerto. Pero al menos, antes de sentarse, el huésped sabe exactamente por qué aparece cada local donde aparece — y qué confianza merece el número. Eso, en una ría donde la despensa es de verdad, es lo mínimo.
 
-Fuentes: reseñas públicas de Google, TripAdvisor, TheFork, Facebook, GastroRanking, Carta.menu, Guía Repsol, Guía Michelin, Turismo Ribeira, Turismo de Galicia, Páxinas Galegas y La Voz de Galicia (extracción del 17 de octubre de 2026); verificación directa del anfitrión. Modelo v1.3, publicado el 18 de octubre de 2026.`,
+Fuentes: reseñas públicas de Google, TripAdvisor, TheFork, Facebook, GastroRanking, Carta.menu, Guía Repsol, Guía Michelin, Turismo Ribeira, Turismo de Galicia, Páxinas Galegas y La Voz de Galicia (extracción del 17 de octubre de 2026); verificación directa del propietario. Modelo v1.3, publicado el 18 de octubre de 2026.`,
   },
 ];
 
@@ -991,8 +991,11 @@ import { trc } from '../i18n/dataTranslations';
 import { Lang } from '../i18n/types';
 
 export const FOOTERS: Record<string, string> = {
+  '22': 'La temporada va de noviembre a marzo: plaza de abastos por la mañana, cazuela en casa al mediodía. Consulta las fechas del ático y deja que la despensa mande.',
   '21': 'La centolla se encarga antes que la mesa; las fechas del ático, también conviene mirarlas con tiempo. Habla con Fernando en illasatlanticasatico.es y deja que la ría decida el menú.',
+  '18': 'Noviembre pide terminar lo pendiente: despacho con fibra, chimenea y la ría por ventana. Mira las fechas de invierno y trae el proyecto que no avanzaba.',
   '20': 'Volver a Aguiño al caer la tarde, con la ría en calma y la casa esperando con la chimenea encendida, es el cierre natural de este plan de invierno. Consulta las fechas y reserva tu escapada: en temporada baja el parque es más tuyo.',
+  '17': 'El equipo no duerme y la casa tampoco: calendario, precios y puertas de servicio vigilados a todas horas. La mejor forma de verlo funcionar es llegar; mira las fechas.',
   '16': 'Elegiste bien la zona: la guía termina donde empieza la casa — en Aguiño, a diez minutos del centro de Ribeira y con la ría como vecina. Cuando quieras comprobar en persona lo que aquí se describe, mira las fechas.',
   '14': 'Cortegada espera a doscientos metros de Carril, al otro lado de la ría; se llega en barco y se recuerda como la isla del lauredal. De vuelta a Aguiño te espera la casa — con Sálvora, esa sí, delante de la terraza.',
   '15': 'La leyenda dice que la sirena se dejaba oír desde la costa; los huéspedes solo confirman el rumor del mar al amanecer. Duerme a un golpe de vista de la isla y juzga tú mismo.',

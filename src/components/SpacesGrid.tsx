@@ -135,7 +135,7 @@ export function SpacesGrid({ onOpenBooking }: SpacesGridProps) {
               {t("230 m² en planta ático con ascensor y garaje privado")}
             </h4>
             <p className="text-stone-600 text-sm font-light mt-2 leading-relaxed">
-              {t("Terraza exterior de 50 m² orientada al nordeste, chimenea de leña, splits de climatización frío/calor, fibra óptica y 3 cuartos de baño completos (dos en suite y uno común situado junto al salón).")}
+              {t("Terraza exterior de 50 m² abierta a la ría, chimenea de leña, splits de climatización frío/calor, fibra óptica y 3 cuartos de baño completos (dos en suite y uno común situado junto al salón).")}
             </p>
           </div>
 
