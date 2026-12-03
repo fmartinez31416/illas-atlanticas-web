@@ -375,6 +375,8 @@ export const UI2: Record<string, Record<Lang, string>> = {
   "Club de Huéspedes": { es: "Club de Huéspedes", en: "Guest Club", gl: "Club de Hóspedes" },
   "Abrir el Club de Huéspedes": { es: "Abrir el Club de Huéspedes", en: "Open the Guest Club", gl: "Abrir o Club de Hóspedes" },
   "club.tile.desc": { es: "Regístrate gratis y llévate un 5 % en tu primera reserva directa; y por cada amigo que traigas, un 10 % de su reserva en crédito para las tuyas.", en: "Register free and get 5 % off your first direct booking; and for every friend you bring, 10 % of their booking as credit towards yours.", gl: "Rexístrate gratis e leva un 5 % na túa primeira reserva directa; e por cada amigo que traias, un 10 % da súa reserva en crédito para as túas." },
+  "vinos.tile.title": { es: "Índice G · Guía del vino", en: "Índice G · Galician Wine Guide", gl: "Índice G · Guía do viño" },
+  "vinos.tile.desc": { es: "Puntuación 0-100 sobre las cinco D.O. de Galicia: cada vino medido, con su nota enlazada a la fuente.", en: "0-100 scores across the five Galician D.O.s: every wine measured, with each score linked to its source.", gl: "Puntuación 0-100 sobre as cinco D.O. de Galicia: cada viño medido, coa súa nota enlazada á fonte." },
   "Código de socio (opcional)": { es: "Código de socio (opcional)", en: "Member code (optional)", gl: "Código de socio (opcional)" },
   "Copiar": { es: "Copiar", en: "Copy", gl: "Copiar" },
   "¡Copiado!": { es: "¡Copiado!", en: "Copied!", gl: "¡Copiado!" },

@@ -1,4 +1,4 @@
-import { ArrowRight, UtensilsCrossed } from 'lucide-react';
+import { ArrowRight, UtensilsCrossed, Wine } from 'lucide-react';
 import { Reveal } from './Reveal';
 import { t } from '../i18n/translate';
 
@@ -196,6 +196,24 @@ export function DirectBookingSection({ onOpenBooking, onOpenBitacora, onOpenLonj
                   <p className="text-xs text-stone-600 mt-1.5 font-light leading-relaxed">
                     {t("club.tile.desc")}
                   </p>
+                </a>
+                <a
+                  href="/vinos"
+                  aria-label={t("Abrir la Guía de Vinos")}
+                  className="col-span-full text-left bg-[#06131F] border border-stone-800 p-4 sm:p-5 rounded-md transition-all duration-300 hover:-translate-y-0.5 hover:shadow-md hover:border-amber-200/40 focus:outline-none focus:ring-2 focus:ring-[#D4A017]/50 flex items-center justify-between gap-4"
+                >
+                  <div className="flex items-start gap-3">
+                    <Wine className="w-5 h-5 text-[#D4A017] mt-0.5 shrink-0" />
+                    <div>
+                      <p className="font-serif text-lg text-[#EBE6DD] tracking-tight">
+                        {t("vinos.tile.title")}
+                      </p>
+                      <p className="text-xs text-stone-400 mt-1.5 font-light leading-relaxed max-w-xl">
+                        {t("vinos.tile.desc")}
+                      </p>
+                    </div>
+                  </div>
+                  <ArrowRight className="w-4 h-4 text-[#D4A017] shrink-0" />
                 </a>
               </div>
             </div>
