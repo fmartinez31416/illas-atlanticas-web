@@ -5,7 +5,7 @@ import { useI18n } from '../i18n/LangContext';
 
 const BAND_STYLE: Record<string, string> = {
   excepcional: 'bg-[#D4A017] text-[#071522]',
-  notable: 'bg-emerald-600 text-white',
+  sobresaliente: 'bg-emerald-600 text-white',
   muybueno: 'bg-sky-700 text-white',
   bueno: 'bg-stone-600 text-white',
   correcto: 'bg-stone-500 text-white',
@@ -13,7 +13,7 @@ const BAND_STYLE: Record<string, string> = {
 
 const BAND_LABEL: Record<string, { es: string; en: string; gl: string }> = {
   excepcional: { es: 'Excepcional', en: 'Exceptional', gl: 'Excepcional' },
-  notable: { es: 'Notable', en: 'Notable', gl: 'Notable' },
+  sobresaliente: { es: 'Sobresaliente', en: 'Superb', gl: 'Sobresaínte' },
   muybueno: { es: 'Muy bueno', en: 'Very good', gl: 'Moi bo' },
   bueno: { es: 'Bueno', en: 'Good', gl: 'Bo' },
   correcto: { es: 'Correcto', en: 'Fair', gl: 'Correcto' },

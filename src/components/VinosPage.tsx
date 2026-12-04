@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { ArrowLeft, ChevronDown, ExternalLink, FlaskConical, Scale } from 'lucide-react';
+import { ArrowLeft, ChevronDown, ExternalLink, FlaskConical, Scale, Search } from 'lucide-react';
 import { VINOS } from '../data/vinos';
 import { useI18n } from '../i18n/LangContext';
 
@@ -9,43 +9,45 @@ const T: Record<string, { es: string; en: string; gl: string }> = {
   kicker: { es: 'Índice G · Guía del vino de Galicia', en: 'Índice G · Galician wine guide', gl: 'Índice G · Guía do viño de Galicia' },
   titulo: { es: 'El vino de Galicia, medido', en: 'The wine of Galicia, measured', gl: 'O viño de Galicia, medido' },
   intro: {
-    es: 'No catamos: medimos. El Índice G agrega las puntuaciones publicadas por las guías y críticos de referencia —Peñín, Tim Atkin, Wine Advocate, James Suckling, Decanter, International Wine Challenge y Wine Enthusiast— con un método propio, público y reproducible. Cada nota enlaza a su fuente: cualquiera puede comprobarla. No vendemos vino ni aceptamos publicidad de bodegas.',
-    en: 'We do not taste: we measure. The Índice G aggregates the scores published by the leading guides and critics —Peñín, Tim Atkin, Wine Advocate, James Suckling, Decanter, the International Wine Challenge and Wine Enthusiast— with our own public, reproducible method. Every note links to its source: anyone can check it. We sell no wine and take no advertising from wineries.',
-    gl: 'Non catamos: medimos. O Índice G agrega as puntuacións publicadas polas guías e críticos de referencia —Peñín, Tim Atkin, Wine Advocate, James Suckling, Decanter, International Wine Challenge e Wine Enthusiast— cun método propio, público e reproducible. Cada nota liga coa súa fonte: calquera pode comprobala. Non vendemos viño nin aceptamos publicidade de adegas.',
+    es: 'No catamos: medimos. El Índice G agrega las puntuaciones publicadas por las guías y críticos de referencia —Peñín, Tim Atkin, Wine Advocate, James Suckling, Decanter, Wine Enthusiast y la Guía de Vinos ABC— con un método propio, público y reproducible. Cada nota enlaza a su fuente: cualquiera puede comprobarla. No vendemos vino ni aceptamos publicidad de bodegas; los concursos que cobran inscripción quedan fuera.',
+    en: 'We do not taste: we measure. The Índice G aggregates the scores published by the leading guides and critics —Peñín, Tim Atkin, Wine Advocate, James Suckling, Decanter, Wine Enthusiast and the ABC wine guide— with our own public, reproducible method. Every note links to its source: anyone can check it. We sell no wine and take no advertising from wineries; pay-to-enter competitions are excluded.',
+    gl: 'Non catamos: medimos. O Índice G agrega as puntuacións publicadas polas guías e críticos de referencia —Peñín, Tim Atkin, Wine Advocate, James Suckling, Decanter, Wine Enthusiast e a Guía de Viños ABC— cun método propio, público e reproducible. Cada nota liga coa súa fonte: calquera pode comprobala. Non vendemos viño nin aceptamos publicidade de adegas; os concursos que cobran inscrición quedan fóra.',
   },
-  formula: { es: 'G = P̂ − 1,5·σ', en: 'G = P̂ − 1.5·σ', gl: 'G = P̂ − 1,5·σ' },
+  formula: { es: 'G = (Σ w·nota + 0,8·86) / (Σ w + 0,8)', en: 'G = (Σ w·score + 0.8·86) / (Σ w + 0.8)', gl: 'G = (Σ w·nota + 0,8·86) / (Σ w + 0,8)' },
   formulaTxt: {
-    es: 'P̂ es la media de las notas, ponderada por la fiabilidad y la vigencia de cada fuente; σ, su dispersión ponderada. La resta de 1,5 desviaciones premia el consenso entre críticos y castiga la nota inflada y solitaria.',
-    en: 'P̂ is the mean of the scores, weighted by each source\u2019s reliability and freshness; σ is their weighted dispersion. Subtracting 1.5 standard deviations rewards consensus among critics and punishes a lone, inflated score.',
-    gl: 'P̂ é a media das notas, ponderada pola fiabilidade e a vixencia de cada fonte; σ, a súa dispersión ponderada. A resta de 1,5 desviacións premia o consenso entre críticos e castiga a nota inflada e solitaria.',
+    es: 'Cada guía pesa según su nivel de independencia (w). El vino parte de una referencia gallega conservadora (86) y se acerca a las notas publicadas conforme más fuentes independientes lo confirman. La discrepancia entre fuentes se muestra aparte y no se resta del G.',
+    en: 'Each guide is weighted by its level of independence (w). The wine starts from a conservative Galician reference (86) and moves towards the published scores as more independent sources confirm them. Disagreement between sources is shown separately and is not subtracted from G.',
+    gl: 'Cada guía pesa segundo o seu nivel de independencia (w). O viño parte dunha referencia galega conservadora (86) e achégase ás notas publicadas conforme máis fontes independentes o confirman. A discrepancia entre fontes móstrase á parte e non se resta do G.',
   },
   bandas: { es: 'Bandas', en: 'Bands', gl: 'Bandas' },
   bEx: { es: 'Excepcional', en: 'Exceptional', gl: 'Excepcional' },
-  bNo: { es: 'Notable', en: 'Notable', gl: 'Notable' },
+  bSo: { es: 'Sobresaliente', en: 'Superb', gl: 'Sobresaínte' },
   bMu: { es: 'Muy bueno', en: 'Very good', gl: 'Moi bo' },
   bBu: { es: 'Bueno', en: 'Good', gl: 'Bo' },
   bCo: { es: 'Correcto', en: 'Fair', gl: 'Correcto' },
   reglas: { es: 'Reglas de la casa', en: 'House rules', gl: 'Regras da casa' },
   r1: {
-    es: 'El G se calcula sobre la añada a la venta. El blanco gallego se bebe del año; las excepciones verificables (barrica, lías largas, añadas etiquetadas) conservan su añada.',
-    en: 'G is computed on the vintage on sale. Galician whites are drunk from the year; verifiable exceptions (oak ageing, long lees, labelled vintages) keep theirs.',
-    gl: 'O G calcúlase sobre a anada á venda. O branco galego bébese do ano; as excepcións verificables (barrica, lías longas, anadas etiquetadas) conservan a súa.',
+    es: 'Solo puntúan guías y críticos independientes. Los concursos que cobran inscripción a las bodegas quedan fuera, y ningún vendedor de vino.',
+    en: 'Only independent guides and critics score. Pay-to-enter competitions are out, as is any wine seller.',
+    gl: 'Só puntúan guías e críticos independentes. Os concursos que cobran inscrición ás adegas quedan fóra, e ningún vendedor de viño.',
   },
   r2: {
-    es: 'Con dos o más fuentes, el G es la cifra de calidad. Con una sola, se publica como dato único y provisional, a la espera de una segunda opinión independiente.',
-    en: 'With two or more sources, G is the quality figure. With one, it is published as a single, provisional data point awaiting a second independent opinion.',
-    gl: 'Con dúas ou máis fontes, o G é a cifra de calidade. Cunha soa, publícase como dato único e provisional, á espera dunha segunda opinión independente.',
+    es: 'G se calcula sobre la añada que está a la venta. Si la añada puntuada deja de venderse, el vino pasa a «añada histórica» y su G se retira.',
+    en: 'G is computed on the vintage on sale. If the scored vintage is no longer sold, the wine becomes a \u201chistoric vintage\u201d and its G is withdrawn.',
+    gl: 'G calcúlase sobre a anada que está á venda. Se a anada puntuada deixa de venderse, o viño pasa a «anada histórica» e o seu G retírase.',
   },
   r3: {
-    es: 'Si la añada puntuada ya no se vende, el vino se retira a «añada histórica» sin G y con su explicación. Preferimos no publicar un número a publicar uno engañoso.',
-    en: 'If the scored vintage is no longer sold, the wine moves to \u201chistoric vintage\u201d with no G and an explanation. We prefer publishing no number to publishing a misleading one.',
-    gl: 'Se a anada puntuada xa non se vende, o viño retírase a «anada histórica» sen G e coa súa explicación. Preferimos non publicar un número a publicar un enganoso.',
+    es: 'Con una sola fuente, la nota se publica como dato único y provisional, acercada a la referencia gallega. El G sólido exige dos o más fuentes.',
+    en: 'With a single source, the score is published as a provisional data point, pulled towards the Galician reference. A solid G requires two or more sources.',
+    gl: 'Cunha soa fonte, a nota publícase como dato único e provisional, achegada á referencia galega. O G sólido esixe dúas ou máis fontes.',
   },
   todas: { es: 'Todas', en: 'All', gl: 'Todas' },
   buscar: { es: 'Buscar vino, bodega, subzona…', en: 'Search wine, winery, subzone…', gl: 'Buscar viño, adega, subzona…' },
   anada: { es: 'Añada', en: 'Vintage', gl: 'Anada' },
   fuentes: { es: 'Fuentes', en: 'Sources', gl: 'Fontes' },
-  datoUnico: { es: 'Dato único · G provisional', en: 'Single source · provisional G', gl: 'Dato único · G provisional' },
+  consenso: { es: 'consenso alto', en: 'high consensus', gl: 'consenso alto' },
+  nFuentes: { es: 'fuentes', en: 'sources', gl: 'fontes' },
+  datoUnico: { es: 'Dato único · G provisional' , en: 'Single source · provisional G', gl: 'Dato único · G provisional' },
   ficha: { es: 'Ficha del vino', en: 'Wine profile', gl: 'Ficha do viño' },
   anadasAnt: { es: 'Añadas anteriores', en: 'Earlier vintages', gl: 'Anadas anteriores' },
   fuentesAyuda: { es: 'Fuentes · pulsa para ver la ficha del vino en cada guía', en: 'Sources · tap to open the wine\u2019s review in each guide', gl: 'Fontes · preme para ver a ficha do viño en cada guía' },
@@ -56,9 +58,9 @@ const T: Record<string, { es: string; en: string; gl: string }> = {
   revisar: { es: 'añada por confirmar', en: 'vintage to confirm', gl: 'anada por confirmar' },
   sinNota: { es: 'sin nota todavía', en: 'no score yet', gl: 'sen nota aínda' },
   datos: {
-    es: 'Datos verificados el 3 de diciembre de 2026. Las puntuaciones pertenecen a sus autores; aquí solo se agregan con método público. El Índice G no vende puntuaciones ni favores: su activo es la independencia. Nota: las fichas de Peñín y Decanter pueden mostrar primero un aviso de suscripción — se cierra y la nota queda visible en la ficha pública.',
-    en: 'Data verified on 3 December 2026. The scores belong to their authors; here they are only aggregated with a public method. The Índice G does not sell scores or favours: its asset is independence. Note: Peñín and Decanter listings may show a subscription prompt first — close it and the score remains visible on the public listing.',
-    gl: 'Datos verificados o 3 de decembro de 2026. As puntuacións pertencen aos seus autores; aquí só se agregan cun método público. O Índice G non vende puntuacións nin favores: o seu activo é a independencia. Nota: as fichas de Peñín e Decanter poden mostrar antes un aviso de subscrición — péchase e a nota queda visible na ficha pública.',
+    es: 'Método v2, datos verificados el 4 de diciembre de 2026. Las puntuaciones pertenecen a sus autores; aquí solo se agregan con método público. El Índice G no vende puntuaciones ni favores: su activo es la independencia. Los concursos que cobran inscripción quedan fuera. Nota: las fichas de Peñín y Decanter pueden mostrar primero un aviso de suscripción — se cierra y la nota queda visible en la ficha pública.',
+    en: 'Method v2, data verified on 4 December 2026. The scores belong to their authors; here they are only aggregated with a public method. The Índice G does not sell scores or favours: its asset is independence. Pay-to-enter competitions are excluded. Note: Peñín and Decanter listings may show a subscription prompt first — close it and the score remains visible on the public listing.',
+    gl: 'Método v2, datos verificados o 4 de decembro de 2026. As puntuacións pertencen aos seus autores; aquí só se agregan cun método público. O Índice G non vende puntuacións nin favores: o seu activo é a independencia. Os concursos que cobran inscrición quedan fóra. Nota: as fichas de Peñín e Decanter poden mostrar antes un aviso de subscrición — péchase e a nota queda visible na ficha pública.',
   },
   cierre: {
     es: 'El vino, en la terraza que lee el mar',
@@ -78,7 +80,7 @@ const T: Record<string, { es: string; en: string; gl: string }> = {
 
 const BAND_STYLE: Record<string, string> = {
   excepcional: 'bg-[#D4A017] text-[#071522]',
-  notable: 'bg-emerald-600 text-white',
+  sobresaliente: 'bg-emerald-600 text-white',
   muybueno: 'bg-sky-700 text-white',
   bueno: 'bg-stone-600 text-white',
   correcto: 'bg-stone-500 text-white',
@@ -87,7 +89,7 @@ const BAND_STYLE: Record<string, string> = {
 
 const BAND_LABEL: Record<string, keyof typeof T> = {
   excepcional: 'bEx',
-  notable: 'bNo',
+  sobresaliente: 'bSo',
   muybueno: 'bMu',
   bueno: 'bBu',
   correcto: 'bCo',
@@ -160,9 +162,9 @@ export function VinosPage({ onBack, onOpenBooking }: Props) {
             <p className="mt-3 font-serif text-3xl text-white">{T.formula[lang]}</p>
             <p className="mt-2 text-sm text-stone-400 leading-relaxed">{T.formulaTxt[lang]}</p>
             <div className="mt-4 flex flex-wrap gap-2 text-xs">
-              {(['excepcional', 'notable', 'muybueno', 'bueno', 'correcto'] as const).map((b) => (
+              {(['excepcional', 'sobresaliente', 'muybueno', 'bueno', 'correcto'] as const).map((b) => (
                 <span key={b} className={`px-2.5 py-1 font-medium ${BAND_STYLE[b]}`}>
-                  {T[BAND_LABEL[b]][lang]} {b === 'excepcional' ? '≥92' : b === 'notable' ? '≥88' : b === 'muybueno' ? '≥84' : b === 'bueno' ? '≥80' : '<80'}
+                  {T[BAND_LABEL[b]][lang]} {b === 'excepcional' ? '≥93' : b === 'sobresaliente' ? '≥90' : b === 'muybueno' ? '≥87' : b === 'bueno' ? '≥84' : '<84'}
                 </span>
               ))}
             </div>
@@ -199,13 +201,21 @@ export function VinosPage({ onBack, onOpenBooking }: Props) {
             </button>
           ))}
         </div>
-        <input
-          type="text"
-          value={q}
-          onChange={(e) => setQ(e.target.value)}
-          placeholder={T.buscar[lang]}
-          className="mt-4 w-full max-w-md bg-stone-900 border border-stone-700 px-4 py-2.5 text-sm text-stone-200 placeholder-stone-500 focus:outline-none focus:border-[#D4A017]"
-        />
+        <div className="relative w-full">
+          <Search size={18} className="absolute left-4 top-1/2 -translate-y-1/2 text-stone-500" />
+          <input
+            type="text"
+            value={q}
+            onChange={(e) => setQ(e.target.value)}
+            placeholder={T.buscar[lang]}
+            className="w-full bg-stone-900 border border-stone-700 pl-12 pr-4 py-3.5 text-base text-stone-200 placeholder-stone-500 focus:outline-none focus:border-[#D4A017]"
+          />
+          {q.trim() && (
+            <span className="absolute right-4 top-1/2 -translate-y-1/2 text-xs text-[#D4A017]">
+              {filtrados.length} {filtrados.length === 1 ? 'vino' : 'vinos'}
+            </span>
+          )}
+        </div>
       </div>
 
       {/* Listado */}
@@ -226,7 +236,7 @@ export function VinosPage({ onBack, onOpenBooking }: Props) {
                 <div className={`shrink-0 w-14 h-14 flex flex-col items-center justify-center font-serif ${BAND_STYLE[v.banda]}`}>
                   {v.g !== null ? (
                     <>
-                      <span className="text-xl leading-none">{Math.round(v.g)}</span>
+                      <span className="text-lg leading-none">{v.g}</span>
                       <span className="text-[8px] uppercase tracking-wider mt-0.5 opacity-80">{T[BAND_LABEL[v.banda] ?? 'bCo'][lang]}</span>
                     </>
                   ) : (
@@ -246,6 +256,8 @@ export function VinosPage({ onBack, onOpenBooking }: Props) {
                   </div>
                   <div className="mt-1.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-stone-400">
                     {v.anada && <span><span className="text-stone-500">{T.anada[lang]}</span> {v.anada}{v.g !== null ? ` (${T.vendida[lang]})` : ''}</span>}
+                    {v.nf >= 2 && v.horq && <span>{v.nf} {T.nFuentes[lang]} · {v.horq[0]}–{v.horq[1]}</span>}
+                    {v.consenso && <span className="text-emerald-400/90">✓ {T.consenso[lang]}</span>}
                     {v.nf === 1 && v.g !== null && <span className="text-sky-400/80">{T.datoUnico[lang]}</span>}
                     {v.guardia && v.g !== null && <span className="text-amber-500/80">{T.revisar[lang]}</span>}
                     {v.g === null && <span className="text-stone-500">{T.historica[lang]}</span>}
