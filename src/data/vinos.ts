@@ -1,10 +1,10 @@
 // Generado desde /root/indice-g/datos/vinos_v1.json (scripts/exportar_web.py). NO editar a mano.
-// 169 vinos · 159 con Índice G · 24 multi-fuente · 10 históricas.
+// 171 vinos · 161 con Índice G · 30 multi-fuente · 10 históricas.
 
 export interface VinoG {
   nombre: string; bodega: string; do: string; subzona: string;
   anada: string; g: number | null; banda: string; estado: string; nf: number;
-  nota: string; guardia: boolean;
+  nota: string; guardia: boolean; otras: string[];
   fuentes: { f: string; fn: string; raw: number | null; anada: string; ed: string; url: string }[];
 }
 
@@ -21,6 +21,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023"
+  ],
   "fuentes": [
    {
     "f": "atkin",
@@ -44,6 +47,10 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023",
+   "2013"
+  ],
   "fuentes": [
    {
     "f": "atkin",
@@ -67,6 +74,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": true,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -90,6 +98,9 @@ export const VINOS: VinoG[] = [
   "nf": 2,
   "nota": "",
   "guardia": true,
+  "otras": [
+   "2020"
+  ],
   "fuentes": [
    {
     "f": "parker",
@@ -121,6 +132,10 @@ export const VINOS: VinoG[] = [
   "nf": 2,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023",
+   "2020"
+  ],
   "fuentes": [
    {
     "f": "parker",
@@ -152,6 +167,7 @@ export const VINOS: VinoG[] = [
   "nf": 2,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -183,6 +199,7 @@ export const VINOS: VinoG[] = [
   "nf": 2,
   "nota": "",
   "guardia": true,
+  "otras": [],
   "fuentes": [
    {
     "f": "atkin",
@@ -214,6 +231,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023"
+  ],
   "fuentes": [
    {
     "f": "atkin",
@@ -237,6 +257,10 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023",
+   "2016"
+  ],
   "fuentes": [
    {
     "f": "atkin",
@@ -260,6 +284,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2022"
+  ],
   "fuentes": [
    {
     "f": "atkin",
@@ -283,6 +310,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "atkin",
@@ -291,6 +319,32 @@ export const VINOS: VinoG[] = [
     "anada": "2022",
     "ed": "",
     "url": "https://bodegascastromartin.com/category/press?lang=en"
+   }
+  ]
+ },
+ {
+  "nombre": "Serra da Estrela",
+  "bodega": "Adegas Valmiñor",
+  "do": "Rías Baixas",
+  "subzona": "O Rosal",
+  "anada": "2025",
+  "g": 92.0,
+  "banda": "excepcional",
+  "estado": "dato_unico",
+  "nf": 1,
+  "nota": "",
+  "guardia": false,
+  "otras": [
+   "2024"
+  ],
+  "fuentes": [
+   {
+    "f": "we",
+    "fn": "Wine Enthusiast",
+    "raw": 92.0,
+    "anada": "2025",
+    "ed": "",
+    "url": "https://www.winemag.com/buying-guide/serra-da-estrela-2025-albarino-albarino-rias-baixas/"
    }
   ]
  },
@@ -306,6 +360,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -329,6 +384,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2005"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -337,29 +395,6 @@ export const VINOS: VinoG[] = [
     "anada": "2023",
     "ed": "Cata 2025",
     "url": "https://guiapenin.wine/guide/wine/as_sortes_2023_b/es"
-   }
-  ]
- },
- {
-  "nombre": "Pazo San Mauro",
-  "bodega": "Pazo San Mauro (Marqués de Vargas)",
-  "do": "Rías Baixas",
-  "subzona": "Condado do Tea",
-  "anada": "",
-  "g": 92.0,
-  "banda": "excepcional",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": false,
-  "fuentes": [
-   {
-    "f": "atkin",
-    "fn": "Tim Atkin",
-    "raw": 92.0,
-    "anada": "",
-    "ed": "",
-    "url": "https://araex.com/vinos/pazo-de-san-mauro/"
    }
   ]
  },
@@ -375,6 +410,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "atkin",
@@ -398,6 +434,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "atkin",
@@ -406,6 +443,30 @@ export const VINOS: VinoG[] = [
     "anada": "2022",
     "ed": "",
     "url": "https://www.bodeboca.it/vino/alberto-nanclares-2022"
+   }
+  ]
+ },
+ {
+  "nombre": "Mencía Expresión",
+  "bodega": "Regina Viarum",
+  "do": "Rías Baixas",
+  "subzona": "",
+  "anada": "2021",
+  "g": 92.0,
+  "banda": "excepcional",
+  "estado": "dato_unico",
+  "nf": 1,
+  "nota": "",
+  "guardia": true,
+  "otras": [],
+  "fuentes": [
+   {
+    "f": "we",
+    "fn": "Wine Enthusiast",
+    "raw": 92.0,
+    "anada": "2021",
+    "ed": "",
+    "url": "https://www.wineenthusiast.com/buying-guide/bodegas-regina-viarum-2021-expresion-mencia-mencia-ribeira-sacra/"
    }
   ]
  },
@@ -421,6 +482,7 @@ export const VINOS: VinoG[] = [
   "nf": 3,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -449,6 +511,32 @@ export const VINOS: VinoG[] = [
   ]
  },
  {
+  "nombre": "Valmiñor",
+  "bodega": "Adegas Valmiñor",
+  "do": "Rías Baixas",
+  "subzona": "O Rosal",
+  "anada": "2025",
+  "g": 91.0,
+  "banda": "notable",
+  "estado": "dato_unico",
+  "nf": 1,
+  "nota": "",
+  "guardia": false,
+  "otras": [
+   "2024"
+  ],
+  "fuentes": [
+   {
+    "f": "we",
+    "fn": "Wine Enthusiast",
+    "raw": 91.0,
+    "anada": "2025",
+    "ed": "",
+    "url": "https://www.winemag.com/buying-guide/valminor-2025-albarino-albarino-rias-baixas/"
+   }
+  ]
+ },
+ {
   "nombre": "La Fillaboa 1898",
   "bodega": "Bodegas Fillaboa",
   "do": "Rías Baixas",
@@ -460,6 +548,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": true,
+  "otras": [
+   "2019"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -468,6 +559,33 @@ export const VINOS: VinoG[] = [
     "anada": "2020",
     "ed": "",
     "url": "https://masaveubodegas.com/murua-and-fillaboa-triumph-in-the-guia-penin-2027?lang=en"
+   }
+  ]
+ },
+ {
+  "nombre": "Martín Códax",
+  "bodega": "Bodegas Martín Códax",
+  "do": "Rías Baixas",
+  "subzona": "Val do Salnés",
+  "anada": "2025",
+  "g": 90.0,
+  "banda": "notable",
+  "estado": "dato_unico",
+  "nf": 1,
+  "nota": "",
+  "guardia": false,
+  "otras": [
+   "2024",
+   "2018"
+  ],
+  "fuentes": [
+   {
+    "f": "we",
+    "fn": "Wine Enthusiast",
+    "raw": 90.0,
+    "anada": "2025",
+    "ed": "",
+    "url": "https://www.winemag.com/buying-guide/martin-codax-2025-albarino-albarino-rias-baixas/"
    }
   ]
  },
@@ -483,6 +601,11 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2022",
+   "2020",
+   "2011"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -491,29 +614,6 @@ export const VINOS: VinoG[] = [
     "anada": "2023",
     "ed": "2025",
     "url": "https://guiapenin.wine/guide/wine/zarate_el_palomar_2023_b_fb/en"
-   }
-  ]
- },
- {
-  "nombre": "Emilio Rojo",
-  "bodega": "Viña Meín - Emilio Rojo",
-  "do": "Ribeiro",
-  "subzona": "",
-  "anada": "2022",
-  "g": 90.0,
-  "banda": "notable",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": false,
-  "fuentes": [
-   {
-    "f": "penin",
-    "fn": "Guía Peñín",
-    "raw": 95.0,
-    "anada": "2022",
-    "ed": "Guía Peñín 2026",
-    "url": "https://guiapenin.wine/guide/wine/emilio_rojo_2022_b/en"
    }
   ]
  },
@@ -529,6 +629,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": true,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -552,6 +653,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -575,6 +677,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -598,6 +701,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -621,6 +725,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2022"
+  ],
   "fuentes": [
    {
     "f": "atkin",
@@ -629,6 +736,38 @@ export const VINOS: VinoG[] = [
     "anada": "2024",
     "ed": "",
     "url": "https://www.bodeboca.com/vino/turonia-2024"
+   }
+  ]
+ },
+ {
+  "nombre": "Emilio Rojo",
+  "bodega": "Viña Meín - Emilio Rojo",
+  "do": "Ribeiro",
+  "subzona": "",
+  "anada": "2022",
+  "g": 89.4,
+  "banda": "notable",
+  "estado": "ok",
+  "nf": 2,
+  "nota": "",
+  "guardia": false,
+  "otras": [],
+  "fuentes": [
+   {
+    "f": "penin",
+    "fn": "Guía Peñín",
+    "raw": 95.0,
+    "anada": "2022",
+    "ed": "Guía Peñín 2026",
+    "url": "https://guiapenin.wine/guide/wine/emilio_rojo_2022_b/en"
+   },
+   {
+    "f": "we",
+    "fn": "Wine Enthusiast",
+    "raw": 93.0,
+    "anada": "2022",
+    "ed": "",
+    "url": "https://www.wineenthusiast.com/buying-guide/emilio-rojo-2022-castes-branco-white-blend-ribeiro/"
    }
   ]
  },
@@ -644,6 +783,7 @@ export const VINOS: VinoG[] = [
   "nf": 2,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "atkin",
@@ -675,6 +815,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2021"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -698,6 +841,10 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2022",
+   "2020"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -721,6 +868,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -729,29 +877,6 @@ export const VINOS: VinoG[] = [
     "anada": "2022",
     "ed": "Guía Peñín 2025",
     "url": "https://guiapenin.wine/guide/wine/el_paraguas_atlantico_2022_b/en"
-   }
-  ]
- },
- {
-  "nombre": "O Gran Meín",
-  "bodega": "Viña Meín - Emilio Rojo",
-  "do": "Ribeiro",
-  "subzona": "",
-  "anada": "2022",
-  "g": 88.0,
-  "banda": "notable",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": false,
-  "fuentes": [
-   {
-    "f": "penin",
-    "fn": "Guía Peñín",
-    "raw": 94.0,
-    "anada": "2022",
-    "ed": "Guía Peñín 2026",
-    "url": "https://guiapenin.wine/guide/wine/o_gran_mein_2022_t/en"
    }
   ]
  },
@@ -767,6 +892,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": true,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -790,6 +916,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -813,6 +940,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -836,6 +964,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -859,6 +988,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": true,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -882,6 +1012,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -905,6 +1036,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": true,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -928,6 +1060,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2011"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -951,6 +1086,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -959,29 +1095,6 @@ export const VINOS: VinoG[] = [
     "anada": "2023",
     "ed": "Cata 2025",
     "url": "https://guiapenin.wine/guide/wine/asadoira_2023_b/es"
-   }
-  ]
- },
- {
-  "nombre": "Godeval Revival",
-  "bodega": "Bodegas Godeval",
-  "do": "Valdeorras",
-  "subzona": "",
-  "anada": "2023",
-  "g": 88.0,
-  "banda": "notable",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": false,
-  "fuentes": [
-   {
-    "f": "penin",
-    "fn": "Guía Peñín",
-    "raw": 94.0,
-    "anada": "2023",
-    "ed": "Cata 2025",
-    "url": "https://guiapenin.wine/guide/wine/godeval_revival_2023_b/es"
    }
   ]
  },
@@ -997,6 +1110,7 @@ export const VINOS: VinoG[] = [
   "nf": 3,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1025,6 +1139,102 @@ export const VINOS: VinoG[] = [
   ]
  },
  {
+  "nombre": "O Gran Meín",
+  "bodega": "Viña Meín - Emilio Rojo",
+  "do": "Ribeiro",
+  "subzona": "",
+  "anada": "2022",
+  "g": 87.4,
+  "banda": "muybueno",
+  "estado": "ok",
+  "nf": 2,
+  "nota": "",
+  "guardia": false,
+  "otras": [],
+  "fuentes": [
+   {
+    "f": "penin",
+    "fn": "Guía Peñín",
+    "raw": 94.0,
+    "anada": "2022",
+    "ed": "Guía Peñín 2026",
+    "url": "https://guiapenin.wine/guide/wine/o_gran_mein_2022_t/en"
+   },
+   {
+    "f": "we",
+    "fn": "Wine Enthusiast",
+    "raw": 91.0,
+    "anada": "2022",
+    "ed": "",
+    "url": "https://www.wineenthusiast.com/buying-guide/vina-mein-2022-o-gran-mein-tinto-red-blend-ribeiro/"
+   }
+  ]
+ },
+ {
+  "nombre": "Godeval Revival",
+  "bodega": "Bodegas Godeval",
+  "do": "Valdeorras",
+  "subzona": "",
+  "anada": "2023",
+  "g": 86.9,
+  "banda": "muybueno",
+  "estado": "ok",
+  "nf": 2,
+  "nota": "",
+  "guardia": false,
+  "otras": [],
+  "fuentes": [
+   {
+    "f": "penin",
+    "fn": "Guía Peñín",
+    "raw": 94.0,
+    "anada": "2023",
+    "ed": "Cata 2025",
+    "url": "https://guiapenin.wine/guide/wine/godeval_revival_2023_b/es"
+   },
+   {
+    "f": "we",
+    "fn": "Wine Enthusiast",
+    "raw": 93.0,
+    "anada": "2023",
+    "ed": "",
+    "url": "https://www.wineenthusiast.com/buying-guide/godeval-2023-revival-godello-godello-valdeorras/"
+   }
+  ]
+ },
+ {
+  "nombre": "Pazo San Mauro",
+  "bodega": "Pazo San Mauro (Marqués de Vargas)",
+  "do": "Rías Baixas",
+  "subzona": "Condado do Tea",
+  "anada": "2020",
+  "g": 86.7,
+  "banda": "muybueno",
+  "estado": "ok",
+  "nf": 2,
+  "nota": "",
+  "guardia": true,
+  "otras": [],
+  "fuentes": [
+   {
+    "f": "atkin",
+    "fn": "Tim Atkin",
+    "raw": 92.0,
+    "anada": "",
+    "ed": "",
+    "url": "https://araex.com/vinos/pazo-de-san-mauro/"
+   },
+   {
+    "f": "we",
+    "fn": "Wine Enthusiast",
+    "raw": 88.0,
+    "anada": "2020",
+    "ed": "",
+    "url": "https://www.winemag.com/buying-guide/pazo-san-mauro-2020-albarino-rias-baixas/"
+   }
+  ]
+ },
+ {
   "nombre": "Zárate Albariño",
   "bodega": "Zárate",
   "do": "Rías Baixas",
@@ -1036,6 +1246,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2015"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -1059,6 +1272,10 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2021",
+   "2019"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -1082,6 +1299,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2020"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -1105,6 +1325,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1128,6 +1349,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1151,6 +1373,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1174,6 +1397,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2021"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -1197,6 +1423,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": true,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1220,6 +1447,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1243,6 +1471,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": true,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1266,6 +1495,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1289,6 +1519,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": true,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1312,6 +1543,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1335,6 +1567,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1358,6 +1591,10 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": true,
+  "otras": [
+   "2018",
+   "2012"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -1381,6 +1618,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": true,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1404,6 +1642,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1427,6 +1666,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1435,52 +1675,6 @@ export const VINOS: VinoG[] = [
     "anada": "2024",
     "ed": "Cata 2025",
     "url": "https://guiapenin.wine/guide/wine/louro_do_bolo_godello_2024_b/es"
-   }
-  ]
- },
- {
-  "nombre": "Godeval 1986",
-  "bodega": "Bodegas Godeval",
-  "do": "Valdeorras",
-  "subzona": "",
-  "anada": "2024",
-  "g": 86.0,
-  "banda": "muybueno",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": false,
-  "fuentes": [
-   {
-    "f": "penin",
-    "fn": "Guía Peñín",
-    "raw": 93.0,
-    "anada": "2024",
-    "ed": "Cata 2025",
-    "url": "https://guiapenin.wine/guide/wine/godeval_1986_2024_b/es"
-   }
-  ]
- },
- {
-  "nombre": "Avancia Godello",
-  "bodega": "Bodegas Avancia",
-  "do": "Valdeorras",
-  "subzona": "",
-  "anada": "2023",
-  "g": 86.0,
-  "banda": "muybueno",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": false,
-  "fuentes": [
-   {
-    "f": "penin",
-    "fn": "Guía Peñín",
-    "raw": 93.0,
-    "anada": "2023",
-    "ed": "Cata 2024",
-    "url": "https://guiapenin.wine/guide/wine/avancia_godello_2023_b/es"
    }
   ]
  },
@@ -1496,6 +1690,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1519,6 +1714,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1542,6 +1738,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1565,6 +1762,7 @@ export const VINOS: VinoG[] = [
   "nf": 3,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1593,6 +1791,38 @@ export const VINOS: VinoG[] = [
   ]
  },
  {
+  "nombre": "Godeval 1986",
+  "bodega": "Bodegas Godeval",
+  "do": "Valdeorras",
+  "subzona": "",
+  "anada": "2024",
+  "g": 84.9,
+  "banda": "muybueno",
+  "estado": "ok",
+  "nf": 2,
+  "nota": "",
+  "guardia": false,
+  "otras": [],
+  "fuentes": [
+   {
+    "f": "penin",
+    "fn": "Guía Peñín",
+    "raw": 93.0,
+    "anada": "2024",
+    "ed": "Cata 2025",
+    "url": "https://guiapenin.wine/guide/wine/godeval_1986_2024_b/es"
+   },
+   {
+    "f": "we",
+    "fn": "Wine Enthusiast",
+    "raw": 91.0,
+    "anada": "2024",
+    "ed": "",
+    "url": "https://www.wineenthusiast.com/buying-guide/godeval-2024-1986-godello-godello-valdeorras/"
+   }
+  ]
+ },
+ {
   "nombre": "A Coroa 200 Cestos",
   "bodega": "Adega A Coroa",
   "do": "Valdeorras",
@@ -1604,6 +1834,7 @@ export const VINOS: VinoG[] = [
   "nf": 2,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1624,6 +1855,38 @@ export const VINOS: VinoG[] = [
   ]
  },
  {
+  "nombre": "Avancia Godello",
+  "bodega": "Bodegas Avancia",
+  "do": "Valdeorras",
+  "subzona": "",
+  "anada": "2023",
+  "g": 84.3,
+  "banda": "muybueno",
+  "estado": "ok",
+  "nf": 2,
+  "nota": "",
+  "guardia": false,
+  "otras": [],
+  "fuentes": [
+   {
+    "f": "penin",
+    "fn": "Guía Peñín",
+    "raw": 93.0,
+    "anada": "2023",
+    "ed": "Cata 2024",
+    "url": "https://guiapenin.wine/guide/wine/avancia_godello_2023_b/es"
+   },
+   {
+    "f": "we",
+    "fn": "Wine Enthusiast",
+    "raw": 94.0,
+    "anada": "2023",
+    "ed": "",
+    "url": "https://www.wineenthusiast.com/buying-guide/avancia-2023-old-vines-godello-godello-valdeorras/"
+   }
+  ]
+ },
+ {
   "nombre": "Mar de Frades Albariño",
   "bodega": "Bodegas Mar de Frades",
   "do": "Rías Baixas",
@@ -1635,6 +1898,11 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023",
+   "2022",
+   "2020"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -1658,6 +1926,10 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2020",
+   "2018"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -1681,6 +1953,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2022"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -1704,6 +1979,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2018"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -1727,6 +2005,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1750,6 +2029,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1773,6 +2053,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1796,6 +2077,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1819,6 +2101,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1842,6 +2125,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1865,6 +2149,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2010"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -1888,6 +2175,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2021"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -1911,6 +2201,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2019"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -1934,6 +2227,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1957,6 +2251,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -1980,6 +2275,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -2003,6 +2299,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -2026,6 +2323,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -2034,6 +2332,30 @@ export const VINOS: VinoG[] = [
     "anada": "2024",
     "ed": "",
     "url": "https://guiapenin.wine/guide/wine/1583_albarino_de_fefinanes_2024_b/es"
+   }
+  ]
+ },
+ {
+  "nombre": "Castro Martin Family Estate Selection",
+  "bodega": "Bodegas Castro Martin",
+  "do": "Rías Baixas",
+  "subzona": "",
+  "anada": "2013",
+  "g": 84.0,
+  "banda": "muybueno",
+  "estado": "dato_unico",
+  "nf": 1,
+  "nota": "",
+  "guardia": true,
+  "otras": [],
+  "fuentes": [
+   {
+    "f": "we",
+    "fn": "Wine Enthusiast",
+    "raw": 84.0,
+    "anada": "2013",
+    "ed": "",
+    "url": "https://www.wineenthusiast.com/buying-guide/castro-martin-2013-family-estate-selection-albarino-rias-baixas/"
    }
   ]
  },
@@ -2049,6 +2371,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -2072,6 +2397,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2021"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -2095,6 +2423,10 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2021",
+   "2020"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -2118,6 +2450,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -2141,6 +2474,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -2164,6 +2498,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -2187,6 +2522,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -2210,6 +2548,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -2233,6 +2572,11 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023",
+   "2022",
+   "2016"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -2256,6 +2600,10 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023",
+   "2014"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -2279,6 +2627,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2009"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -2302,6 +2653,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -2325,6 +2677,10 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023",
+   "2022"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -2348,6 +2704,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -2371,6 +2728,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2022"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -2394,6 +2754,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -2417,6 +2778,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -2440,6 +2802,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -2463,6 +2826,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2021"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -2486,6 +2852,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -2509,6 +2876,10 @@ export const VINOS: VinoG[] = [
   "nf": 2,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2021",
+   "2020"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -2540,6 +2911,9 @@ export const VINOS: VinoG[] = [
   "nf": 2,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -2571,6 +2945,9 @@ export const VINOS: VinoG[] = [
   "nf": 4,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023"
+  ],
   "fuentes": [
    {
     "f": "atkin",
@@ -2589,20 +2966,20 @@ export const VINOS: VinoG[] = [
     "url": "https://hgabodegas.com/producto/altos-de-torona-albarino"
    },
    {
-    "f": "penin",
-    "fn": "Guía Peñín",
-    "raw": 90.0,
-    "anada": "2024",
-    "ed": "2025",
-    "url": "https://guiapenin.wine/guide/wine/altos_de_torona_albarino_2024_b/en"
-   },
-   {
     "f": "decanter",
     "fn": "Decanter",
     "raw": 91.0,
     "anada": "2024",
     "ed": "",
     "url": "https://www.decanter.com/wine-reviews/spain/galicia/altos-de-torona-albarino-rias-baixas-galicia-spain-2024-96998/"
+   },
+   {
+    "f": "penin",
+    "fn": "Guía Peñín",
+    "raw": 90.0,
+    "anada": "2024",
+    "ed": "2025",
+    "url": "https://guiapenin.wine/guide/wine/altos_de_torona_albarino_2024_b/en"
    }
   ]
  },
@@ -2618,6 +2995,9 @@ export const VINOS: VinoG[] = [
   "nf": 2,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -2649,6 +3029,10 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023",
+   "2020"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -2672,6 +3056,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2022"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -2695,6 +3082,10 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2022",
+   "2020"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -2718,6 +3109,10 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023",
+   "2018"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -2741,6 +3136,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -2764,6 +3162,7 @@ export const VINOS: VinoG[] = [
   "nf": 2,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -2795,6 +3194,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -2803,29 +3203,6 @@ export const VINOS: VinoG[] = [
     "anada": "2024",
     "ed": "2025",
     "url": "https://guiapenin.wine/guide/wine/senorio_de_rubios_albarino_2024_b/en"
-   }
-  ]
- },
- {
-  "nombre": "Serra da Estrela",
-  "bodega": "Adegas Valmiñor",
-  "do": "Rías Baixas",
-  "subzona": "O Rosal",
-  "anada": "2024",
-  "g": 80.0,
-  "banda": "bueno",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": false,
-  "fuentes": [
-   {
-    "f": "penin",
-    "fn": "Guía Peñín",
-    "raw": 90.0,
-    "anada": "2024",
-    "ed": "2025",
-    "url": "https://guiapenin.wine/guide/wine/serra_da_estrela_2024_b/en"
    }
   ]
  },
@@ -2841,6 +3218,10 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023",
+   "2018"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -2864,6 +3245,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -2887,6 +3269,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -2910,6 +3293,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2022"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -2933,6 +3319,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -2941,29 +3328,6 @@ export const VINOS: VinoG[] = [
     "anada": "2023",
     "ed": "2025",
     "url": "https://guiapenin.wine/guide/wine/troupe_2023_b/en"
-   }
-  ]
- },
- {
-  "nombre": "Martín Códax",
-  "bodega": "Bodegas Martín Códax",
-  "do": "Rías Baixas",
-  "subzona": "Val do Salnés",
-  "anada": "2024",
-  "g": 80.0,
-  "banda": "bueno",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": false,
-  "fuentes": [
-   {
-    "f": "penin",
-    "fn": "Guía Peñín",
-    "raw": 90.0,
-    "anada": "2024",
-    "ed": "2025",
-    "url": "https://guiapenin.wine/guide/wine/martin_codax_2024_b/en"
    }
   ]
  },
@@ -2979,6 +3343,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -3002,6 +3369,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3025,6 +3393,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3048,6 +3417,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3071,6 +3441,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3094,6 +3465,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2022"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -3117,6 +3491,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3140,6 +3515,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": true,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3163,6 +3539,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3186,6 +3563,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3209,6 +3587,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2021"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -3232,6 +3613,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3255,6 +3637,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3278,6 +3661,7 @@ export const VINOS: VinoG[] = [
   "nf": 3,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3317,6 +3701,7 @@ export const VINOS: VinoG[] = [
   "nf": 2,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3348,6 +3733,7 @@ export const VINOS: VinoG[] = [
   "nf": 2,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3379,6 +3765,9 @@ export const VINOS: VinoG[] = [
   "nf": 2,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -3410,6 +3799,7 @@ export const VINOS: VinoG[] = [
   "nf": 2,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3441,6 +3831,9 @@ export const VINOS: VinoG[] = [
   "nf": 2,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2022"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -3472,6 +3865,10 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023",
+   "2019"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -3495,6 +3892,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3518,6 +3916,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3541,6 +3940,10 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2022",
+   "2021"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -3549,29 +3952,6 @@ export const VINOS: VinoG[] = [
     "anada": "2024",
     "ed": "2025",
     "url": "https://guiapenin.wine/guide/wine/torre_la_moreira_2024_b/en"
-   }
-  ]
- },
- {
-  "nombre": "Valmiñor",
-  "bodega": "Adegas Valmiñor",
-  "do": "Rías Baixas",
-  "subzona": "O Rosal",
-  "anada": "2024",
-  "g": 78.0,
-  "banda": "correcto",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": false,
-  "fuentes": [
-   {
-    "f": "penin",
-    "fn": "Guía Peñín",
-    "raw": 89.0,
-    "anada": "2024",
-    "ed": "2025",
-    "url": "https://guiapenin.wine/guide/wine/valminor_2024_b/en"
    }
   ]
  },
@@ -3587,6 +3967,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3610,6 +3991,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -3633,6 +4017,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3656,6 +4041,9 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2022"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -3679,6 +4067,7 @@ export const VINOS: VinoG[] = [
   "nf": 2,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3710,6 +4099,10 @@ export const VINOS: VinoG[] = [
   "nf": 2,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023",
+   "2020"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -3741,6 +4134,7 @@ export const VINOS: VinoG[] = [
   "nf": 2,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3772,6 +4166,10 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [
+   "2023",
+   "2021"
+  ],
   "fuentes": [
    {
     "f": "penin",
@@ -3795,6 +4193,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3818,6 +4217,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3841,6 +4241,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3864,6 +4265,7 @@ export const VINOS: VinoG[] = [
   "nf": 1,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3887,6 +4289,7 @@ export const VINOS: VinoG[] = [
   "nf": 2,
   "nota": "",
   "guardia": false,
+  "otras": [],
   "fuentes": [
    {
     "f": "penin",
@@ -3918,6 +4321,7 @@ export const VINOS: VinoG[] = [
   "nf": 0,
   "nota": "La puntuación corresponde a una añada que ya no está a la venta (verificado contra la web de la bodega).",
   "guardia": true,
+  "otras": [],
   "fuentes": []
  },
  {
@@ -3932,6 +4336,7 @@ export const VINOS: VinoG[] = [
   "nf": 0,
   "nota": "La puntuación corresponde a una añada que ya no está a la venta (verificado contra la web de la bodega).",
   "guardia": true,
+  "otras": [],
   "fuentes": []
  },
  {
@@ -3946,6 +4351,7 @@ export const VINOS: VinoG[] = [
   "nf": 0,
   "nota": "La puntuación corresponde a una añada que ya no está a la venta (verificado contra la web de la bodega).",
   "guardia": true,
+  "otras": [],
   "fuentes": []
  },
  {
@@ -3960,6 +4366,7 @@ export const VINOS: VinoG[] = [
   "nf": 0,
   "nota": "La puntuación corresponde a una añada que ya no está a la venta (verificado contra la web de la bodega).",
   "guardia": true,
+  "otras": [],
   "fuentes": []
  },
  {
@@ -3974,6 +4381,7 @@ export const VINOS: VinoG[] = [
   "nf": 0,
   "nota": "La puntuación corresponde a una añada que ya no está a la venta (verificado contra la web de la bodega).",
   "guardia": true,
+  "otras": [],
   "fuentes": []
  },
  {
@@ -3988,6 +4396,7 @@ export const VINOS: VinoG[] = [
   "nf": 0,
   "nota": "La puntuación corresponde a una añada que ya no está a la venta (verificado contra la web de la bodega).",
   "guardia": true,
+  "otras": [],
   "fuentes": []
  },
  {
@@ -4002,6 +4411,7 @@ export const VINOS: VinoG[] = [
   "nf": 0,
   "nota": "La puntuación corresponde a una añada que ya no está a la venta (verificado contra la web de la bodega).",
   "guardia": true,
+  "otras": [],
   "fuentes": []
  },
  {
@@ -4016,6 +4426,7 @@ export const VINOS: VinoG[] = [
   "nf": 0,
   "nota": "La puntuación corresponde a una añada que ya no está a la venta (verificado contra la web de la bodega).",
   "guardia": true,
+  "otras": [],
   "fuentes": []
  },
  {
@@ -4030,6 +4441,7 @@ export const VINOS: VinoG[] = [
   "nf": 0,
   "nota": "La puntuación corresponde a una añada que ya no está a la venta (verificado contra la web de la bodega).",
   "guardia": true,
+  "otras": [],
   "fuentes": []
  },
  {
@@ -4044,6 +4456,7 @@ export const VINOS: VinoG[] = [
   "nf": 0,
   "nota": "La puntuación corresponde a una añada que ya no está a la venta (verificado contra la web de la bodega).",
   "guardia": true,
+  "otras": [],
   "fuentes": []
  }
 ];

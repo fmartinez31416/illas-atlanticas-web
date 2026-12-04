@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { ArrowLeft, ExternalLink, FlaskConical, Scale } from 'lucide-react';
+import { ArrowLeft, ChevronDown, ExternalLink, FlaskConical, Scale } from 'lucide-react';
 import { VINOS } from '../data/vinos';
 import { useI18n } from '../i18n/LangContext';
 
@@ -9,9 +9,9 @@ const T: Record<string, { es: string; en: string; gl: string }> = {
   kicker: { es: 'Índice G · Guía del vino de Galicia', en: 'Índice G · Galician wine guide', gl: 'Índice G · Guía do viño de Galicia' },
   titulo: { es: 'El vino de Galicia, medido', en: 'The wine of Galicia, measured', gl: 'O viño de Galicia, medido' },
   intro: {
-    es: 'No catamos: medimos. El Índice G agrega las puntuaciones publicadas por las guías y críticos de referencia —Peñín, Tim Atkin, Wine Advocate, James Suckling, Decanter e International Wine Challenge— con un método propio, público y reproducible. Cada nota enlaza a su fuente: cualquiera puede comprobarla. No vendemos vino ni aceptamos publicidad de bodegas.',
-    en: 'We do not taste: we measure. The Índice G aggregates the scores published by the leading guides and critics —Peñín, Tim Atkin, Wine Advocate, James Suckling, Decanter and the International Wine Challenge— with our own public, reproducible method. Every note links to its source: anyone can check it. We sell no wine and take no advertising from wineries.',
-    gl: 'Non catamos: medimos. O Índice G agrega as puntuacións publicadas polas guías e críticos de referencia —Peñín, Tim Atkin, Wine Advocate, James Suckling, Decanter e International Wine Challenge— cun método propio, público e reproducible. Cada nota liga coa súa fonte: calquera pode comprobala. Non vendemos viño nin aceptamos publicidade de adegas.',
+    es: 'No catamos: medimos. El Índice G agrega las puntuaciones publicadas por las guías y críticos de referencia —Peñín, Tim Atkin, Wine Advocate, James Suckling, Decanter, International Wine Challenge y Wine Enthusiast— con un método propio, público y reproducible. Cada nota enlaza a su fuente: cualquiera puede comprobarla. No vendemos vino ni aceptamos publicidad de bodegas.',
+    en: 'We do not taste: we measure. The Índice G aggregates the scores published by the leading guides and critics —Peñín, Tim Atkin, Wine Advocate, James Suckling, Decanter, the International Wine Challenge and Wine Enthusiast— with our own public, reproducible method. Every note links to its source: anyone can check it. We sell no wine and take no advertising from wineries.',
+    gl: 'Non catamos: medimos. O Índice G agrega as puntuacións publicadas polas guías e críticos de referencia —Peñín, Tim Atkin, Wine Advocate, James Suckling, Decanter, International Wine Challenge e Wine Enthusiast— cun método propio, público e reproducible. Cada nota liga coa súa fonte: calquera pode comprobala. Non vendemos viño nin aceptamos publicidade de adegas.',
   },
   formula: { es: 'G = P̂ − 1,5·σ', en: 'G = P̂ − 1.5·σ', gl: 'G = P̂ − 1,5·σ' },
   formulaTxt: {
@@ -46,6 +46,11 @@ const T: Record<string, { es: string; en: string; gl: string }> = {
   anada: { es: 'Añada', en: 'Vintage', gl: 'Anada' },
   fuentes: { es: 'Fuentes', en: 'Sources', gl: 'Fontes' },
   datoUnico: { es: 'Dato único · G provisional', en: 'Single source · provisional G', gl: 'Dato único · G provisional' },
+  ficha: { es: 'Ficha del vino', en: 'Wine profile', gl: 'Ficha do viño' },
+  anadasAnt: { es: 'Añadas anteriores', en: 'Earlier vintages', gl: 'Anadas anteriores' },
+  eOk: { es: 'Consenso entre fuentes independientes: el G es la cifra de calidad del vino.', en: 'Consensus among independent sources: G is this wine\u2019s quality figure.', gl: 'Consenso entre fontes independentes: o G é a cifra de calidade do viño.' },
+  eUnico: { es: 'Una sola fuente: la nota se muestra como dato único y provisional, a la espera de una segunda opinión independiente.', en: 'A single source: the score is shown as a provisional data point awaiting a second independent opinion.', gl: 'Unha soa fonte: a nota móstrase como dato único e provisional, á espera dunha segunda opinión independente.' },
+  eHist: { es: 'La añada puntuada ya no está a la venta: se retira el G y se conserva el registro.', en: 'The scored vintage is no longer on sale: the G is withdrawn and the record kept.', gl: 'A anada puntuada xa non está á venda: retírase o G e consérvase o rexistro.' },
   historica: { es: 'Añada histórica', en: 'Historic vintage', gl: 'Anada histórica' },
   revisar: { es: 'añada por confirmar', en: 'vintage to confirm', gl: 'anada por confirmar' },
   sinNota: { es: 'sin nota todavía', en: 'no score yet', gl: 'sen nota aínda' },
@@ -96,6 +101,7 @@ export function VinosPage({ onBack, onOpenBooking }: Props) {
   const { lang } = useI18n();
   const [doSel, setDoSel] = useState<string>('Todas');
   const [q, setQ] = useState('');
+  const [abierta, setAbierta] = useState<string | null>(null);
 
   const dos = useMemo(() => {
     const mapa = new Map<string, number>();
@@ -204,8 +210,17 @@ export function VinosPage({ onBack, onOpenBooking }: Props) {
       {/* Listado */}
       <div className="max-w-6xl mx-auto px-4 sm:px-6 pb-16">
         <div className="space-y-3">
-          {filtrados.map((v) => (
-            <div key={v.nombre + v.do + v.anada} className="border border-stone-800 bg-stone-900/30 hover:border-stone-700 transition-colors p-4 sm:p-5">
+          {filtrados.map((v) => {
+            const key = v.nombre + v.do + v.anada;
+            const open = abierta === key;
+            return (
+            <div key={key} className="border border-stone-800 bg-stone-900/30 hover:border-stone-700 transition-colors">
+              <button
+                type="button"
+                onClick={() => setAbierta(open ? null : key)}
+                aria-expanded={open}
+                className="w-full text-left p-4 sm:p-5 cursor-pointer"
+              >
               <div className="flex items-start gap-4">
                 <div className={`shrink-0 w-14 h-14 flex flex-col items-center justify-center font-serif ${BAND_STYLE[v.banda]}`}>
                   {v.g !== null ? (
@@ -230,7 +245,26 @@ export function VinosPage({ onBack, onOpenBooking }: Props) {
                     {v.g === null && <span className="text-stone-500">{T.historica[lang]}</span>}
                   </div>
                   {v.nota && <p className="mt-2 text-xs text-stone-500 italic leading-relaxed">{v.nota}</p>}
-                  <div className="mt-2.5 flex flex-wrap gap-2">
+                </div>
+                <ChevronDown size={18} className={`mt-5 shrink-0 text-stone-500 transition-transform ${open ? 'rotate-180' : ''}`} />
+              </div>
+              </button>
+              {open && (
+                <div className="px-4 sm:px-5 pb-5 pt-0 border-t border-stone-800/60">
+                  <p className="mt-3 text-xs leading-relaxed text-stone-400">
+                    {v.estado === 'ok' ? T.eOk[lang] : v.estado === 'anada_historica' ? T.eHist[lang] : T.eUnico[lang]}
+                  </p>
+                  {v.otras && v.otras.length > 0 && (
+                    <div className="mt-3">
+                      <p className="text-[10px] uppercase tracking-wider text-stone-500">{T.anadasAnt[lang]}</p>
+                      <div className="mt-1.5 flex flex-wrap gap-2">
+                        {v.otras.map((a) => (
+                          <span key={a} className="border border-stone-700 px-2.5 py-1 text-xs text-stone-300">{a}</span>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                  <div className="mt-4 flex flex-wrap gap-2">
                     {v.fuentes.map((f, i) => (
                       <a
                         key={i}
@@ -246,9 +280,10 @@ export function VinosPage({ onBack, onOpenBooking }: Props) {
                     ))}
                   </div>
                 </div>
-              </div>
+              )}
             </div>
-          ))}
+            );
+          })}
           {filtrados.length === 0 && (
             <p className="text-stone-500 text-sm py-10 text-center">{T.sinResultados[lang]}</p>
           )}
