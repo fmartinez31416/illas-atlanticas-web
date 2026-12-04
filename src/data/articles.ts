@@ -17,6 +17,75 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
   {
+    id: '23',
+    slug: 'dos-orillas-ria-arousa',
+    category: 'Guías & Entorno',
+    title: 'Las dos caras de la ría de Arousa: Barbanza frente a O Salnés',
+    excerpt: 'Dos orillas, dos ritmos: Barbanza al norte —granito, puerto y oficio— y O Salnés al sur —playa, albariño y temporada alta. Guía para decidir dónde alojarse en la ría de Arousa, también en invierno.',
+    readTime: '5 min de lectura',
+    date: 'Diciembre 2026',
+    author: 'Cuaderno Atlántico',
+    tags: ['Ría de Arousa', 'Barbanza', 'O Salnés', 'Invierno'],
+    featured: false,
+    cover: 'https://illasatlanticasatico.es/fotos/mapa_ria_arousa_dos_orillas.png',
+    content: `# Las dos caras de la ría de Arousa: Barbanza frente a O Salnés
+
+Quien se pregunta qué ver en la ría de Arousa suele empezar por el mapa, y el mapa da ya la primera lección: la ría es la más amplia de las gallegas, y sus dos orillas no se parecen. Al norte, la península del Barbanza mira al agua desde el granito, el puerto y el oficio. Al sur, O Salnés se tiende en playas abiertas, viñedo de albariño y un litoral pensado para el verano. Elegir orilla no es una cuestión de kilómetros: es elegir ritmo. Y entre una y otra no hay un salto de barrio, sino una ría entera que rodear.
+
+Esa es la tesis de fondo: una ría, dos caracteres. Quien decide dónde alojarse en las Rías Baixas está decidiendo, antes que una casa, de qué lado del agua quiere despertarse. Arousa no es un paisaje simétrico: es un estuario ancho que ha criado dos maneras distintas de vivir el mar, separadas por unos kilómetros de agua que obligan a tomar partido.
+
+## La orilla norte de la ría de Arousa: Barbanza, granito y oficio
+
+La orilla norte es la del trabajo. Aguiño, Ribeira, Corrubedo y Rianxo forman una cornisa donde la ría no es decorado, sino sustento. El ritmo lo marca la marea: la flota entra y sale, la plaza de abastos despacha por la mañana y el puerto nunca se detiene del todo. Ribeira concentra el pulso: su lonja es el puerto de bajura más importante de Europa, y durante todo el día descarga el pescado y el marisco que la flota arranca al mar. Conviene aclarar una cosa para no equivocarse: en la lonja no se compra. La subasta es asunto de profesionales; el público adquiere el pescado y el marisco en la plaza de abastos de Ribeira, por la mañana, con la mercancía recién salida del agua.
+
+Aguiño aporta el percebe, con fama de estar entre los mejores de Galicia y gestionado hoy con planes de explotación que cuidan el recurso. Es un oficio de rompiente que esta bitácora ha contado con detalle: la roca al descubierto en la bajamar, el mar de fondo y el tiempo justo entre mareas. Desde el puerto de Aguiño se puede, además, cruzar a Ons: la isla queda al otro lado de la bocana, ya en el Atlántico.
+
+Corrubedo cierra la orilla por el oeste con su parque natural: 996 hectáreas protegidas por el Decreto 139/1992, de 5 de junio, y sitio Ramsar desde 1993. Allí la duna móvil —alrededor de un kilómetro de largo, 250 metros de ancho y 15 de alto— convive con dos lagunas, la dulce de Vixán y la salobre de Carregal, y con las playas de A Ladeira y O Vilar. Es el Barbanza que no se ve desde el paseo marítimo: paisaje protegido a diez minutos en coche desde Aguiño. Las playas de la casa quedan aún más cerca, a un paseo de tres minutos andando, y Santiago de Compostela, a menos de una hora.
+
+## La orilla sur de la ría de Arousa: O Salnés, playa y albariño
+
+La orilla sur mira al sol de otro modo. O Grove, Sanxenxo, A Lanzada y Cambados forman el litoral clásico de sol y playa de las Rías Baixas: playas grandes y abiertas, más oferta de alojamiento y restauración y, también, más concurrencia. Sanxenxo concentra buena parte de esa oferta y de esa concurrencia. A Lanzada es el emblema: arena larga y horizonte despejado, playa de verano en toda regla.
+
+Aquí el mar comparte protagonismo con la viña. El albariño de la subzona O Salnés, dentro de la DO Rías Baixas, da a esta orilla su otro carácter: el de las bodegas, los pueblos de piedra y la mesa puesta con calma. Cambados, capital histórica del albariño, resume bien ese doble pulso entre la playa y la copa. Es la orilla de la temporada alta, de las terrazas y de los atardeceres largos sobre la arena.
+
+## La ría por dentro: el agua hay que rodearla
+
+Entre las dos orillas está la ría, y la ría no se cruza en un salto. De Aguiño a A Lanzada hay que rodearla, por carretera, con el agua siempre de por medio. Es la lección que esta bitácora llama la ilusión de la línea recta: los mapas y las isocronas de las plataformas dibujan distancias cortas que el territorio desmiente en cuanto uno se pone al volante.
+
+Esa anchura no es un obstáculo: es la razón de que existan dos mundos distintos. La ría de Arousa, la más amplia de Galicia, separa lo suficiente para que cada orilla haya crecido a su manera y une lo bastante para que las bateas y los barcos pasen cada día de un lado al otro. El agua no divide: ordena. Y ordena también el viaje: quien se aloja en una orilla visita la otra, no la cruza.
+
+## Barbanza o Salnés: qué orilla elegir
+
+La elección depende del viajero, no de la orilla. Cada una cumple lo suyo.
+
+- Quien busca lonja, puerto, paisaje protegido y calma encontrará su sitio en el Barbanza. Es la orilla sobria, la del trabajo del mar.
+- Quien busca playa larga, terraza, albariño y oferta abundante se sentirá más cómodo en O Salnés. Es la orilla abierta, la del verano clásico.
+- Quien quiera ambas cosas debe asumir la única verdad del mapa: no se puede estar en las dos a la vez sin rodear la ría. Mejor elegir una como base y guardar la otra para una jornada.
+
+A la hora de alojarse, la diferencia también se nota en el precio. Medición propia, noviembre de 2026:
+
+| Zona | Mediana por noche |
+|---|---|
+| Aguiño (norte) | ~89 € |
+| Ribeira (norte) | ~120 € |
+| O Grove (sur) | ~131 € |
+| Sanxenxo (sur) | ~150 € |
+
+Son dos mercados distintos: el norte, más contenido en precio; el sur, más demandado. No es una regla de calidad, sino de carácter: cada orilla pide un viajero distinto.
+
+## La ría de Arousa en invierno
+
+En invierno, temporada baja en ambas orillas: bajan la concurrencia y los precios. La ría entera gira entonces en torno a la temporada del marisco: la centolla entra con fuerza —la veda se levantó el 9 de noviembre de 2026 en la zona A— y el percebe alcanza su mejor momento. Cada orilla lo celebra a su manera: en el norte, con la mariscada sin prisas de los pueblos de bajura y la chimenea encendida; en el sur, con las mesas de O Grove, que ha hecho de su marisco una fiesta con nombre propio. Es el tiempo de la mesa sin prisas que esta casa tiene por suyo.
+
+De Corrubedo en invierno ya dejamos crónica aparte: la duna y las lagunas piden otro paso, más lento. En el sur, el invierno vacía las playas y deja el litoral para quien quiera caminarlo a solas. El albariño no entiende de temporada, y Cambados o A Lanzada se agradecen sin agobios. El invierno no reparte: en ambas orillas se come de temporada y se vive despacio; lo que cambia es el escenario.
+
+## Dos orillas, una casa al norte
+
+Illas Atlánticas Ático está en la orilla norte, en Aguiño: frente a la ría y, al fondo, el Atlántico abierto donde asoman Sálvora y Ons. Desde ahí, el Barbanza se recorre a pie y O Salnés se gana rodeando la ría; de noche, los faros de la boca marcan la salida al Atlántico. Elegir orilla es elegir ritmo; esta casa ya ha elegido el suyo.
+
+*Fuentes: DOG / Consellería do Mar (vedas y planes de explotación); Xunta de Galicia — Parque Natural de Corrubedo (Decreto 139/1992, de 5 de junio, y ficha Ramsar 598); turismo.gal; prensa (lonja de Ribeira, puerto de bajura); medición propia de precios, noviembre de 2026.*`
+  },
+  {
     id: '21',
     slug: 'mariscada-invierno-ria-arousa',
     category: 'Tratado de Producto & Lonja',
@@ -991,6 +1060,7 @@ import { trc } from '../i18n/dataTranslations';
 import { Lang } from '../i18n/types';
 
 export const FOOTERS: Record<string, string> = {
+  '23': 'Dos orillas, una casa: al norte, el Barbanza a pie; al sur, O Salnés rodeando la ría. El ático mira al agua — mira también las fechas de invierno.',
   '22': 'La temporada va de noviembre a marzo: plaza de abastos por la mañana, cazuela en casa al mediodía. Consulta las fechas del ático y deja que la despensa mande.',
   '21': 'La centolla se encarga antes que la mesa; las fechas del ático, también conviene mirarlas con tiempo. Habla con Fernando en illasatlanticasatico.es y deja que la ría decida el menú.',
   '18': 'Noviembre pide terminar lo pendiente: despacho con fibra, chimenea y la ría por ventana. Mira las fechas de invierno y trae el proyecto que no avanzaba.',
