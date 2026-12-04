@@ -2,7 +2,7 @@
 // 171 vinos · 161 con Índice G · 30 multi-fuente · 10 históricas.
 
 export interface VinoG {
-  nombre: string; bodega: string; do: string; subzona: string;
+  nombre: string; bodega: string; bodega_url: string; do: string; subzona: string;
   anada: string; g: number | null; banda: string; estado: string; nf: number;
   nota: string; guardia: boolean; otras: string[];
   fuentes: { f: string; fn: string; raw: number | null; anada: string; ed: string; url: string }[];
@@ -12,6 +12,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Do Ferreiro Cepas Vellas",
   "bodega": "Bodegas Gerardo Méndez",
+  "bodega_url": "https://bodegasgerardomendez.com",
   "do": "Rías Baixas",
   "subzona": "",
   "anada": "2024",
@@ -38,6 +39,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Zárate El Balado",
   "bodega": "Zárate",
+  "bodega_url": "https://www.zarate.es/",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -65,6 +67,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "O Luar do Sil Tostado de Seadur",
   "bodega": "O Luar do Sil",
+  "bodega_url": "",
   "do": "Valdeorras",
   "subzona": "",
   "anada": "2021",
@@ -89,6 +92,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "La Comtesse Gran Vino de Guarda",
   "bodega": "Pazo de Barrantes",
+  "bodega_url": "https://marquesdemurrieta.com/pages/pazo-de-barrantes",
   "do": "Rías Baixas",
   "subzona": "",
   "anada": "2017",
@@ -123,6 +127,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Albamar Finca O Pereiro",
   "bodega": "Bodegas Albamar",
+  "bodega_url": "https://www.instagram.com/albamarbodegas/",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -158,6 +163,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Sorte O Soro",
   "bodega": "Rafael Palacios",
+  "bodega_url": "https://www.rafaelpalacios.com/los-vinos",
   "do": "Valdeorras",
   "subzona": "",
   "anada": "2023",
@@ -190,6 +196,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Martín Códax Gallaecia",
   "bodega": "Bodegas Martín Códax",
+  "bodega_url": "https://www.martincodax.com",
   "do": "Rías Baixas",
   "subzona": "",
   "anada": "2020",
@@ -222,6 +229,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "La Val Treixadura",
   "bodega": "Bodegas La Val",
+  "bodega_url": "https://bodegaslaval.com",
   "do": "Rías Baixas",
   "subzona": "Condado do Tea",
   "anada": "2024",
@@ -248,6 +256,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Santiago Roma Albariño",
   "bodega": "Bodegas Santiago Roma",
+  "bodega_url": "https://santiagoroma.com",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -275,6 +284,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Forjas del Salnés Leirana",
   "bodega": "Forjas del Salnés",
+  "bodega_url": "",
   "do": "Rías Baixas",
   "subzona": "",
   "anada": "2025",
@@ -301,6 +311,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Castro Martín Family Estate",
   "bodega": "Bodegas Castro Martín",
+  "bodega_url": "https://bodegascastromartin.com",
   "do": "Rías Baixas",
   "subzona": "",
   "anada": "2022",
@@ -325,6 +336,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Serra da Estrela",
   "bodega": "Adegas Valmiñor",
+  "bodega_url": "https://adegasvalminor.com",
   "do": "Rías Baixas",
   "subzona": "O Rosal",
   "anada": "2025",
@@ -351,6 +363,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "La Sombrilla",
   "bodega": "Bodegas El Paraguas",
+  "bodega_url": "https://www.bodegaselparaguas.com",
   "do": "Ribeiro",
   "subzona": "",
   "anada": "2022",
@@ -375,6 +388,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "As Sortes",
   "bodega": "Rafael Palacios",
+  "bodega_url": "https://www.rafaelpalacios.com/los-vinos",
   "do": "Valdeorras",
   "subzona": "",
   "anada": "2023",
@@ -401,6 +415,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Attis Xión",
   "bodega": "Attis Bodegas y Viñedos",
+  "bodega_url": "https://attisbyv.es",
   "do": "Rías Baixas",
   "subzona": "",
   "anada": "2024",
@@ -425,6 +440,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Alberto Nanclares",
   "bodega": "Nanclares y Prieto",
+  "bodega_url": "https://nanclaresyprieto.es/",
   "do": "Rías Baixas",
   "subzona": "",
   "anada": "2022",
@@ -449,6 +465,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Mencía Expresión",
   "bodega": "Regina Viarum",
+  "bodega_url": "https://reginaviarum.es/en/",
   "do": "Rías Baixas",
   "subzona": "",
   "anada": "2021",
@@ -473,6 +490,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "O Raio da Vella Albariño",
   "bodega": "Bodegas Forjas del Salnés",
+  "bodega_url": "https://www.instagram.com/bodegaforjasdelsalnes/",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2023",
@@ -513,6 +531,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Valmiñor",
   "bodega": "Adegas Valmiñor",
+  "bodega_url": "https://adegasvalminor.com",
   "do": "Rías Baixas",
   "subzona": "O Rosal",
   "anada": "2025",
@@ -539,6 +558,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "La Fillaboa 1898",
   "bodega": "Bodegas Fillaboa",
+  "bodega_url": "https://bodegasfillaboa.com",
   "do": "Rías Baixas",
   "subzona": "",
   "anada": "2020",
@@ -565,6 +585,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Martín Códax",
   "bodega": "Bodegas Martín Códax",
+  "bodega_url": "https://www.martincodax.com",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2025",
@@ -592,6 +613,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Zárate El Palomar",
   "bodega": "Zárate",
+  "bodega_url": "https://www.zarate.es/",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2023",
@@ -620,6 +642,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Guímaro San Pedro",
   "bodega": "Adegas Guímaro",
+  "bodega_url": "https://www.guimaro.es",
   "do": "Ribeira Sacra",
   "subzona": "",
   "anada": "2021",
@@ -644,6 +667,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Finca Capeliños Guímaro",
   "bodega": "Adegas Guímaro",
+  "bodega_url": "https://www.guimaro.es",
   "do": "Ribeira Sacra",
   "subzona": "",
   "anada": "2022",
@@ -668,6 +692,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Avancia Nobleza Godello",
   "bodega": "Bodegas Avancia",
+  "bodega_url": "https://www.jorgeordonez.es",
   "do": "Valdeorras",
   "subzona": "",
   "anada": "2023",
@@ -692,6 +717,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Falcoeira Branco",
   "bodega": "Compañía de Vinos Telmo Rodríguez",
+  "bodega_url": "https://www.telmorodriguez.com/",
   "do": "Valdeorras",
   "subzona": "",
   "anada": "2022",
@@ -716,6 +742,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Quinta de Couselo Turonia",
   "bodega": "Quinta de Couselo",
+  "bodega_url": "https://quintacouselo.com/",
   "do": "Rías Baixas",
   "subzona": "",
   "anada": "2024",
@@ -742,6 +769,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Emilio Rojo",
   "bodega": "Viña Meín - Emilio Rojo",
+  "bodega_url": "https://www.vinamein-emiliorojo.com/",
   "do": "Ribeiro",
   "subzona": "",
   "anada": "2022",
@@ -774,6 +802,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Martín Códax Lías",
   "bodega": "Bodegas Martín Códax",
+  "bodega_url": "https://www.martincodax.com",
   "do": "Rías Baixas",
   "subzona": "",
   "anada": "2022",
@@ -806,6 +835,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Fillaboa Selección Finca Monte Alto",
   "bodega": "Bodegas Fillaboa",
+  "bodega_url": "https://bodegasfillaboa.com",
   "do": "Rías Baixas",
   "subzona": "",
   "anada": "2022",
@@ -832,6 +862,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Lagar da Condesa",
   "bodega": "Lagar da Condesa",
+  "bodega_url": "https://gilfamily.es/bodegas_lagar_da_condesa/en",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2023",
@@ -859,6 +890,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "El Paraguas Atlántico",
   "bodega": "Bodegas El Paraguas",
+  "bodega_url": "https://www.bodegaselparaguas.com",
   "do": "Ribeiro",
   "subzona": "",
   "anada": "2022",
@@ -883,6 +915,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "O Gran Meín Lustro",
   "bodega": "Viña Meín - Emilio Rojo",
+  "bodega_url": "https://www.vinamein-emiliorojo.com/",
   "do": "Ribeiro",
   "subzona": "",
   "anada": "2019",
@@ -907,6 +940,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Armán Finca Os Loureiros",
   "bodega": "Casal de Armán",
+  "bodega_url": "https://www.bodegascasaldearman.com/",
   "do": "Ribeiro",
   "subzona": "",
   "anada": "2023",
@@ -931,6 +965,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Gomariz Caste Brancellao",
   "bodega": "Coto de Gomariz",
+  "bodega_url": "https://www.cotodegomariz.com/",
   "do": "Ribeiro",
   "subzona": "",
   "anada": "2022",
@@ -955,6 +990,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Algueira Escalada",
   "bodega": "Algueira",
+  "bodega_url": "https://www.adegaalgueira.com",
   "do": "Ribeira Sacra",
   "subzona": "",
   "anada": "2023",
@@ -979,6 +1015,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Algueira Pizarra",
   "bodega": "Algueira",
+  "bodega_url": "https://www.adegaalgueira.com",
   "do": "Ribeira Sacra",
   "subzona": "",
   "anada": "2021",
@@ -1003,6 +1040,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Finca Pombeiras Guímaro",
   "bodega": "Adegas Guímaro",
+  "bodega_url": "https://www.guimaro.es",
   "do": "Ribeira Sacra",
   "subzona": "",
   "anada": "2022",
@@ -1027,6 +1065,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Gorvia",
   "bodega": "Bodegas y Viñedos Quinta da Muradella",
+  "bodega_url": "https://xadigal.es/marca/quinta-da-muradella/",
   "do": "Monterrei",
   "subzona": "",
   "anada": "2019",
@@ -1051,6 +1090,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Pezas da Portela",
   "bodega": "Bodegas Valdesil",
+  "bodega_url": "https://valdesil.com/",
   "do": "Valdeorras",
   "subzona": "",
   "anada": "2023",
@@ -1077,6 +1117,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Asadoira",
   "bodega": "Bodegas Valdesil",
+  "bodega_url": "https://valdesil.com/",
   "do": "Valdeorras",
   "subzona": "",
   "anada": "2023",
@@ -1101,6 +1142,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Gran Vino Pazo de Barrantes Albariño",
   "bodega": "Pazo de Barrantes",
+  "bodega_url": "https://marquesdemurrieta.com/pages/pazo-de-barrantes",
   "do": "Rías Baixas",
   "subzona": "",
   "anada": "2022",
@@ -1141,6 +1183,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "O Gran Meín",
   "bodega": "Viña Meín - Emilio Rojo",
+  "bodega_url": "https://www.vinamein-emiliorojo.com/",
   "do": "Ribeiro",
   "subzona": "",
   "anada": "2022",
@@ -1173,6 +1216,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Godeval Revival",
   "bodega": "Bodegas Godeval",
+  "bodega_url": "https://godeval.com",
   "do": "Valdeorras",
   "subzona": "",
   "anada": "2023",
@@ -1205,6 +1249,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Pazo San Mauro",
   "bodega": "Pazo San Mauro (Marqués de Vargas)",
+  "bodega_url": "https://www.marquesdevargas.com/es/bodegas/bodega-pazo-san-mauro/",
   "do": "Rías Baixas",
   "subzona": "Condado do Tea",
   "anada": "2020",
@@ -1237,6 +1282,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Zárate Albariño",
   "bodega": "Zárate",
+  "bodega_url": "https://www.zarate.es/",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -1263,6 +1309,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Albariño de Fefiñanes III Año",
   "bodega": "Bodegas del Palacio de Fefiñanes",
+  "bodega_url": "https://www.fefinanes.com/en/the-winery/",
   "do": "Rías Baixas",
   "subzona": "",
   "anada": "2022",
@@ -1290,6 +1337,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Nora da Neve",
   "bodega": "Viña Nora",
+  "bodega_url": "https://www.vinanora.com/en/vino/nora-2/",
   "do": "Rías Baixas",
   "subzona": "Condado do Tea",
   "anada": "2023",
@@ -1316,6 +1364,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Sin Palabras El Molino",
   "bodega": "Adegas Castrobrey",
+  "bodega_url": "https://www.castrobrey.com",
   "do": "Rías Baixas",
   "subzona": "Ribeira do Ulla",
   "anada": "2023",
@@ -1340,6 +1389,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Lalume",
   "bodega": "Dominio do Bibei",
+  "bodega_url": "https://www.dominiodobibei.com/",
   "do": "Ribeiro",
   "subzona": "",
   "anada": "2023",
@@ -1364,6 +1414,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Coto de Gomariz Finca O Figueiral",
   "bodega": "Coto de Gomariz",
+  "bodega_url": "https://www.cotodegomariz.com/",
   "do": "Ribeiro",
   "subzona": "",
   "anada": "2022",
@@ -1388,6 +1439,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Finca Viñoa Embotellado Tardío",
   "bodega": "Bodega y Viñedos Pazo Casanova",
+  "bodega_url": "https://pazocasanova.es",
   "do": "Ribeiro",
   "subzona": "",
   "anada": "2022",
@@ -1414,6 +1466,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Finca Viñoa Paraje Penaboa",
   "bodega": "Bodega y Viñedos Pazo Casanova",
+  "bodega_url": "https://pazocasanova.es",
   "do": "Ribeiro",
   "subzona": "",
   "anada": "2020",
@@ -1438,6 +1491,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "A Telleira Loureira",
   "bodega": "Bodegas Campante",
+  "bodega_url": "https://www.campante.com",
   "do": "Ribeiro",
   "subzona": "",
   "anada": "2023",
@@ -1462,6 +1516,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Algueira Carravel",
   "bodega": "Algueira",
+  "bodega_url": "https://www.adegaalgueira.com",
   "do": "Ribeira Sacra",
   "subzona": "",
   "anada": "2019",
@@ -1486,6 +1541,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Algueira Finca Cortezada",
   "bodega": "Algueira",
+  "bodega_url": "https://www.adegaalgueira.com",
   "do": "Ribeira Sacra",
   "subzona": "",
   "anada": "2024",
@@ -1510,6 +1566,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Guímaro Mundin",
   "bodega": "Adegas Guímaro",
+  "bodega_url": "https://www.guimaro.es",
   "do": "Ribeira Sacra",
   "subzona": "",
   "anada": "2021",
@@ -1534,6 +1591,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Abadía da Cova Veitureira",
   "bodega": "Abadía da Cova",
+  "bodega_url": "https://www.adegasmoure.com",
   "do": "Ribeira Sacra",
   "subzona": "",
   "anada": "2022",
@@ -1558,6 +1616,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Abadía da Cova Loia",
   "bodega": "Abadía da Cova",
+  "bodega_url": "https://www.adegasmoure.com",
   "do": "Ribeira Sacra",
   "subzona": "",
   "anada": "2023",
@@ -1582,6 +1641,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Quinta da Muradella",
   "bodega": "Bodegas y Viñedos Quinta da Muradella",
+  "bodega_url": "https://xadigal.es/marca/quinta-da-muradella/",
   "do": "Monterrei",
   "subzona": "",
   "anada": "2021",
@@ -1609,6 +1669,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Quinta da Muradella Verdello Antiguo",
   "bodega": "Bodegas y Viñedos Quinta da Muradella",
+  "bodega_url": "https://xadigal.es/marca/quinta-da-muradella/",
   "do": "Monterrei",
   "subzona": "",
   "anada": "2021",
@@ -1633,6 +1694,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Quinta da Muradella Bastardo",
   "bodega": "Bodegas y Viñedos Quinta da Muradella",
+  "bodega_url": "https://xadigal.es/marca/quinta-da-muradella/",
   "do": "Monterrei",
   "subzona": "",
   "anada": "2022",
@@ -1657,6 +1719,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Louro do Bolo",
   "bodega": "Rafael Palacios",
+  "bodega_url": "https://www.rafaelpalacios.com/los-vinos",
   "do": "Valdeorras",
   "subzona": "",
   "anada": "2024",
@@ -1681,6 +1744,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Regueirón",
   "bodega": "Virgen del Galir",
+  "bodega_url": "https://virgendelgalir.com/",
   "do": "Valdeorras",
   "subzona": "",
   "anada": "2023",
@@ -1705,6 +1769,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "As 2 Ladeiras",
   "bodega": "Viña Somoza",
+  "bodega_url": "https://vinosomoza.com/",
   "do": "Valdeorras",
   "subzona": "",
   "anada": "2023",
@@ -1729,6 +1794,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Guitián Godello Fermentado en Barrica",
   "bodega": "Bodega La Tapada",
+  "bodega_url": "https://www.guitianvinos.com",
   "do": "Valdeorras",
   "subzona": "",
   "anada": "2023",
@@ -1753,6 +1819,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Attis Nana",
   "bodega": "Attis Bodega y Viñedos",
+  "bodega_url": "https://attisbyv.es",
   "do": "Rías Baixas",
   "subzona": "",
   "anada": "2023",
@@ -1793,6 +1860,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Godeval 1986",
   "bodega": "Bodegas Godeval",
+  "bodega_url": "https://godeval.com",
   "do": "Valdeorras",
   "subzona": "",
   "anada": "2024",
@@ -1825,6 +1893,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "A Coroa 200 Cestos",
   "bodega": "Adega A Coroa",
+  "bodega_url": "https://acoroa.com",
   "do": "Valdeorras",
   "subzona": "",
   "anada": "2022",
@@ -1857,6 +1926,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Avancia Godello",
   "bodega": "Bodegas Avancia",
+  "bodega_url": "https://www.jorgeordonez.es",
   "do": "Valdeorras",
   "subzona": "",
   "anada": "2023",
@@ -1889,6 +1959,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Mar de Frades Albariño",
   "bodega": "Bodegas Mar de Frades",
+  "bodega_url": "https://www.mardefrades.es",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -1917,6 +1988,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Granbazán Limousin",
   "bodega": "Bodega Granbazán",
+  "bodega_url": "https://www.bodegasgranbazan.com",
   "do": "Rías Baixas",
   "subzona": "",
   "anada": "2022",
@@ -1944,6 +2016,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Leirana",
   "bodega": "Bodegas Forjas del Salnés",
+  "bodega_url": "https://www.instagram.com/bodegaforjasdelsalnes/",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2023",
@@ -1970,6 +2043,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Laxas",
   "bodega": "Bodegas As Laxas",
+  "bodega_url": "https://www.bodegasaslaxas.com",
   "do": "Rías Baixas",
   "subzona": "Condado do Tea",
   "anada": "2024",
@@ -1996,6 +2070,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Miña Vida",
   "bodega": "Pazo Pondal",
+  "bodega_url": "http://pazopondal.com/en/winery/",
   "do": "Rías Baixas",
   "subzona": "Condado do Tea",
   "anada": "2024",
@@ -2020,6 +2095,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Mar de Envero sobre Lías",
   "bodega": "Mar de Envero",
+  "bodega_url": "https://mardeenvero.es/",
   "do": "Rías Baixas",
   "subzona": "Ribeira do Ulla",
   "anada": "2023",
@@ -2044,6 +2120,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Eidos de Padriñán",
   "bodega": "Adega Eidos",
+  "bodega_url": "https://adegaeidos.com",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -2068,6 +2145,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Attis Lías Finas",
   "bodega": "Attis Bodegas y Viñedos",
+  "bodega_url": "https://attisbyv.es",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -2092,6 +2170,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Desconcierto Albariño",
   "bodega": "Cambados Urban Winery",
+  "bodega_url": "https://cambadosurbanwinery.com/",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -2116,6 +2195,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Silandeiro Albariño Granítico",
   "bodega": "Rectoral do Umia",
+  "bodega_url": "https://rectoraldoumia.com/",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2023",
@@ -2140,6 +2220,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Coto de Gomariz",
   "bodega": "Coto de Gomariz",
+  "bodega_url": "https://www.cotodegomariz.com/",
   "do": "Ribeiro",
   "subzona": "",
   "anada": "2022",
@@ -2166,6 +2247,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Ponte da Boga Pizarras y Esquistos",
   "bodega": "Adega Ponte da Boga",
+  "bodega_url": "https://pontedaboga.es",
   "do": "Ribeira Sacra",
   "subzona": "",
   "anada": "2022",
@@ -2192,6 +2274,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Regina Viarum Expresión",
   "bodega": "Regina Viarum",
+  "bodega_url": "https://reginaviarum.es/en/",
   "do": "Ribeira Sacra",
   "subzona": "",
   "anada": "2022",
@@ -2218,6 +2301,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Pazo de Monterrey Raúl Boo Godello",
   "bodega": "Bodega Pazos del Rey",
+  "bodega_url": "https://www.pazosdelrey.com",
   "do": "Monterrei",
   "subzona": "",
   "anada": "2023",
@@ -2242,6 +2326,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Pazo de Monterrey Raúl Boo Mencía",
   "bodega": "Bodega Pazos del Rey",
+  "bodega_url": "https://www.pazosdelrey.com",
   "do": "Monterrei",
   "subzona": "",
   "anada": "2022",
@@ -2266,6 +2351,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Godello en Lágrimas de los Bancales de Olivedo",
   "bodega": "Bodegas Sampayolo",
+  "bodega_url": "https://sampayolo.com",
   "do": "Valdeorras",
   "subzona": "",
   "anada": "2023",
@@ -2290,6 +2376,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Ededia",
   "bodega": "Viña Somoza",
+  "bodega_url": "https://vinosomoza.com/",
   "do": "Valdeorras",
   "subzona": "",
   "anada": "2023",
@@ -2314,6 +2401,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Fefiñanes 1583",
   "bodega": "Bodegas del Palacio de Fefiñanes",
+  "bodega_url": "https://www.fefinanes.com/en/the-winery/",
   "do": "Rías Baixas",
   "subzona": "",
   "anada": "2024",
@@ -2338,6 +2426,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Castro Martin Family Estate Selection",
   "bodega": "Bodegas Castro Martin",
+  "bodega_url": "https://bodegascastromartin.com",
   "do": "Rías Baixas",
   "subzona": "",
   "anada": "2013",
@@ -2362,6 +2451,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "1583 Albariño de Fefiñanes",
   "bodega": "Bodegas del Palacio de Fefiñanes",
+  "bodega_url": "https://www.fefinanes.com/en/the-winery/",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -2388,6 +2478,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Morgadío",
   "bodega": "Adegas Morgadío",
+  "bodega_url": "https://bodegasgrm.com/morgadio/",
   "do": "Rías Baixas",
   "subzona": "Condado do Tea",
   "anada": "2024",
@@ -2414,6 +2505,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Albariño Do Ferreiro",
   "bodega": "Bodegas Gerardo Méndez",
+  "bodega_url": "https://bodegasgerardomendez.com",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -2441,6 +2533,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Condado Laxas",
   "bodega": "Bodegas As Laxas",
+  "bodega_url": "https://www.bodegasaslaxas.com",
   "do": "Rías Baixas",
   "subzona": "Condado do Tea",
   "anada": "2023",
@@ -2465,6 +2558,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Manuel D’Amaro Albariño",
   "bodega": "Señorío de Rubiós",
+  "bodega_url": "https://www.srubios.com/",
   "do": "Rías Baixas",
   "subzona": "Condado do Tea",
   "anada": "2024",
@@ -2489,6 +2583,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Altos de Torona Barrica",
   "bodega": "Altos de Torona",
+  "bodega_url": "https://altosdetorona.com",
   "do": "Rías Baixas",
   "subzona": "O Rosal",
   "anada": "2023",
@@ -2513,6 +2608,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Gran Novas Albariño",
   "bodega": "Bodegas Aldea de Abaixo",
+  "bodega_url": "http://www.adegasnovas.com",
   "do": "Rías Baixas",
   "subzona": "O Rosal",
   "anada": "2024",
@@ -2539,6 +2635,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Pazo de Seoane O Rosal",
   "bodega": "Lagar de Cervera",
+  "bodega_url": "https://www.riojalta.com/en/wines_lagar-de-fornelos/lagar-de-cervera/",
   "do": "Rías Baixas",
   "subzona": "O Rosal",
   "anada": "2024",
@@ -2563,6 +2660,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Quinta de Couselo",
   "bodega": "Quinta de Couselo",
+  "bodega_url": "https://quintacouselo.com/",
   "do": "Rías Baixas",
   "subzona": "O Rosal",
   "anada": "2024",
@@ -2591,6 +2689,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Sin Palabras",
   "bodega": "Adegas Castrobrey",
+  "bodega_url": "https://www.castrobrey.com",
   "do": "Rías Baixas",
   "subzona": "Ribeira do Ulla",
   "anada": "2024",
@@ -2618,6 +2717,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Veigas de Padriñán",
   "bodega": "Adega Eidos",
+  "bodega_url": "https://adegaeidos.com",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2023",
@@ -2644,6 +2744,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Terra de Asorei",
   "bodega": "Adegas Terra de Asorei",
+  "bodega_url": "https://www.terradeasorei.com",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -2668,6 +2769,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Albariño de Fefiñanes",
   "bodega": "Bodegas del Palacio de Fefiñanes",
+  "bodega_url": "https://www.fefinanes.com/en/the-winery/",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -2695,6 +2797,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Baladiña",
   "bodega": "Lagar de Besada",
+  "bodega_url": "https://www.lagardebesada.com/",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2023",
@@ -2719,6 +2822,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Maior de Mendoza sobre Lías",
   "bodega": "Maior de Mendoza",
+  "bodega_url": "https://maiordemendoza.com/en/home/",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2023",
@@ -2745,6 +2849,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Vía Romana do Camiño Mencía Garda",
   "bodega": "Vía Romana | Méndez-Rojo",
+  "bodega_url": "https://www.mendezrojo.com/",
   "do": "Ribeira Sacra",
   "subzona": "",
   "anada": "2022",
@@ -2769,6 +2874,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Vía Romana do Camiño Godello",
   "bodega": "Vía Romana | Méndez-Rojo",
+  "bodega_url": "https://www.mendezrojo.com/",
   "do": "Ribeira Sacra",
   "subzona": "",
   "anada": "2023",
@@ -2793,6 +2899,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Luxuria",
   "bodega": "Vinos Con Personalidad - Vinos de Guarda de Galicia",
+  "bodega_url": "https://www.vinosconpersonalidad.com/en/",
   "do": "Monterrei",
   "subzona": "",
   "anada": "2023",
@@ -2817,6 +2924,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Ladairo Fermentado en Barrica Semiseco",
   "bodega": "Bodega Ladairo",
+  "bodega_url": "https://bodegasladairo.com",
   "do": "Monterrei",
   "subzona": "",
   "anada": "2023",
@@ -2843,6 +2951,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Joaquín Rebolledo Finca Trasdairelas",
   "bodega": "Joaquín Rebolledo",
+  "bodega_url": "https://joaquinrebolledo.com/",
   "do": "Valdeorras",
   "subzona": "",
   "anada": "2023",
@@ -2867,6 +2976,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Lagar de Cervera",
   "bodega": "Lagar de Fornelos",
+  "bodega_url": "https://www.riojalta.com/en/la-rioja-alta-group/wineries/lagar-de-fornelos/",
   "do": "Rías Baixas",
   "subzona": "O Rosal",
   "anada": "2024",
@@ -2902,6 +3012,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Pazo de Señoráns",
   "bodega": "Pazo de Señorans",
+  "bodega_url": "http://www.pazodesenorans.com/es/",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -2936,6 +3047,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Altos de Torona Albariño",
   "bodega": "Altos de Torona",
+  "bodega_url": "https://altosdetorona.com",
   "do": "Rías Baixas",
   "subzona": "O Rosal",
   "anada": "2024",
@@ -2986,6 +3098,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Fillaboa",
   "bodega": "Bodegas Fillaboa",
+  "bodega_url": "https://bodegasfillaboa.com",
   "do": "Rías Baixas",
   "subzona": "Condado do Tea",
   "anada": "2024",
@@ -3020,6 +3133,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Pazo San Mauro Albariño",
   "bodega": "Bodega Pazo de San Mauro",
+  "bodega_url": "https://www.pazosanmauro.com",
   "do": "Rías Baixas",
   "subzona": "Condado do Tea",
   "anada": "2024",
@@ -3047,6 +3161,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Turonia",
   "bodega": "Quinta de Couselo",
+  "bodega_url": "https://quintacouselo.com/",
   "do": "Rías Baixas",
   "subzona": "O Rosal",
   "anada": "2024",
@@ -3073,6 +3188,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Abadía de San Campio",
   "bodega": "Terras Gauda",
+  "bodega_url": "https://www.terrasgauda.com/",
   "do": "Rías Baixas",
   "subzona": "O Rosal",
   "anada": "2024",
@@ -3100,6 +3216,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Val Do Sosego Albariño",
   "bodega": "Bodegas As Laxas",
+  "bodega_url": "https://www.bodegasaslaxas.com",
   "do": "Rías Baixas",
   "subzona": "Condado do Tea",
   "anada": "2024",
@@ -3127,6 +3244,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Eidosela Albariño",
   "bodega": "Bodegas Eidosela",
+  "bodega_url": "https://bodegaseidosela.com",
   "do": "Rías Baixas",
   "subzona": "Condado do Tea",
   "anada": "2024",
@@ -3153,6 +3271,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Eidosela Selección",
   "bodega": "Bodegas Eidosela",
+  "bodega_url": "https://bodegaseidosela.com",
   "do": "Rías Baixas",
   "subzona": "Condado do Tea",
   "anada": "2023",
@@ -3185,6 +3304,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Señorío de Rubiós Albariño",
   "bodega": "Señorío de Rubiós",
+  "bodega_url": "https://www.srubios.com/",
   "do": "Rías Baixas",
   "subzona": "Condado do Tea",
   "anada": "2024",
@@ -3209,6 +3329,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Torroxal Albariño",
   "bodega": "Adegas Valmiñor",
+  "bodega_url": "https://adegasvalminor.com",
   "do": "Rías Baixas",
   "subzona": "O Rosal",
   "anada": "2024",
@@ -3236,6 +3357,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Altos de Torona Caiño",
   "bodega": "Altos de Torona",
+  "bodega_url": "https://altosdetorona.com",
   "do": "Rías Baixas",
   "subzona": "O Rosal",
   "anada": "2023",
@@ -3260,6 +3382,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Altos de Torona Rosal",
   "bodega": "Altos de Torona",
+  "bodega_url": "https://altosdetorona.com",
   "do": "Rías Baixas",
   "subzona": "O Rosal",
   "anada": "2024",
@@ -3284,6 +3407,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Rosa Ruiz",
   "bodega": "Santiago Ruiz",
+  "bodega_url": "https://bodegasantiagoruiz.com/vinos/santiago-ruiz/",
   "do": "Rías Baixas",
   "subzona": "O Rosal",
   "anada": "2024",
@@ -3310,6 +3434,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Troupe",
   "bodega": "Mar de Envero",
+  "bodega_url": "https://mardeenvero.es/",
   "do": "Rías Baixas",
   "subzona": "Ribeira do Ulla",
   "anada": "2023",
@@ -3334,6 +3459,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Bouza Do Rei Albariño",
   "bodega": "Bouza do Rei",
+  "bodega_url": "https://www.bouzadorei.com/en/our-winery/",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -3360,6 +3486,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Rectoral do Umia Albariño Sobre Lías",
   "bodega": "Rectoral do Umia",
+  "bodega_url": "https://rectoraldoumia.com/",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2023",
@@ -3384,6 +3511,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Adega Viña Almirante",
   "bodega": "Viña Almirante",
+  "bodega_url": "https://vinaalmirante.com/",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -3408,6 +3536,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Sameirás",
   "bodega": "Adega Sameirás",
+  "bodega_url": "http://www.adegasameiras.com",
   "do": "Ribeiro",
   "subzona": "",
   "anada": "2023",
@@ -3432,6 +3561,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Beade Primacía",
   "bodega": "Señorío de Beade",
+  "bodega_url": "https://www.beadeprimacia.com/",
   "do": "Ribeiro",
   "subzona": "",
   "anada": "2024",
@@ -3456,6 +3586,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Ramón Do Casar Treixadura",
   "bodega": "Ramón do Casar",
+  "bodega_url": "https://ramondocasar.es/en/",
   "do": "Ribeiro",
   "subzona": "",
   "anada": "2024",
@@ -3482,6 +3613,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "G Godello Ponte da Boga",
   "bodega": "Adega Ponte da Boga",
+  "bodega_url": "https://pontedaboga.es",
   "do": "Ribeira Sacra",
   "subzona": "",
   "anada": "2023",
@@ -3506,6 +3638,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Regina Viarum Finca La Capitana",
   "bodega": "Regina Viarum",
+  "bodega_url": "https://reginaviarum.es/en/",
   "do": "Ribeira Sacra",
   "subzona": "",
   "anada": "2021",
@@ -3530,6 +3663,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Ladairo Crianza",
   "bodega": "Bodega Ladairo",
+  "bodega_url": "https://bodegasladairo.com",
   "do": "Monterrei",
   "subzona": "",
   "anada": "2022",
@@ -3554,6 +3688,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Ladairo Colección Familia Godello & Treixadura",
   "bodega": "Bodega Ladairo",
+  "bodega_url": "https://bodegasladairo.com",
   "do": "Monterrei",
   "subzona": "",
   "anada": "2024",
@@ -3578,6 +3713,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Pazo de Monterrey Mencía",
   "bodega": "Bodega Pazos del Rey",
+  "bodega_url": "https://www.pazosdelrey.com",
   "do": "Monterrei",
   "subzona": "",
   "anada": "2023",
@@ -3604,6 +3740,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Tres Mulleres Godello",
   "bodega": "Bodegas Triay",
+  "bodega_url": "https://www.bodegastriay.es/",
   "do": "Monterrei",
   "subzona": "",
   "anada": "2023",
@@ -3628,6 +3765,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Quintas das Tapias Treixadura",
   "bodega": "Bodega Tapias Mariñán",
+  "bodega_url": "https://www.xn--tapiasmarian-jhb.com",
   "do": "Monterrei",
   "subzona": "",
   "anada": "2022",
@@ -3652,6 +3790,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Bágoa do Miño",
   "bodega": "Bodegas As Laxas",
+  "bodega_url": "https://www.bodegasaslaxas.com",
   "do": "Rías Baixas",
   "subzona": "Condado do Tea",
   "anada": "2023",
@@ -3692,6 +3831,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Granbazán Etiqueta Verde",
   "bodega": "Bodegas Granbazán",
+  "bodega_url": "https://www.bodegasgranbazan.com",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -3724,6 +3864,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Terras Gauda",
   "bodega": "Terras Gauda",
+  "bodega_url": "https://www.terrasgauda.com/",
   "do": "Rías Baixas",
   "subzona": "O Rosal",
   "anada": "2024",
@@ -3756,6 +3897,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Santiago Ruiz",
   "bodega": "Santiago Ruiz",
+  "bodega_url": "https://bodegasantiagoruiz.com/vinos/santiago-ruiz/",
   "do": "Rías Baixas",
   "subzona": "O Rosal",
   "anada": "2024",
@@ -3790,6 +3932,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Nora",
   "bodega": "Viña Nora",
+  "bodega_url": "https://www.vinanora.com/en/vino/nora-2/",
   "do": "Rías Baixas",
   "subzona": "Condado do Tea",
   "anada": "2024",
@@ -3822,6 +3965,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Granbazán Etiqueta Ámbar",
   "bodega": "Bodega Granbazán",
+  "bodega_url": "https://www.bodegasgranbazan.com",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -3856,6 +4000,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Condes de Albarei Albariño",
   "bodega": "Adega Condes de Albarei",
+  "bodega_url": "https://condesdealbarei.com",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -3883,6 +4028,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Castro Martín Sobre Lías",
   "bodega": "Bodegas Castro Martín",
+  "bodega_url": "https://bodegascastromartin.com",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2023",
@@ -3907,6 +4053,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Puerta Santa",
   "bodega": "Adegas Morgadío",
+  "bodega_url": "https://bodegasgrm.com/morgadio/",
   "do": "Rías Baixas",
   "subzona": "Condado do Tea",
   "anada": "2024",
@@ -3931,6 +4078,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Torre La Moreira",
   "bodega": "Bodegas Marqués de Vizhoja",
+  "bodega_url": "https://bodegasmarquesdevizhoja.com",
   "do": "Rías Baixas",
   "subzona": "Condado do Tea",
   "anada": "2024",
@@ -3958,6 +4106,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Benito Santos Albariño",
   "bodega": "Benito Santos",
+  "bodega_url": "https://www.benitosantos.com",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2023",
@@ -3982,6 +4131,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Segrel Albariño",
   "bodega": "Bodegas Pablo Padín",
+  "bodega_url": "https://pablopadin.com",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -4008,6 +4158,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Viña Cartín",
   "bodega": "Viña Cartín",
+  "bodega_url": "https://www.terrasdelantano.com/",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -4032,6 +4183,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Condes de Albarei",
   "bodega": "Bodegas Condes de Albarei",
+  "bodega_url": "https://condesdealbarei.com",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -4058,6 +4210,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Paco & Lola",
   "bodega": "Paco & Lola",
+  "bodega_url": "https://pacolola.com/en/",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -4090,6 +4243,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "La Val Albariño",
   "bodega": "Bodegas La Val",
+  "bodega_url": "https://bodegaslaval.com",
   "do": "Rías Baixas",
   "subzona": "Condado do Tea",
   "anada": "2024",
@@ -4125,6 +4279,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "La Val Arantei",
   "bodega": "Bodegas La Val",
+  "bodega_url": "https://bodegaslaval.com",
   "do": "Rías Baixas",
   "subzona": "Condado do Tea",
   "anada": "2024",
@@ -4157,6 +4312,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Veiga Naúm",
   "bodega": "Veiga Naúm",
+  "bodega_url": "https://www.bodegasriojanas.com/bodegas/bodega-veiga-naum/",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -4184,6 +4340,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Lagar de Besada",
   "bodega": "Lagar de Besada",
+  "bodega_url": "https://www.lagardebesada.com/",
   "do": "Rías Baixas",
   "subzona": "Val do Salnés",
   "anada": "2024",
@@ -4208,6 +4365,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Alargo",
   "bodega": "Gómez y Rial",
+  "bodega_url": "",
   "do": "Rías Baixas",
   "subzona": "Ribeira do Ulla",
   "anada": "2024",
@@ -4232,6 +4390,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Caralludo",
   "bodega": "Mar de Envero",
+  "bodega_url": "https://mardeenvero.es/",
   "do": "Rías Baixas",
   "subzona": "Ribeira do Ulla",
   "anada": "2024",
@@ -4256,6 +4415,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Compostelae",
   "bodega": "Gómez y Rial",
+  "bodega_url": "",
   "do": "Rías Baixas",
   "subzona": "Ribeira do Ulla",
   "anada": "2024",
@@ -4280,6 +4440,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Leira Pondal",
   "bodega": "Pazo Pondal",
+  "bodega_url": "http://pazopondal.com/en/winery/",
   "do": "Rías Baixas",
   "subzona": "Condado do Tea",
   "anada": "2024",
@@ -4312,6 +4473,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Granbazán Don Álvaro de Bazán",
   "bodega": "Bodega Granbazán",
+  "bodega_url": "https://www.bodegasgranbazan.com",
   "do": "Rías Baixas",
   "subzona": "",
   "anada": "2021",
@@ -4327,6 +4489,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Fai un Sol de Carallo",
   "bodega": "Bodegas El Paraguas",
+  "bodega_url": "https://www.bodegaselparaguas.com",
   "do": "Ribeiro",
   "subzona": "",
   "anada": "2021",
@@ -4342,6 +4505,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Armán Finca Misenhora",
   "bodega": "Casal de Armán",
+  "bodega_url": "https://www.bodegascasaldearman.com/",
   "do": "Ribeiro",
   "subzona": "",
   "anada": "2021",
@@ -4357,6 +4521,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Algueira Patrimonio",
   "bodega": "Algueira",
+  "bodega_url": "https://www.adegaalgueira.com",
   "do": "Ribeira Sacra",
   "subzona": "",
   "anada": "2020",
@@ -4372,6 +4537,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Abadía da Cova Penafión",
   "bodega": "Abadía da Cova",
+  "bodega_url": "https://www.adegasmoure.com",
   "do": "Ribeira Sacra",
   "subzona": "",
   "anada": "2021",
@@ -4387,6 +4553,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Gorvia Fermentado en Barrica",
   "bodega": "Bodegas y Viñedos Quinta da Muradella",
+  "bodega_url": "https://xadigal.es/marca/quinta-da-muradella/",
   "do": "Monterrei",
   "subzona": "",
   "anada": "2019",
@@ -4402,6 +4569,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Alanda Barrica",
   "bodega": "Bodegas y Viñedos Quinta da Muradella",
+  "bodega_url": "https://xadigal.es/marca/quinta-da-muradella/",
   "do": "Monterrei",
   "subzona": "",
   "anada": "2021",
@@ -4417,6 +4585,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "J.L. Vilela Ladairo Crianza",
   "bodega": "Bodega Ladairo",
+  "bodega_url": "https://bodegasladairo.com",
   "do": "Monterrei",
   "subzona": "",
   "anada": "2020",
@@ -4432,6 +4601,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Triay 38",
   "bodega": "Bodegas Triay",
+  "bodega_url": "https://www.bodegastriay.es/",
   "do": "Monterrei",
   "subzona": "",
   "anada": "2021",
@@ -4447,6 +4617,7 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Terra de Asorei Pago de Xoán",
   "bodega": "Adegas Terra de Asorei",
+  "bodega_url": "https://www.terradeasorei.com",
   "do": "Rías Baixas",
   "subzona": "",
   "anada": "",

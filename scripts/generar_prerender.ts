@@ -478,7 +478,10 @@ function cuerpoVista(lang: Lang, key: string): string {
           ? ` <small>${x.fuentes.map((f) => `<a href="${esc(f.url)}" rel="noopener">${esc(f.fn)}${f.raw !== null ? ' ' + f.raw : ''}${f.anada ? ' ' + esc(f.anada) : ''}</a>`).join(' · ')}</small>`
           : '';
         const gTxt = x.g !== null ? `<strong>G ${x.g}</strong> · ${banda(x.g)}` : b('sinG');
-        return li(`${esc(x.nombre)} ${x.anada ? esc(x.anada) + ' · ' : ''}${esc(x.bodega)}${x.subzona ? ' · ' + esc(x.subzona) : ''} — ${gTxt}${estado}${nota}${fuentes}`);
+        const bodega = x.bodega_url
+          ? `<a href="${esc(x.bodega_url)}" rel="noopener">${esc(x.bodega)}</a>`
+          : esc(x.bodega);
+        return li(`${esc(x.nombre)} ${x.anada ? esc(x.anada) + ' · ' : ''}${bodega}${x.subzona ? ' · ' + esc(x.subzona) : ''} — ${gTxt}${estado}${nota}${fuentes}`);
       }).join('\n');
       return `<h3 ${H}>${esc(do_)} · ${vinos.length}</h3><ul ${L}>\n${filas}\n</ul>`;
     }).join('\n');

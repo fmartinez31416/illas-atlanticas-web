@@ -48,6 +48,7 @@ const T: Record<string, { es: string; en: string; gl: string }> = {
   datoUnico: { es: 'Dato único · G provisional', en: 'Single source · provisional G', gl: 'Dato único · G provisional' },
   ficha: { es: 'Ficha del vino', en: 'Wine profile', gl: 'Ficha do viño' },
   anadasAnt: { es: 'Añadas anteriores', en: 'Earlier vintages', gl: 'Anadas anteriores' },
+  fuentesAyuda: { es: 'Fuentes · pulsa para ver la ficha del vino en cada guía', en: 'Sources · tap to open the wine\u2019s review in each guide', gl: 'Fontes · preme para ver a ficha do viño en cada guía' },
   eOk: { es: 'Consenso entre fuentes independientes: el G es la cifra de calidad del vino.', en: 'Consensus among independent sources: G is this wine\u2019s quality figure.', gl: 'Consenso entre fontes independentes: o G é a cifra de calidade do viño.' },
   eUnico: { es: 'Una sola fuente: la nota se muestra como dato único y provisional, a la espera de una segunda opinión independiente.', en: 'A single source: the score is shown as a provisional data point awaiting a second independent opinion.', gl: 'Unha soa fonte: a nota móstrase como dato único e provisional, á espera dunha segunda opinión independente.' },
   eHist: { es: 'La añada puntuada ya no está a la venta: se retira el G y se conserva el registro.', en: 'The scored vintage is no longer on sale: the G is withdrawn and the record kept.', gl: 'A anada puntuada xa non está á venda: retírase o G e consérvase o rexistro.' },
@@ -219,7 +220,7 @@ export function VinosPage({ onBack, onOpenBooking }: Props) {
                 type="button"
                 onClick={() => setAbierta(open ? null : key)}
                 aria-expanded={open}
-                className="w-full text-left p-4 sm:p-5 cursor-pointer"
+                className="w-full text-left p-4 sm:p-5 pb-3 cursor-pointer"
               >
               <div className="flex items-start gap-4">
                 <div className={`shrink-0 w-14 h-14 flex flex-col items-center justify-center font-serif ${BAND_STYLE[v.banda]}`}>
@@ -233,9 +234,14 @@ export function VinosPage({ onBack, onOpenBooking }: Props) {
                   )}
                 </div>
                 <div className="min-w-0 flex-1">
-                  <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                    <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
                     <h3 className="font-serif text-lg text-white">{v.nombre}</h3>
-                    <span className="text-xs text-stone-500">{v.bodega}{v.subzona ? ` · ${v.subzona}` : ''}</span>
+                    {v.bodega_url ? (
+                      <a href={v.bodega_url} target="_blank" rel="noopener noreferrer" className="text-xs text-stone-500 underline decoration-stone-700 decoration-dotted underline-offset-4 hover:text-[#D4A017] hover:decoration-[#D4A017] transition-colors">{v.bodega}</a>
+                    ) : (
+                      <span className="text-xs text-stone-500">{v.bodega}</span>
+                    )}
+                    {v.subzona && <span className="text-xs text-stone-500">· {v.subzona}</span>}
                     <span className="text-xs uppercase tracking-wider text-stone-500">{v.do}</span>
                   </div>
                   <div className="mt-1.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-stone-400">
@@ -245,28 +251,31 @@ export function VinosPage({ onBack, onOpenBooking }: Props) {
                     {v.g === null && <span className="text-stone-500">{T.historica[lang]}</span>}
                   </div>
                   {v.nota && <p className="mt-2 text-xs text-stone-500 italic leading-relaxed">{v.nota}</p>}
-                  <div className="mt-2.5 flex flex-wrap gap-2">
-                    {v.fuentes.map((f, i) => (
-                      <a
-                        key={i}
-                        href={f.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 border border-stone-700 hover:border-[#D4A017] px-3 py-1.5 text-xs text-stone-300 hover:text-[#D4A017] transition-colors"
-                      >
-                        {f.fn} {f.raw !== null && <span className="font-semibold">{f.raw}</span>}
-                        {f.anada && <span className="text-stone-500">{f.anada}</span>}
-                        <ExternalLink size={10} className="text-stone-600" />
-                      </a>
-                    ))}
-                  </div>
                 </div>
                 <ChevronDown size={18} className={`mt-5 shrink-0 text-stone-500 transition-transform ${open ? 'rotate-180' : ''}`} />
               </div>
               </button>
+              <div className="px-4 sm:px-5 pb-4">
+                <p className="text-[10px] uppercase tracking-wider text-stone-500">{T.fuentesAyuda[lang]}</p>
+                <div className="mt-1.5 flex flex-wrap gap-2">
+                  {v.fuentes.map((f, i) => (
+                    <a
+                      key={i}
+                      href={f.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 border border-stone-700 hover:border-[#D4A017] px-3 py-1.5 text-xs text-stone-300 hover:text-[#D4A017] underline decoration-stone-600 decoration-dotted underline-offset-4 hover:decoration-[#D4A017] transition-colors"
+                    >
+                      {f.fn} {f.raw !== null && <span className="font-semibold">{f.raw}</span>}
+                      {f.anada && <span className="text-stone-500">{f.anada}</span>}
+                      <ExternalLink size={10} className="text-stone-600" />
+                    </a>
+                  ))}
+                </div>
+              </div>
               {open && (
-                <div className="px-4 sm:px-5 pb-5 pt-0 border-t border-stone-800/60">
-                  <p className="mt-3 text-xs leading-relaxed text-stone-400">
+                <div className="px-4 sm:px-5 pb-5 pt-3 border-t border-stone-800/60">
+                  <p className="text-xs leading-relaxed text-stone-400">
                     {v.estado === 'ok' ? T.eOk[lang] : v.estado === 'anada_historica' ? T.eHist[lang] : T.eUnico[lang]}
                   </p>
                   {v.otras && v.otras.length > 0 && (
