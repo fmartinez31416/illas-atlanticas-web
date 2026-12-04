@@ -245,6 +245,21 @@ export function VinosPage({ onBack, onOpenBooking }: Props) {
                     {v.g === null && <span className="text-stone-500">{T.historica[lang]}</span>}
                   </div>
                   {v.nota && <p className="mt-2 text-xs text-stone-500 italic leading-relaxed">{v.nota}</p>}
+                  <div className="mt-2.5 flex flex-wrap gap-2">
+                    {v.fuentes.map((f, i) => (
+                      <a
+                        key={i}
+                        href={f.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 border border-stone-700 hover:border-[#D4A017] px-3 py-1.5 text-xs text-stone-300 hover:text-[#D4A017] transition-colors"
+                      >
+                        {f.fn} {f.raw !== null && <span className="font-semibold">{f.raw}</span>}
+                        {f.anada && <span className="text-stone-500">{f.anada}</span>}
+                        <ExternalLink size={10} className="text-stone-600" />
+                      </a>
+                    ))}
+                  </div>
                 </div>
                 <ChevronDown size={18} className={`mt-5 shrink-0 text-stone-500 transition-transform ${open ? 'rotate-180' : ''}`} />
               </div>
@@ -264,21 +279,6 @@ export function VinosPage({ onBack, onOpenBooking }: Props) {
                       </div>
                     </div>
                   )}
-                  <div className="mt-4 flex flex-wrap gap-2">
-                    {v.fuentes.map((f, i) => (
-                      <a
-                        key={i}
-                        href={f.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 border border-stone-700 hover:border-[#D4A017] px-3 py-1.5 text-xs text-stone-300 hover:text-[#D4A017] transition-colors"
-                      >
-                        {f.fn} {f.raw !== null && <span className="font-semibold">{f.raw}</span>}
-                        {f.anada && <span className="text-stone-500">{f.anada}</span>}
-                        <ExternalLink size={10} className="text-stone-600" />
-                      </a>
-                    ))}
-                  </div>
                 </div>
               )}
             </div>
