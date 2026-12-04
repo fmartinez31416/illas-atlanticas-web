@@ -1,5 +1,5 @@
-// Generado desde /root/indice-g/datos/vinos_v1.json (merge.py). NO editar a mano.
-// Fecha de datos: 2026-10-31 · 170 vinos · 167 con Índice G · 18 multi-fuente.
+// Generado desde /root/indice-g/datos/vinos_v1.json (scripts/exportar_web.py). NO editar a mano.
+// 169 vinos · 159 con Índice G · 24 multi-fuente · 10 históricas.
 
 export interface VinoG {
   nombre: string; bodega: string; do: string; subzona: string;
@@ -9,29 +9,6 @@ export interface VinoG {
 }
 
 export const VINOS: VinoG[] = [
- {
-  "nombre": "Sorte O Soro",
-  "bodega": "Rafael Palacios",
-  "do": "Valdeorras",
-  "subzona": "",
-  "anada": "2023",
-  "g": 100.0,
-  "banda": "excepcional",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": false,
-  "fuentes": [
-   {
-    "f": "penin",
-    "fn": "Guía Peñín",
-    "raw": 100.0,
-    "anada": "2023",
-    "ed": "Cata 2025",
-    "url": "https://guiapenin.wine/guide/wine/sorte_o_soro_2023_b/es"
-   }
-  ]
- },
  {
   "nombre": "Do Ferreiro Cepas Vellas",
   "bodega": "Bodegas Gerardo Méndez",
@@ -164,6 +141,37 @@ export const VINOS: VinoG[] = [
   ]
  },
  {
+  "nombre": "Sorte O Soro",
+  "bodega": "Rafael Palacios",
+  "do": "Valdeorras",
+  "subzona": "",
+  "anada": "2023",
+  "g": 94.8,
+  "banda": "excepcional",
+  "estado": "ok",
+  "nf": 2,
+  "nota": "",
+  "guardia": false,
+  "fuentes": [
+   {
+    "f": "penin",
+    "fn": "Guía Peñín",
+    "raw": 100.0,
+    "anada": "2023",
+    "ed": "Cata 2025",
+    "url": "https://guiapenin.wine/guide/wine/sorte_o_soro_2023_b/es"
+   },
+   {
+    "f": "iwc",
+    "fn": "International Wine Challenge",
+    "raw": 96.0,
+    "anada": "2023",
+    "ed": "",
+    "url": "https://www.internationalwinechallenge.com/canopy/beverage_details?wid=203221"
+   }
+  ]
+ },
+ {
   "nombre": "Martín Códax Gallaecia",
   "bodega": "Bodegas Martín Códax",
   "do": "Rías Baixas",
@@ -237,29 +245,6 @@ export const VINOS: VinoG[] = [
     "anada": "2024",
     "ed": "",
     "url": "https://vinchicago.com/products/santiago-roma-rias-baixas-albarino-2024"
-   }
-  ]
- },
- {
-  "nombre": "Pazo de Señoráns Albariño",
-  "bodega": "Pazo de Señoráns",
-  "do": "Rías Baixas",
-  "subzona": "Val do Salnés",
-  "anada": "2024",
-  "g": 93.0,
-  "banda": "excepcional",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": false,
-  "fuentes": [
-   {
-    "f": "atkin",
-    "fn": "Tim Atkin",
-    "raw": 93.0,
-    "anada": "2024",
-    "ed": "",
-    "url": "https://whwc.com/pazo-de-senorans-albarino-rias-baixas-2024"
    }
   ]
  },
@@ -352,29 +337,6 @@ export const VINOS: VinoG[] = [
     "anada": "2023",
     "ed": "Cata 2025",
     "url": "https://guiapenin.wine/guide/wine/as_sortes_2023_b/es"
-   }
-  ]
- },
- {
-  "nombre": "Martín Códax Lías",
-  "bodega": "Bodegas Martín Códax",
-  "do": "Rías Baixas",
-  "subzona": "",
-  "anada": "2022",
-  "g": 92.0,
-  "banda": "excepcional",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": false,
-  "fuentes": [
-   {
-    "f": "atkin",
-    "fn": "Tim Atkin",
-    "raw": 92.0,
-    "anada": "2022",
-    "ed": "",
-    "url": "https://www.lavozdegalicia.es/noticia/somosagro/agricultura/2025/12/03/tim-atkin-elige-martin-codax-cooperativa-ano/00031764760367797143204.htm"
    }
   ]
  },
@@ -556,75 +518,6 @@ export const VINOS: VinoG[] = [
   ]
  },
  {
-  "nombre": "Fai un Sol de Carallo",
-  "bodega": "Bodegas El Paraguas",
-  "do": "Ribeiro",
-  "subzona": "",
-  "anada": "2021",
-  "g": 90.0,
-  "banda": "notable",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": true,
-  "fuentes": [
-   {
-    "f": "penin",
-    "fn": "Guía Peñín",
-    "raw": 95.0,
-    "anada": "2021",
-    "ed": "Guía Peñín 2026",
-    "url": "https://guiapenin.wine/guide/wine/fai_un_sol_de_carallo_2021_b/en"
-   }
-  ]
- },
- {
-  "nombre": "Armán Finca Misenhora",
-  "bodega": "Casal de Armán",
-  "do": "Ribeiro",
-  "subzona": "",
-  "anada": "2021",
-  "g": 90.0,
-  "banda": "notable",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": true,
-  "fuentes": [
-   {
-    "f": "penin",
-    "fn": "Guía Peñín",
-    "raw": 95.0,
-    "anada": "2021",
-    "ed": "Guía Peñín 2025",
-    "url": "https://guiapenin.wine/guide/wine/arman_finca_misenhora_2021_b/en"
-   }
-  ]
- },
- {
-  "nombre": "Algueira Patrimonio",
-  "bodega": "Algueira",
-  "do": "Ribeira Sacra",
-  "subzona": "",
-  "anada": "2020",
-  "g": 90.0,
-  "banda": "notable",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": true,
-  "fuentes": [
-   {
-    "f": "penin",
-    "fn": "Guía Peñín",
-    "raw": 95.0,
-    "anada": "2020",
-    "ed": "Guía Peñín 2026 (cata 2025)",
-    "url": "https://guiapenin.wine/guide/wine/algueira_patrimonio_2020_t_c/en"
-   }
-  ]
- },
- {
   "nombre": "Guímaro San Pedro",
   "bodega": "Adegas Guímaro",
   "do": "Ribeira Sacra",
@@ -667,52 +560,6 @@ export const VINOS: VinoG[] = [
     "anada": "2022",
     "ed": "Guía Peñín 2026 (cata 2025)",
     "url": "https://guiapenin.wine/guide/wine/finca_capelinos_guimaro_2022_t/en"
-   }
-  ]
- },
- {
-  "nombre": "Abadía da Cova Penafión",
-  "bodega": "Abadía da Cova",
-  "do": "Ribeira Sacra",
-  "subzona": "",
-  "anada": "2021",
-  "g": 90.0,
-  "banda": "notable",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": true,
-  "fuentes": [
-   {
-    "f": "penin",
-    "fn": "Guía Peñín",
-    "raw": 95.0,
-    "anada": "2021",
-    "ed": "Guía Peñín 2026 (cata 2025)",
-    "url": "https://guiapenin.wine/guide/wine/abadia_da_cova_penafion_2021_t_ba/en"
-   }
-  ]
- },
- {
-  "nombre": "Gorvia Fermentado en Barrica",
-  "bodega": "Bodegas y Viñedos Quinta da Muradella",
-  "do": "Monterrei",
-  "subzona": "",
-  "anada": "2019",
-  "g": 90.0,
-  "banda": "notable",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": true,
-  "fuentes": [
-   {
-    "f": "penin",
-    "fn": "Guía Peñín",
-    "raw": 95.0,
-    "anada": "2019",
-    "ed": "Guía Peñín 2025",
-    "url": "https://guiapenin.wine/guide/wine/gorvia_fermentado_en_barrica_2019_b_fb/en"
    }
   ]
  },
@@ -786,25 +633,33 @@ export const VINOS: VinoG[] = [
   ]
  },
  {
-  "nombre": "Granbazán Don Álvaro de Bazán",
-  "bodega": "Bodega Granbazán",
+  "nombre": "Martín Códax Lías",
+  "bodega": "Bodegas Martín Códax",
   "do": "Rías Baixas",
   "subzona": "",
-  "anada": "2021",
-  "g": 88.0,
+  "anada": "2022",
+  "g": 89.3,
   "banda": "notable",
-  "estado": "dato_unico",
-  "nf": 1,
+  "estado": "ok",
+  "nf": 2,
   "nota": "",
-  "guardia": true,
+  "guardia": false,
   "fuentes": [
    {
-    "f": "penin",
-    "fn": "Guía Peñín",
-    "raw": 94.0,
-    "anada": "2021",
-    "ed": "2025",
-    "url": "https://guiapenin.wine/guide/wine/granbazan_don_alvaro_de_bazan_2021_b/es"
+    "f": "atkin",
+    "fn": "Tim Atkin",
+    "raw": 92.0,
+    "anada": "2022",
+    "ed": "",
+    "url": "https://www.lavozdegalicia.es/noticia/somosagro/agricultura/2025/12/03/tim-atkin-elige-martin-codax-cooperativa-ano/00031764760367797143204.htm"
+   },
+   {
+    "f": "iwc",
+    "fn": "International Wine Challenge",
+    "raw": 90.0,
+    "anada": "2022",
+    "ed": "",
+    "url": "https://www.internationalwinechallenge.com/canopy/beverage_details?wid=203296"
    }
   ]
  },
@@ -943,29 +798,6 @@ export const VINOS: VinoG[] = [
     "anada": "2023",
     "ed": "Guía Peñín 2026",
     "url": "https://guiapenin.wine/guide/wine/arman_finca_os_loureiros_2023_b/en"
-   }
-  ]
- },
- {
-  "nombre": "Lalume",
-  "bodega": "Dominio do Bibei",
-  "do": "Ribeiro",
-  "subzona": "",
-  "anada": "2019",
-  "g": 88.0,
-  "banda": "notable",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": true,
-  "fuentes": [
-   {
-    "f": "penin",
-    "fn": "Guía Peñín",
-    "raw": 94.0,
-    "anada": "2019",
-    "ed": "Guía Peñín 2026",
-    "url": "https://guiapenin.wine/guide/wine/lalume_2019_b/en"
    }
   ]
  },
@@ -1285,6 +1117,29 @@ export const VINOS: VinoG[] = [
   ]
  },
  {
+  "nombre": "Lalume",
+  "bodega": "Dominio do Bibei",
+  "do": "Ribeiro",
+  "subzona": "",
+  "anada": "2023",
+  "g": 86.0,
+  "banda": "muybueno",
+  "estado": "dato_unico",
+  "nf": 1,
+  "nota": "",
+  "guardia": false,
+  "fuentes": [
+   {
+    "f": "penin",
+    "fn": "Guía Peñín",
+    "raw": 93.0,
+    "anada": "2023",
+    "ed": "",
+    "url": "https://guiapenin.wine/guide/wine/lalume_2023_b/en"
+   }
+  ]
+ },
+ {
   "nombre": "Coto de Gomariz Finca O Figueiral",
   "bodega": "Coto de Gomariz",
   "do": "Ribeiro",
@@ -1561,29 +1416,6 @@ export const VINOS: VinoG[] = [
   ]
  },
  {
-  "nombre": "Alanda Barrica",
-  "bodega": "Bodegas y Viñedos Quinta da Muradella",
-  "do": "Monterrei",
-  "subzona": "",
-  "anada": "2021",
-  "g": 86.0,
-  "banda": "muybueno",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": true,
-  "fuentes": [
-   {
-    "f": "penin",
-    "fn": "Guía Peñín",
-    "raw": 93.0,
-    "anada": "2021",
-    "ed": "Guía Peñín 2025",
-    "url": "https://guiapenin.wine/guide/wine/alanda_2021_b_ba/en"
-   }
-  ]
- },
- {
   "nombre": "Louro do Bolo",
   "bodega": "Rafael Palacios",
   "do": "Valdeorras",
@@ -1626,29 +1458,6 @@ export const VINOS: VinoG[] = [
     "anada": "2024",
     "ed": "Cata 2025",
     "url": "https://guiapenin.wine/guide/wine/godeval_1986_2024_b/es"
-   }
-  ]
- },
- {
-  "nombre": "A Coroa 200 Cestos",
-  "bodega": "Adega A Coroa",
-  "do": "Valdeorras",
-  "subzona": "",
-  "anada": "2022",
-  "g": 86.0,
-  "banda": "muybueno",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": false,
-  "fuentes": [
-   {
-    "f": "penin",
-    "fn": "Guía Peñín",
-    "raw": 93.0,
-    "anada": "2022",
-    "ed": "Cata 2024",
-    "url": "https://guiapenin.wine/guide/wine/a_coroa_200_cestos_2022_b_fb/es"
    }
   ]
  },
@@ -1784,6 +1593,37 @@ export const VINOS: VinoG[] = [
   ]
  },
  {
+  "nombre": "A Coroa 200 Cestos",
+  "bodega": "Adega A Coroa",
+  "do": "Valdeorras",
+  "subzona": "",
+  "anada": "2022",
+  "g": 84.9,
+  "banda": "muybueno",
+  "estado": "ok",
+  "nf": 2,
+  "nota": "",
+  "guardia": false,
+  "fuentes": [
+   {
+    "f": "penin",
+    "fn": "Guía Peñín",
+    "raw": 93.0,
+    "anada": "2022",
+    "ed": "Cata 2024",
+    "url": "https://guiapenin.wine/guide/wine/a_coroa_200_cestos_2022_b_fb/es"
+   },
+   {
+    "f": "iwc",
+    "fn": "International Wine Challenge",
+    "raw": 92.0,
+    "anada": "2022",
+    "ed": "",
+    "url": "https://www.internationalwinechallenge.com/canopy/beverage_details?wid=189576"
+   }
+  ]
+ },
+ {
   "nombre": "Mar de Frades Albariño",
   "bodega": "Bodegas Mar de Frades",
   "do": "Rías Baixas",
@@ -1803,29 +1643,6 @@ export const VINOS: VinoG[] = [
     "anada": "2024",
     "ed": "2025",
     "url": "https://guiapenin.wine/guide/wine/mar_de_frades_albarino_2024_b/es"
-   }
-  ]
- },
- {
-  "nombre": "Pazo de Señoráns",
-  "bodega": "Pazo de Señorans",
-  "do": "Rías Baixas",
-  "subzona": "Val do Salnés",
-  "anada": "2024",
-  "g": 84.0,
-  "banda": "muybueno",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": false,
-  "fuentes": [
-   {
-    "f": "penin",
-    "fn": "Guía Peñín",
-    "raw": 92.0,
-    "anada": "2024",
-    "ed": "2025",
-    "url": "https://guiapenin.wine/guide/wine/pazo_senorans_2024_b/es"
    }
   ]
  },
@@ -2198,13 +2015,13 @@ export const VINOS: VinoG[] = [
   ]
  },
  {
-  "nombre": "Fillaboa",
-  "bodega": "Bodegas Fillaboa",
+  "nombre": "Fefiñanes 1583",
+  "bodega": "Bodegas del Palacio de Fefiñanes",
   "do": "Rías Baixas",
-  "subzona": "Condado do Tea",
+  "subzona": "",
   "anada": "2024",
-  "g": 82.0,
-  "banda": "bueno",
+  "g": 84.0,
+  "banda": "muybueno",
   "estado": "dato_unico",
   "nf": 1,
   "nota": "",
@@ -2213,10 +2030,10 @@ export const VINOS: VinoG[] = [
    {
     "f": "penin",
     "fn": "Guía Peñín",
-    "raw": 91.0,
+    "raw": 92.0,
     "anada": "2024",
-    "ed": "2025",
-    "url": "https://guiapenin.wine/guide/wine/fillaboa_2024_b/es"
+    "ed": "",
+    "url": "https://guiapenin.wine/guide/wine/1583_albarino_de_fefinanes_2024_b/es"
    }
   ]
  },
@@ -2309,29 +2126,6 @@ export const VINOS: VinoG[] = [
     "anada": "2023",
     "ed": "2024",
     "url": "https://guiapenin.wine/guide/wine/condado_laxas_2023_b/en"
-   }
-  ]
- },
- {
-  "nombre": "Eidosela Selección",
-  "bodega": "Bodegas Eidosela",
-  "do": "Rías Baixas",
-  "subzona": "Condado do Tea",
-  "anada": "2023",
-  "g": 82.0,
-  "banda": "bueno",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": false,
-  "fuentes": [
-   {
-    "f": "penin",
-    "fn": "Guía Peñín",
-    "raw": 91.0,
-    "anada": "2023",
-    "ed": "2025",
-    "url": "https://guiapenin.wine/guide/wine/eidosela_seleccion_2023_b/en"
    }
   ]
  },
@@ -2658,48 +2452,25 @@ export const VINOS: VinoG[] = [
   ]
  },
  {
-  "nombre": "J.L. Vilela Ladairo Crianza",
-  "bodega": "Bodega Ladairo",
-  "do": "Monterrei",
-  "subzona": "",
-  "anada": "2020",
-  "g": 82.0,
-  "banda": "bueno",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": true,
-  "fuentes": [
-   {
-    "f": "penin",
-    "fn": "Guía Peñín",
-    "raw": 91.0,
-    "anada": "2020",
-    "ed": "Guía Peñín 2025",
-    "url": "https://guiapenin.wine/guide/wine/jl_vilela_ladairo_2020_t_c/en"
-   }
-  ]
- },
- {
   "nombre": "Ladairo Fermentado en Barrica Semiseco",
   "bodega": "Bodega Ladairo",
   "do": "Monterrei",
   "subzona": "",
-  "anada": "2021",
+  "anada": "2023",
   "g": 82.0,
   "banda": "bueno",
   "estado": "dato_unico",
   "nf": 1,
   "nota": "",
-  "guardia": true,
+  "guardia": false,
   "fuentes": [
    {
     "f": "penin",
     "fn": "Guía Peñín",
     "raw": 91.0,
-    "anada": "2021",
-    "ed": "Guía Peñín 2024",
-    "url": "https://guiapenin.wine/guide/wine/ladairo_2021_b_fb_ss/en"
+    "anada": "2023",
+    "ed": "",
+    "url": "https://guiapenin.wine/guide/wine/ladairo_2023_b_fb_ss/en"
    }
   ]
  },
@@ -2758,6 +2529,37 @@ export const VINOS: VinoG[] = [
   ]
  },
  {
+  "nombre": "Pazo de Señoráns",
+  "bodega": "Pazo de Señorans",
+  "do": "Rías Baixas",
+  "subzona": "Val do Salnés",
+  "anada": "2024",
+  "g": 81.3,
+  "banda": "bueno",
+  "estado": "ok",
+  "nf": 2,
+  "nota": "",
+  "guardia": false,
+  "fuentes": [
+   {
+    "f": "penin",
+    "fn": "Guía Peñín",
+    "raw": 92.0,
+    "anada": "2024",
+    "ed": "2025",
+    "url": "https://guiapenin.wine/guide/wine/pazo_senorans_2024_b/es"
+   },
+   {
+    "f": "atkin",
+    "fn": "Tim Atkin",
+    "raw": 93.0,
+    "anada": "2024",
+    "ed": "",
+    "url": "https://whwc.com/pazo-de-senorans-albarino-rias-baixas-2024"
+   }
+  ]
+ },
+ {
   "nombre": "Altos de Torona Albariño",
   "bodega": "Altos de Torona",
   "do": "Rías Baixas",
@@ -2801,6 +2603,37 @@ export const VINOS: VinoG[] = [
     "anada": "2024",
     "ed": "",
     "url": "https://www.decanter.com/wine-reviews/spain/galicia/altos-de-torona-albarino-rias-baixas-galicia-spain-2024-96998/"
+   }
+  ]
+ },
+ {
+  "nombre": "Fillaboa",
+  "bodega": "Bodegas Fillaboa",
+  "do": "Rías Baixas",
+  "subzona": "Condado do Tea",
+  "anada": "2024",
+  "g": 80.0,
+  "banda": "bueno",
+  "estado": "ok",
+  "nf": 2,
+  "nota": "",
+  "guardia": false,
+  "fuentes": [
+   {
+    "f": "penin",
+    "fn": "Guía Peñín",
+    "raw": 91.0,
+    "anada": "2024",
+    "ed": "2025",
+    "url": "https://guiapenin.wine/guide/wine/fillaboa_2024_b/es"
+   },
+   {
+    "f": "iwc",
+    "fn": "International Wine Challenge",
+    "raw": 93.0,
+    "anada": "2024",
+    "ed": "",
+    "url": "https://www.internationalwinechallenge.com/canopy/beverage_details?wid=198094"
    }
   ]
  },
@@ -2916,6 +2749,37 @@ export const VINOS: VinoG[] = [
     "anada": "2024",
     "ed": "2025",
     "url": "https://guiapenin.wine/guide/wine/eidosela_albarino_2024_b/en"
+   }
+  ]
+ },
+ {
+  "nombre": "Eidosela Selección",
+  "bodega": "Bodegas Eidosela",
+  "do": "Rías Baixas",
+  "subzona": "Condado do Tea",
+  "anada": "2023",
+  "g": 80.0,
+  "banda": "bueno",
+  "estado": "ok",
+  "nf": 2,
+  "nota": "",
+  "guardia": false,
+  "fuentes": [
+   {
+    "f": "penin",
+    "fn": "Guía Peñín",
+    "raw": 91.0,
+    "anada": "2023",
+    "ed": "2025",
+    "url": "https://guiapenin.wine/guide/wine/eidosela_seleccion_2023_b/en"
+   },
+   {
+    "f": "iwc",
+    "fn": "International Wine Challenge",
+    "raw": 93.0,
+    "anada": "2023",
+    "ed": "",
+    "url": "https://www.internationalwinechallenge.com/canopy/beverage_details?wid=195975"
    }
   ]
  },
@@ -3380,29 +3244,6 @@ export const VINOS: VinoG[] = [
   ]
  },
  {
-  "nombre": "Triay 38",
-  "bodega": "Bodegas Triay",
-  "do": "Monterrei",
-  "subzona": "",
-  "anada": "2021",
-  "g": 80.0,
-  "banda": "bueno",
-  "estado": "dato_unico",
-  "nf": 1,
-  "nota": "",
-  "guardia": true,
-  "fuentes": [
-   {
-    "f": "penin",
-    "fn": "Guía Peñín",
-    "raw": 90.0,
-    "anada": "2021",
-    "ed": "Guía Peñín 2025",
-    "url": "https://guiapenin.wine/guide/wine/triay_38_2021_t/en"
-   }
-  ]
- },
- {
   "nombre": "Quintas das Tapias Treixadura",
   "bodega": "Bodega Tapias Mariñán",
   "do": "Monterrei",
@@ -3804,6 +3645,29 @@ export const VINOS: VinoG[] = [
   ]
  },
  {
+  "nombre": "Condes de Albarei",
+  "bodega": "Bodegas Condes de Albarei",
+  "do": "Rías Baixas",
+  "subzona": "Val do Salnés",
+  "anada": "2024",
+  "g": 78.0,
+  "banda": "correcto",
+  "estado": "dato_unico",
+  "nf": 1,
+  "nota": "",
+  "guardia": false,
+  "fuentes": [
+   {
+    "f": "penin",
+    "fn": "Guía Peñín",
+    "raw": 89.0,
+    "anada": "2024",
+    "ed": "",
+    "url": "https://guiapenin.wine/guide/wine/condes_de_albarei_albarino_2024_b/es"
+   }
+  ]
+ },
+ {
   "nombre": "Paco & Lola",
   "bodega": "Paco & Lola",
   "do": "Rías Baixas",
@@ -4043,11 +3907,123 @@ export const VINOS: VinoG[] = [
   ]
  },
  {
-  "nombre": "Condes de Albarei",
-  "bodega": "Bodegas Condes de Albarei",
+  "nombre": "Granbazán Don Álvaro de Bazán",
+  "bodega": "Bodega Granbazán",
   "do": "Rías Baixas",
-  "subzona": "Val do Salnés",
-  "anada": "",
+  "subzona": "",
+  "anada": "2021",
+  "g": null,
+  "banda": "sin",
+  "estado": "anada_historica",
+  "nf": 0,
+  "nota": "La puntuación corresponde a una añada que ya no está a la venta (verificado contra la web de la bodega).",
+  "guardia": true,
+  "fuentes": []
+ },
+ {
+  "nombre": "Fai un Sol de Carallo",
+  "bodega": "Bodegas El Paraguas",
+  "do": "Ribeiro",
+  "subzona": "",
+  "anada": "2021",
+  "g": null,
+  "banda": "sin",
+  "estado": "anada_historica",
+  "nf": 0,
+  "nota": "La puntuación corresponde a una añada que ya no está a la venta (verificado contra la web de la bodega).",
+  "guardia": true,
+  "fuentes": []
+ },
+ {
+  "nombre": "Armán Finca Misenhora",
+  "bodega": "Casal de Armán",
+  "do": "Ribeiro",
+  "subzona": "",
+  "anada": "2021",
+  "g": null,
+  "banda": "sin",
+  "estado": "anada_historica",
+  "nf": 0,
+  "nota": "La puntuación corresponde a una añada que ya no está a la venta (verificado contra la web de la bodega).",
+  "guardia": true,
+  "fuentes": []
+ },
+ {
+  "nombre": "Algueira Patrimonio",
+  "bodega": "Algueira",
+  "do": "Ribeira Sacra",
+  "subzona": "",
+  "anada": "2020",
+  "g": null,
+  "banda": "sin",
+  "estado": "anada_historica",
+  "nf": 0,
+  "nota": "La puntuación corresponde a una añada que ya no está a la venta (verificado contra la web de la bodega).",
+  "guardia": true,
+  "fuentes": []
+ },
+ {
+  "nombre": "Abadía da Cova Penafión",
+  "bodega": "Abadía da Cova",
+  "do": "Ribeira Sacra",
+  "subzona": "",
+  "anada": "2021",
+  "g": null,
+  "banda": "sin",
+  "estado": "anada_historica",
+  "nf": 0,
+  "nota": "La puntuación corresponde a una añada que ya no está a la venta (verificado contra la web de la bodega).",
+  "guardia": true,
+  "fuentes": []
+ },
+ {
+  "nombre": "Gorvia Fermentado en Barrica",
+  "bodega": "Bodegas y Viñedos Quinta da Muradella",
+  "do": "Monterrei",
+  "subzona": "",
+  "anada": "2019",
+  "g": null,
+  "banda": "sin",
+  "estado": "anada_historica",
+  "nf": 0,
+  "nota": "La puntuación corresponde a una añada que ya no está a la venta (verificado contra la web de la bodega).",
+  "guardia": true,
+  "fuentes": []
+ },
+ {
+  "nombre": "Alanda Barrica",
+  "bodega": "Bodegas y Viñedos Quinta da Muradella",
+  "do": "Monterrei",
+  "subzona": "",
+  "anada": "2021",
+  "g": null,
+  "banda": "sin",
+  "estado": "anada_historica",
+  "nf": 0,
+  "nota": "La puntuación corresponde a una añada que ya no está a la venta (verificado contra la web de la bodega).",
+  "guardia": true,
+  "fuentes": []
+ },
+ {
+  "nombre": "J.L. Vilela Ladairo Crianza",
+  "bodega": "Bodega Ladairo",
+  "do": "Monterrei",
+  "subzona": "",
+  "anada": "2020",
+  "g": null,
+  "banda": "sin",
+  "estado": "anada_historica",
+  "nf": 0,
+  "nota": "La puntuación corresponde a una añada que ya no está a la venta (verificado contra la web de la bodega).",
+  "guardia": true,
+  "fuentes": []
+ },
+ {
+  "nombre": "Triay 38",
+  "bodega": "Bodegas Triay",
+  "do": "Monterrei",
+  "subzona": "",
+  "anada": "2021",
   "g": null,
   "banda": "sin",
   "estado": "anada_historica",
@@ -4059,20 +4035,6 @@ export const VINOS: VinoG[] = [
  {
   "nombre": "Terra de Asorei Pago de Xoán",
   "bodega": "Adegas Terra de Asorei",
-  "do": "Rías Baixas",
-  "subzona": "",
-  "anada": "",
-  "g": null,
-  "banda": "sin",
-  "estado": "anada_historica",
-  "nf": 0,
-  "nota": "La puntuación corresponde a una añada que ya no está a la venta (verificado contra la web de la bodega).",
-  "guardia": true,
-  "fuentes": []
- },
- {
-  "nombre": "Fefiñanes 1583",
-  "bodega": "Bodegas del Palacio de Fefiñanes",
   "do": "Rías Baixas",
   "subzona": "",
   "anada": "",

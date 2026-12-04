@@ -9,9 +9,9 @@ const T: Record<string, { es: string; en: string; gl: string }> = {
   kicker: { es: 'Índice G · Guía del vino de Galicia', en: 'Índice G · Galician wine guide', gl: 'Índice G · Guía do viño de Galicia' },
   titulo: { es: 'El vino de Galicia, medido', en: 'The wine of Galicia, measured', gl: 'O viño de Galicia, medido' },
   intro: {
-    es: 'No catamos: medimos. El Índice G agrega las puntuaciones publicadas por las guías y críticos de referencia —Peñín, Tim Atkin, Wine Advocate, James Suckling y Decanter— con un método propio, público y reproducible. Cada nota enlaza a su fuente: cualquiera puede comprobarla. No vendemos vino ni aceptamos publicidad de bodegas.',
-    en: 'We do not taste: we measure. The Índice G aggregates the scores published by the leading guides and critics —Peñín, Tim Atkin, Wine Advocate, James Suckling and Decanter— with our own public, reproducible method. Every note links to its source: anyone can check it. We sell no wine and take no advertising from wineries.',
-    gl: 'Non catamos: medimos. O Índice G agrega as puntuacións publicadas polas guías e críticos de referencia —Peñín, Tim Atkin, Wine Advocate, James Suckling e Decanter— cun método propio, público e reproducible. Cada nota liga coa súa fonte: calquera pode comprobala. Non vendemos viño nin aceptamos publicidade de adegas.',
+    es: 'No catamos: medimos. El Índice G agrega las puntuaciones publicadas por las guías y críticos de referencia —Peñín, Tim Atkin, Wine Advocate, James Suckling, Decanter e International Wine Challenge— con un método propio, público y reproducible. Cada nota enlaza a su fuente: cualquiera puede comprobarla. No vendemos vino ni aceptamos publicidad de bodegas.',
+    en: 'We do not taste: we measure. The Índice G aggregates the scores published by the leading guides and critics —Peñín, Tim Atkin, Wine Advocate, James Suckling, Decanter and the International Wine Challenge— with our own public, reproducible method. Every note links to its source: anyone can check it. We sell no wine and take no advertising from wineries.',
+    gl: 'Non catamos: medimos. O Índice G agrega as puntuacións publicadas polas guías e críticos de referencia —Peñín, Tim Atkin, Wine Advocate, James Suckling, Decanter e International Wine Challenge— cun método propio, público e reproducible. Cada nota liga coa súa fonte: calquera pode comprobala. Non vendemos viño nin aceptamos publicidade de adegas.',
   },
   formula: { es: 'G = P̂ − 1,5·σ', en: 'G = P̂ − 1.5·σ', gl: 'G = P̂ − 1,5·σ' },
   formulaTxt: {
@@ -50,9 +50,9 @@ const T: Record<string, { es: string; en: string; gl: string }> = {
   revisar: { es: 'añada por confirmar', en: 'vintage to confirm', gl: 'anada por confirmar' },
   sinNota: { es: 'sin nota todavía', en: 'no score yet', gl: 'sen nota aínda' },
   datos: {
-    es: 'Datos verificados el 31 de octubre de 2026. Las puntuaciones pertenecen a sus autores; aquí solo se agregan con método público. El Índice G no vende puntuaciones ni favores: su activo es la independencia. Nota: las fichas de Peñín y Decanter pueden mostrar primero un aviso de suscripción — se cierra y la nota queda visible en la ficha pública.',
-    en: 'Data verified on 31 October 2026. The scores belong to their authors; here they are only aggregated with a public method. The Índice G does not sell scores or favours: its asset is independence. Note: Peñín and Decanter listings may show a subscription prompt first — close it and the score remains visible on the public listing.',
-    gl: 'Datos verificados o 31 de outubro de 2026. As puntuacións pertencen aos seus autores; aquí só se agregan cun método público. O Índice G non vende puntuacións nin favores: o seu activo é a independencia. Nota: as fichas de Peñín e Decanter poden mostrar antes un aviso de subscrición — péchase e a nota queda visible na ficha pública.',
+    es: 'Datos verificados el 3 de diciembre de 2026. Las puntuaciones pertenecen a sus autores; aquí solo se agregan con método público. El Índice G no vende puntuaciones ni favores: su activo es la independencia. Nota: las fichas de Peñín y Decanter pueden mostrar primero un aviso de suscripción — se cierra y la nota queda visible en la ficha pública.',
+    en: 'Data verified on 3 December 2026. The scores belong to their authors; here they are only aggregated with a public method. The Índice G does not sell scores or favours: its asset is independence. Note: Peñín and Decanter listings may show a subscription prompt first — close it and the score remains visible on the public listing.',
+    gl: 'Datos verificados o 3 de decembro de 2026. As puntuacións pertencen aos seus autores; aquí só se agregan cun método público. O Índice G non vende puntuacións nin favores: o seu activo é a independencia. Nota: as fichas de Peñín e Decanter poden mostrar antes un aviso de subscrición — péchase e a nota queda visible na ficha pública.',
   },
   cierre: {
     es: 'El vino, en la terraza que lee el mar',
