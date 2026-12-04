@@ -203,6 +203,14 @@ export function ArticleModal({ article, onClose, onOpenBooking }: ArticleModalPr
               {renderFormattedContent(article.content)}
             </div>
 
+            {article.related && (
+              <div className="mt-10 border-t border-stone-200 pt-8">
+                <div className="prose prose-stone max-w-none text-stone-800 font-light space-y-6 text-sm sm:text-base">
+                  {renderFormattedContent(article.related)}
+                </div>
+              </div>
+            )}
+
             <div className="mt-14 p-8 bg-stone-900 text-white rounded-sm space-y-4 shadow-xl">
               <div className="flex items-center gap-2 text-amber-200 text-xs uppercase tracking-[0.2em] font-semibold">
                 <MapPin className="w-4 h-4 text-amber-300" />

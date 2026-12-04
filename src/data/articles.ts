@@ -13,6 +13,7 @@ export interface Article {
   coverSquare?: string;
   content: string;
   footer?: string;
+  related?: string;
 }
 
 export const ARTICLES: Article[] = [
@@ -879,38 +880,66 @@ Sentarse en la terraza frente a las bateas al atardecer, bajo un cielo abierto q
     category: 'Guías & Entorno',
     title: 'Qué ver en Aguiño y las Islas Atlánticas (guía 2026)',
     excerpt: 'Rutas marítimas hacia la Isla de Sálvora, calas recogidas de aguas serenas y la cultura marinera en la bocana de la Ría de Arousa.',
-    readTime: '2 min de lectura',
-    date: 'Otoño 2026',
+    readTime: '5 min de lectura',
+    date: 'Diciembre 2026',
     author: 'Cuaderno Atlántico',
     tags: ['Aguiño', 'Sálvora', 'Parque Nacional', 'Playas', 'Gastronomía'],
     featured: false,
-    content: `Descubrir Aguiño es situarse en el límite donde la ría se rinde ante la inmensidad del océano. En este confín rocoso de la comarca del Barbanza, la vida cotidiana sigue pautada por las mareas, el viento del sudoeste y la silueta inconfundible del archipiélago de Sálvora recortándose en el horizonte.
+    content: `# Qué ver en Aguiño y las Islas Atlánticas (guía 2026)
 
-### Playas y ensenadas locales: refugio de arena y calma
+Descubrir Aguiño es situarse en el límite donde la ría se rinde ante el océano. En este confín rocoso de la comarca del Barbanza, la vida cotidiana sigue pautada por las mareas, el viento del sudoeste y la silueta del archipiélago de Sálvora recortándose en el horizonte. Es una de las puertas del Parque Nacional de las Islas Atlánticas: desde su puerto se llega por mar a dos de sus islas, y en tierra se concentran playas, miradores y un oficio —el del percebe— que aquí tiene nombre propio.
 
-Lejos del bullicio masificado, el litoral de Aguiño despliega arenales singulares moldeados por el granito:
+### Playas y rincones: el granito y la arena
 
-* **Playa de O Castro:** Aguas cristalinas y tranquilas al abrigo de las corrientes mayores, con una panorámica privilegiada hacia las bateas y la entrada de la ría.
-* **Playa de A Catía:** Cala recogida de espíritu salvaje, ideal para el descanso sereno y la contemplación del paisaje costero.
-* **Playa de O Carreiro:** Anclada junto al puerto tradicional, donde el pulso marinero convive con la arena fina.
+El litoral de Aguiño esconde arenales singulares moldeados por el granito, lejos del bullicio de las playas grandes de la [orilla sur de la ría](/bitacora/dos-orillas-ria-arousa):
 
-### La Isla de Sálvora: vigía del Parque Nacional
+* **Playa de O Castro:** aguas tranquilas al abrigo de las corrientes, con panorámica hacia las bateas y la entrada de la ría.
+* **Playa de A Catía:** cala recogida de aire salvaje, para baño sereno y contemplación.
+* **Playa de O Carreiro:** anclada junto al puerto, donde el pulso marinero convive con la arena fina.
 
-A escasas millas náuticas de Aguiño emerge Sálvora, la joya salvaje del Parque Nacional das Illas Atlánticas:
+En alto sobre el pueblo, el mirador de **A Pedra da Ra** es el punto donde la bocana de la ría enseña sus tres faros: Sálvora, Ons y Corrubedo. El paseo de **O Carreiro**, bordeando el muelle, es el paseo marinero de Aguiño: bateas a la izquierda y, a la derecha, Sálvora y el puerto.
 
-* **La aldea y el pazo:** Vestigios de piedra de una comunidad que habitó en régimen comunal hasta mediados del siglo XX, vigilada por la leyenda pétrea de la sirena de Sálvora.
-* **El faro y la tragedia del Santa Isabel:** Escenario de heroísmo y memoria donde las remeras locales desafiaron la tempestad en 1921.
-* **Santuario biológico:** Un ecosistema protegido donde las colonias de aves y la fauna marina conviven entre formaciones graníticas de caprichosa geomorfología.
+### Ons y Sálvora: las islas desde Aguiño
 
-### Identidad gastronómica: el sabor del mar bravo
+En temporada, desde el puerto de Aguiño salen barcos hacia **Sálvora y Ons**, dos de las islas del Parque Nacional. Es la gran ventaja de este rincón del Barbanza: las islas no se ven solo en el horizonte, se tocan en una travesía corta.
 
-La despensa marina de Aguiño no admite intermediarios: el percebe de las rompientes, extraído en las piedras más batidas por los percebeiros de la lonja local, y el marisco de proximidad —pulpo de roca, nécoras, almejas y el mejillón de batea—, directos del barco a la mesa.
+**Sálvora** es la joya salvaje de la bocana: la aldea y el pazo de piedra que habitaron sus vecinos hasta mediados del siglo XX, el faro unido a la memoria del [naufragio del Santa Isabel](/bitacora/salvora-tragedia-santa-isabel-parque-nacional) en 1921, y un santuario biológico de aves y flora entre formaciones graníticas. La visita está regulada por el Parque: cupos, autorización y calendario se consultan en la web oficial.
 
-Dónde probarlos, sitio a sitio y con reseñas verificadas: la guía [Dónde comer en Aguiño](/gastronomia), a un paso del ático.
+**Ons**, ya en el Atlántico abierto, es la otra isla del viaje: su aldea marinera, su faro y sus playas y senderos la convierten en la escapada larga. También con acceso regulado por el Parque.
 
-**Web oficial del Parque Nacional Marítimo-Terrestre das Illas Atlánticas de Galicia:** [illasatlanticas.gal · Visita Sálvora](https://illasatlanticas.gal/es/visita-el-parque/visita-salvora) — autorizaciones, navieras y normas de visita, siempre actualizadas.
+Navieras: la empresa local **Mar de Aguiño** (mardeaguiño.es) opera travesías a Sálvora y a Ons desde el puerto, además de rutas por la ría y del percebe. Autorizaciones, navieras habilitadas y calendario de temporada, siempre actualizados: [illasatlanticas.gal](https://illasatlanticas.gal/es/visita-el-parque).
 
-**Para seguir leyendo:** [Comer y Viajar — Aguiño y el secreto de O Carreiro](https://www.comeryviajar.com/2026/03/aguino-y-el-secreto-de-o-carreiro.html), el paseo de O Carreiro contado por un blog de viajes y gastronomía de Galicia.`
+### La lonja y el percebe: el oficio, en vivo
+
+La lonja de Aguiño está a unos 350 metros del pueblo —cuatro minutos a pie— y su fama la ganan los percebes: la de Aguiño es una de las cofradías más reconocidas de Galicia en este marisco, gestionado hoy con planes de explotación que cuidan el recurso. Desde el muelle se ve el oficio en directo: los percebeiros salen al mar según marca la marea y vuelven con la captura, que entra en la lonja para su subasta entre profesionales. La subasta en sí no es visitable; lo que sí se ve, y se entiende, es el pulso de una lonja pequeña que espera a su flota. El [oficio del percebe](/bitacora/percebe-bravura-rompiente-aguiño-tabla-salmuera) tiene crónica propia en esta bitácora.
+
+El percebe tiene aquí también su fiesta: la **Festa do Percebe** se celebra en el puerto el último fin de semana de julio, con degustación y el orgullo de un producto que no admite atajos.
+
+### Ribeira, a diez minutos
+
+Ribeira es la cabecera de la comarca, a unos diez minutos en coche, y su lonja es el puerto de bajura más importante de Europa: subasta pescado y marisco durante todo el día, del cerco de la mañana al variado cantado de la tarde. Para el público, la compra se hace en la **plaza de abastos** por la mañana, con la mercancía recién salida del agua.
+
+### Corrubedo, el parque a un paso
+
+A unos diez minutos en coche, el Parque Natural de Corrubedo protege 996 hectáreas —declaración de 1992— con una de las dunas móviles más singulares de la costa gallega: cerca de un kilómetro de largo, 250 metros de ancho y 15 de alto. Junto a ella, dos lagunas —Vixán, dulce, y Carregal, salobre— y las playas del parque: A Ladeira y la larga playa de **O Vilar**, una de las más bonitas de la comarca. El conjunto es humedal protegido de importancia internacional. Se recorre a otro paso, más lento: la duna y las lagunas piden caminar sin prisa. [Corrubedo en invierno](/bitacora/corrubedo-en-invierno), contado aquí.
+
+### Cuándo venir
+
+Verano: barcos a las islas en temporada, playas y la Festa do Percebe a finales de julio. Invierno: temporada de marisco —centolla y percebe en su momento—, mesas sin prisas y la ría para uno solo. Cada estación cambia el plan; Aguiño no se agota en una visita.
+
+| Distancias desde Aguiño | Tiempo |
+|---|---|
+| Lonja de Aguiño | 4 min a pie |
+| Playas de la casa | 3 min andando |
+| Ribeira (plaza de abastos) | 10 min en coche |
+| Corrubedo (duna y O Vilar) | 10 min en coche |
+| Santiago de Compostela | menos de 1 h |
+
+### Para seguir leyendo
+
+Los [faros de la bocana](/bitacora/faros-boca-ria-salvora-corrubedo-ons), el [oficio del percebe](/bitacora/percebe-bravura-rompiente-aguiño-tabla-salmuera), [Corrubedo en invierno](/bitacora/corrubedo-en-invierno) o [las dos orillas de la ría](/bitacora/dos-orillas-ria-arousa) tienen crónica propia en esta bitácora. La guía [Dónde comer en Aguiño](/gastronomia) revisa sitio a sitio la mesa del pueblo, con reseñas verificadas. Y para la mesa, [la guía del vino de Galicia](/vinos).
+
+*Fuentes: Parque Nacional das Illas Atlánticas (illasatlanticas.gal); Consellería do Mar — DOG (vedas y planes de explotación); Decreto 139/1992 (Parque Natural de Corrubedo); Concello de Ribeira; naviera Mar de Aguiño; observaciones del propietario (fuente primaria local).*`
   },
   {
     id: '7',
@@ -1084,6 +1113,30 @@ export const FOOTERS: Record<string, string> = {
   '9': 'El Índice puntúa con matemáticas; el paladar puntúa con la cena. Duerme en la casa y somete el ranking a prueba en persona: los 27 locales están a un paseo o a un paseo en coche.',
 };
 
+export const REL: Record<string, string> = {
+  '1': "### Para seguir leyendo\n\n- [**la leyenda de la sirena de Sálvora**](/bitacora/sirena-salvora-leyenda-marino-o-almacen)\n- [**los faros de la bocana**](/bitacora/faros-boca-ria-salvora-corrubedo-ons)\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)",
+  '2': "### Para seguir leyendo\n\n- [**las dos orillas de la ría de Arousa**](/bitacora/dos-orillas-ria-arousa)\n- [**la falacia del mapa del tiempo**](/bitacora/falacia-mapa-tiempo-modelos-neuronales-aguino)\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)",
+  '3': "### Para seguir leyendo\n\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)\n- [**la mariscada de invierno en la ría de Arousa**](/bitacora/mariscada-invierno-ria-arousa)\n- [**dónde comer en Aguiño**](/gastronomia)",
+  '4': "### Para seguir leyendo\n\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)\n- [**dónde comer en Aguiño**](/gastronomia)",
+  '7': "### Para seguir leyendo\n\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)\n- [**escribir en Aguiño**](/bitacora/escribir-en-aguino)\n- [**volver a tener equipo**](/bitacora/volver-a-tener-equipo)",
+  '8': "### Para seguir leyendo\n\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)\n- [**el naufragio del Santa Isabel**](/bitacora/salvora-tragedia-santa-isabel-parque-nacional)\n- [**las dos orillas de la ría de Arousa**](/bitacora/dos-orillas-ria-arousa)",
+  '9': "### Para seguir leyendo\n\n- [**dónde comer en Aguiño**](/gastronomia)\n- [**la guía del vino de Galicia**](/vinos)",
+  '10': "### Para seguir leyendo\n\n- [**el Buraco do Inferno, en Ons**](/bitacora/buraco-do-inferno-furna-ons)\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)",
+  '11': "### Para seguir leyendo\n\n- [**los tesoros de Rande**](/bitacora/tesoros-rande-drake-galeon-cies)",
+  '12': "### Para seguir leyendo\n\n- [**Julio César y las Cíes**](/bitacora/julio-cesar-cies-leyenda-herminios)",
+  '13': "### Para seguir leyendo\n\n- [**Laxe do Crego, la sepultura en la roca de Ons**](/bitacora/laxe-do-crego-sepultura-roca-ons)\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)",
+  '14': "### Para seguir leyendo\n\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)\n- [**las dos orillas de la ría de Arousa**](/bitacora/dos-orillas-ria-arousa)",
+  '15': "### Para seguir leyendo\n\n- [**el naufragio del Santa Isabel**](/bitacora/salvora-tragedia-santa-isabel-parque-nacional)\n- [**los faros de la bocana**](/bitacora/faros-boca-ria-salvora-corrubedo-ons)\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)",
+  '16': "### Para seguir leyendo\n\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)\n- [**las dos orillas de la ría de Arousa**](/bitacora/dos-orillas-ria-arousa)\n- [**dónde comer en Aguiño**](/gastronomia)",
+  '17': "### Para seguir leyendo\n\n- [**escribir en Aguiño**](/bitacora/escribir-en-aguino)\n- [**la casa que lee el mar**](/bitacora/casa-lee-el-mar-ingenieria-interna-alojamiento-salvora)",
+  '18': "### Para seguir leyendo\n\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)\n- [**la casa que lee el mar**](/bitacora/casa-lee-el-mar-ingenieria-interna-alojamiento-salvora)\n- [**volver a tener equipo**](/bitacora/volver-a-tener-equipo)",
+  '20': "### Para seguir leyendo\n\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)\n- [**las dos orillas de la ría de Arousa**](/bitacora/dos-orillas-ria-arousa)",
+  '21': "### Para seguir leyendo\n\n- [**la centolla de la ría de Arousa: temporada**](/bitacora/centolla-temporada-ria-arousa)\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)\n- [**la guía del vino de Galicia**](/vinos)",
+  '22': "### Para seguir leyendo\n\n- [**la mariscada de invierno en la ría de Arousa**](/bitacora/mariscada-invierno-ria-arousa)\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)\n- [**dónde comer en Aguiño**](/gastronomia)",
+  '23': "### Para seguir leyendo\n\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)\n- [**Corrubedo en invierno**](/bitacora/corrubedo-en-invierno)\n- [**la ilusión de la línea recta**](/bitacora/la-ilusion-de-la-linea-recta-cartografia-aguiño-a-lanzada)\n- [**la mariscada de invierno en la ría de Arousa**](/bitacora/mariscada-invierno-ria-arousa)\n- [**la guía del vino de Galicia**](/vinos)",
+  'la-falacia-del-mapa-del-tiempo-microclima-aguiño': "### Para seguir leyendo\n\n- [**la casa que lee el mar**](/bitacora/casa-lee-el-mar-ingenieria-interna-alojamiento-salvora)\n- [**la ilusión de la línea recta**](/bitacora/la-ilusion-de-la-linea-recta-cartografia-aguiño-a-lanzada)",
+};
+
 export function getArticles(lang: Lang): Article[] {
   return ARTICLES.map((a) => ({
     ...a,
@@ -1096,5 +1149,6 @@ export function getArticles(lang: Lang): Article[] {
     author: a.author ? trc(`art.${a.id}.author`, lang, a.author) : a.author,
     tags: a.tags.map((t, i) => trc(`art.${a.id}.tag${i}`, lang, t)),
     content: trc(`art.${a.id}.content`, lang, a.content),
+    related: REL[a.id] ? trc(`art.${a.id}.related`, lang, REL[a.id]) : undefined,
   }));
 }
