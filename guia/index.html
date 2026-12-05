@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guía de Aguiño y Barbanza (PDF gratis) — Illas Atlánticas Ático</title>
+<meta name="description" content="Descarga gratis la guía de Aguiño y Barbanza: playas, islas, miradores y la mesa del mar, contado por quien vive enfrente. Illas Atlánticas Ático, Aguiño.">
+<link rel="canonical" href="https://illasatlanticasatico.es/guia/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Guía de Aguiño y Barbanza — descarga gratis">
+<meta property="og:description" content="Playas, islas, miradores y la mesa del mar, contado por quien vive enfrente. PDF gratuito de Illas Atlánticas Ático.">
+<meta property="og:url" content="https://illasatlanticasatico.es/guia/">
+<meta property="og:image" content="https://illasatlanticasatico.es/laminas/guia-aguino_v.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --navy:#0B1D2E; --gold:#D4A017; --cream:#EBE6DD; --blue:#A9C9DD; --grey:#5A6B7C;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--navy);color:var(--cream);font-family:Georgia,'Times New Roman',serif;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2rem 1.2rem;text-align:center}
+  .logo{width:72px;height:72px;margin-bottom:1.2rem}
+  .brand{font-family:Arial,Helvetica,sans-serif;letter-spacing:.32em;font-size:.72rem;color:var(--blue);text-transform:uppercase;margin-bottom:1.6rem}
+  h1{font-size:clamp(1.7rem,5vw,2.6rem);line-height:1.15;font-weight:700;margin-bottom:.7rem}
+  .sub{font-family:Arial,Helvetica,sans-serif;font-size:1rem;color:var(--blue);max-width:30rem;line-height:1.5;margin-bottom:2.2rem}
+  form{width:100%;max-width:24rem;font-family:Arial,Helvetica,sans-serif}
+  input[type=email]{width:100%;padding:.95rem 1rem;border-radius:6px;border:1px solid var(--grey);background:var(--cream);color:var(--navy);font-size:1rem;margin-bottom:1rem;text-align:center}
+  label.cons{display:flex;gap:.6rem;align-items:flex-start;text-align:left;font-size:.78rem;color:var(--blue);line-height:1.45;margin-bottom:1.2rem;cursor:pointer}
+  label.cons input{margin-top:.15rem;accent-color:var(--gold)}
+  .btn{width:100%;display:inline-block;background:var(--gold);color:var(--navy);font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:1.02rem;padding:1rem;border-radius:6px;border:none;cursor:pointer;letter-spacing:.04em}
+  .btn:disabled{opacity:.55;cursor:wait}
+  .msg{font-family:Arial,Helvetica,sans-serif;font-size:.9rem;margin-top:1.1rem;min-height:1.2em}
+  .msg.ok{color:#7FC69E}
+  .msg.err{color:#E8A0A0}
+  .links{margin-top:2.2rem;font-family:Arial,Helvetica,sans-serif;font-size:.9rem}
+  .links a{color:var(--blue);text-decoration:underline;margin:0 .8rem}
+  footer{margin-top:2.2rem;font-family:Arial,Helvetica,sans-serif;font-size:.72rem;color:var(--grey);letter-spacing:.08em}
+</style>
+</head>
+<body>
+  <img class="logo" src="/logo.png" alt="Illas Atlánticas Ático">
+  <div class="brand">Illas Atlánticas · Ático — Aguiño · Rías Baixas</div>
+  <h1>Guía de Aguiño y Barbanza</h1>
+  <p class="sub">Playas, islas, miradores y la mesa del mar, contado por quien vive enfrente.</p>
+  <form id="f" novalidate>
+    <input type="email" id="email" placeholder="Tu correo electrónico" autocomplete="email" required>
+    <label class="cons">
+      <input type="checkbox" id="acepta" required>
+      <span>Acepto que Illas Atlánticas Ático guarde mi correo para enviarme la guía y novedades puntuales, y sé que puedo darme de baja en cualquier momento.</span>
+    </label>
+    <button class="btn" id="btn" type="submit">Enviarme la guía</button>
+    <div class="msg" id="msg"></div>
+  </form>
+  <div class="links">
+    <a href="/">Reserva directa</a> · <a href="/puente">La ría en vivo</a>
+  </div>
+  <footer>ILLAS ATLÁNTICAS · ÁTICO — illasatlanticasatico.es</footer>
+<script>
+  const API = 'https://api.illasatlanticasatico.es/guia/solicitar';
+  const f = document.getElementById('f');
+  const msg = document.getElementById('msg');
+  const btn = document.getElementById('btn');
+  f.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const email = document.getElementById('email').value.trim();
+    const acepta = document.getElementById('acepta').checked;
+    msg.className = 'msg'; msg.textContent = '';
+    if (!email || !/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email)) {
+      msg.className = 'msg err'; msg.textContent = 'Revisa tu correo: no parece válido.';
+      return;
+    }
+    if (!acepta) {
+      msg.className = 'msg err'; msg.textContent = 'Marca la casilla de consentimiento, por favor.';
+      return;
+    }
+    btn.disabled = true; btn.textContent = 'Enviando…';
+    try {
+      const r = await fetch(API, {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({email, acepta})
+      });
+      const d = await r.json().catch(() => ({}));
+      if (r.ok && d.ok) {
+        msg.className = 'msg ok';
+        msg.textContent = 'Hecho: revisa tu correo, te hemos enviado el enlace para descargar la guía.';
+      } else {
+        throw new Error(d.msg || 'error');
+      }
+    } catch (err) {
+      msg.className = 'msg err';
+      msg.textContent = 'Algo falló al enviar. Inténtalo de nuevo en un momento.';
+    } finally {
+      btn.disabled = false; btn.textContent = 'Enviarme la guía';
+    }
+  });
+</script>
+</body>
+</html>
