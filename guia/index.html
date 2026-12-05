@@ -54,45 +54,7 @@
     <a href="/">Reserva directa</a> · <a href="/puente">La ría en vivo</a>
   </div>
   <footer>ILLAS ATLÁNTICAS · ÁTICO — illasatlanticasatico.es</footer>
-<script>
-  const API = 'https://api.illasatlanticasatico.es/guia/solicitar';
-  const f = document.getElementById('f');
-  const msg = document.getElementById('msg');
-  const btn = document.getElementById('btn');
-  f.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const email = document.getElementById('email').value.trim();
-    const acepta = document.getElementById('acepta').checked;
-    msg.className = 'msg'; msg.textContent = '';
-    if (!email || !/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email)) {
-      msg.className = 'msg err'; msg.textContent = 'Revisa tu correo: no parece válido.';
-      return;
-    }
-    if (!acepta) {
-      msg.className = 'msg err'; msg.textContent = 'Marca la casilla de consentimiento, por favor.';
-      return;
-    }
-    btn.disabled = true; btn.textContent = 'Enviando…';
-    try {
-      const r = await fetch(API, {
-        method: 'POST',
-        headers: {'Content-Type': 'application/json'},
-        body: JSON.stringify({email, acepta})
-      });
-      const d = await r.json().catch(() => ({}));
-      if (r.ok && d.ok) {
-        msg.className = 'msg ok';
-        msg.textContent = 'Hecho: revisa tu correo, te hemos enviado el enlace para descargar la guía.';
-      } else {
-        throw new Error(d.msg || 'error');
-      }
-    } catch (err) {
-      msg.className = 'msg err';
-      msg.textContent = 'Algo falló al enviar. Inténtalo de nuevo en un momento.';
-    } finally {
-      btn.disabled = false; btn.textContent = 'Enviarme la guía';
-    }
-  });
-</script>
+<script src="/guia/guia.js" defer></script>
+<noscript><p class="msg err" style="font-family:Arial,Helvetica,sans-serif;font-size:.9rem;margin-top:1.1rem">Activa JavaScript para pedir la guía, o escríbenos a info@illasatlanticasatico.es.</p></noscript>
 </body>
 </html>
