@@ -21,6 +21,16 @@ export function seoTitle(s: string): string {
   return truncMeta(s, SEO_TITLE_MAX);
 }
 
+/**
+ * Título de página con marca: si el título no incluye ya la marca,
+ * la añade. Evita que <title> y <h1> sean idénticos (Pip/WriteCream:
+ * Google prefiere dos frases distintas para leer la página dos veces).
+ */
+export function seoTitleConMarca(s: string): string {
+  const t = truncMeta(s, SEO_TITLE_MAX);
+  return t.includes('Illas Atlánticas') ? t : `${t} · Illas Atlánticas Ático`;
+}
+
 export function seoDescription(s: string): string {
   return truncMeta(s, SEO_DESC_MAX);
 }

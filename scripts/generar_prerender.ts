@@ -15,7 +15,7 @@ import { dirname, join } from 'node:path';
 import { PAGE_META, VIEW_META } from '../src/i18n/LangContext';
 import { ARTICLES } from '../src/data/articles';
 import { VINOS } from '../src/data/vinos';
-import { seoTitle, seoDescription } from '../src/utils/seo';
+import { seoTitle, seoDescription, seoTitleConMarca } from '../src/utils/seo';
 
 const BASE = 'https://illasatlanticasatico.es';
 const HOY = new Date().toISOString().slice(0, 10);
@@ -328,6 +328,11 @@ for (const p of paginas) {
   if (p.url === urlDe(p.lang, 'bitacora')) {
     p.listaArticulos = listaArticulosHtml(p.lang);
   }
+}
+
+// 4b. Título ≠ H1: si coinciden, el título añade la marca (mejor lectura para Google).
+for (const p of paginas) {
+  if (p.title === p.h1) p.title = seoTitleConMarca(p.title);
 }
 
 // ---------- cuerpo estático por vista ----------

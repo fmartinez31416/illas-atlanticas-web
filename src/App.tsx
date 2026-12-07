@@ -1,5 +1,5 @@
 import React, { useState, useEffect, lazy, Suspense } from 'react';
-import { seoTitle, seoDescription } from './utils/seo';
+import { seoTitle, seoDescription, seoTitleConMarca } from './utils/seo';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { SplitScreenValue } from './components/SplitScreenValue';
@@ -121,7 +121,7 @@ function AppInner() {
   useEffect(() => {
     const meta = VIEW_META[lang][currentView];
     if (meta) {
-      document.title = seoTitle(meta.title);
+      document.title = seoTitleConMarca(meta.title);
       const d = document.querySelector('meta[name="description"]');
       if (d) d.setAttribute('content', seoDescription(meta.description));
     }

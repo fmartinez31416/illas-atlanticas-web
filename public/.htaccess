@@ -56,6 +56,9 @@ AddDefaultCharset utf-8
   RewriteCond %{REQUEST_FILENAME} -f
   RewriteRule ^ - [L]
 
+  # Landing estática de la guía descargable: /guia/ -> su index.html (no es ruta prerenderizada)
+  RewriteRule ^guia/?$ /guia/index.html [L]
+
   # --- 3. Rutas prerenderizadas: /X[/] -> /paginas/X/index.html si ese HTML existe ---
   # (portada, vistas, /en/ /gl/, metodología y artículos de la bitácora;
   #  sin redirects añadidos: la URL pública coincide con el canonical)

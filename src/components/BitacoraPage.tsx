@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { ArrowLeft, Clock, Compass, Tag, MapPin, Gauge } from 'lucide-react';
-import { seoTitle, seoDescription } from '../utils/seo';
+import { seoTitle, seoDescription, seoTitleConMarca } from '../utils/seo';
 import { getArticles, ARTICLES as RAW_ARTICLES, Article } from '../data/articles';
 import { ArticleModal } from './ArticleModal';
 import { PuenteView } from './PuenteView';
@@ -32,7 +32,7 @@ export function BitacoraPage({ onBack, onOpenBooking, initialArticleSlug }: Bita
   // URL y meta propios por artículo (SEO): /bitacora/<slug> — límites SiteGuru
   useEffect(() => {
     if (selectedArticle && selectedArticle.slug) {
-      document.title = seoTitle(selectedArticle.title);
+      document.title = seoTitleConMarca(selectedArticle.title);
       const d = document.querySelector('meta[name="description"]');
       if (d) d.setAttribute('content', seoDescription(selectedArticle.excerpt));
       window.history.pushState(null, '', `/bitacora/${selectedArticle.slug}`);
