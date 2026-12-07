@@ -1,5 +1,5 @@
 // Generado desde /root/indice-g/datos/vinos_v1.json (método v2, dic-2026) (scripts/exportar_web.py). NO editar a mano.
-// 171 vinos · 161 con Índice G · 26 multi-fuente · 10 históricas.
+// 171 vinos · 161 con Índice G · 25 multi-fuente · 10 históricas.
 
 export interface VinoG {
   nombre: string; bodega: string; bodega_url: string; do: string; subzona: string;
@@ -394,44 +394,6 @@ export const VINOS: VinoG[] = [
     "anada": "2022",
     "ed": "",
     "url": "https://www.wineenthusiast.com/buying-guide/emilio-rojo-2022-castes-branco-white-blend-ribeiro/"
-   }
-  ]
- },
- {
-  "nombre": "Martín Códax Gallaecia",
-  "bodega": "Bodegas Martín Códax",
-  "bodega_url": "https://www.martincodax.com",
-  "do": "Rías Baixas",
-  "subzona": "",
-  "anada": "2020",
-  "g": 91.2,
-  "banda": "sobresaliente",
-  "estado": "ok",
-  "nf": 2,
-  "nota": "",
-  "guardia": true,
-  "consenso": false,
-  "horq": [
-   94.0,
-   94.0
-  ],
-  "otras": [],
-  "fuentes": [
-   {
-    "f": "atkin",
-    "fn": "Tim Atkin",
-    "raw": 94.0,
-    "anada": "2020",
-    "ed": "",
-    "url": "https://www.bodeboca.com/vino/gallaecia-2020"
-   },
-   {
-    "f": "atkin",
-    "fn": "Tim Atkin",
-    "raw": 94.0,
-    "anada": "",
-    "ed": "",
-    "url": "https://www.lavozdegalicia.es/noticia/somosagro/agricultura/2025/12/03/tim-atkin-elige-martin-codax-cooperativa-ano/00031764760367797143204.htm"
    }
   ]
  },
@@ -849,6 +811,35 @@ export const VINOS: VinoG[] = [
     "anada": "2022",
     "ed": "",
     "url": "https://www.wineenthusiast.com/buying-guide/vina-mein-2022-o-gran-mein-tinto-red-blend-ribeiro/"
+   }
+  ]
+ },
+ {
+  "nombre": "Martín Códax Gallaecia",
+  "bodega": "Bodegas Martín Códax",
+  "bodega_url": "https://www.martincodax.com",
+  "do": "Rías Baixas",
+  "subzona": "",
+  "anada": "2020",
+  "g": 89.9,
+  "banda": "muybueno",
+  "estado": "dato_unico",
+  "nf": 1,
+  "nota": "",
+  "guardia": true,
+  "consenso": false,
+  "horq": [
+   94.0
+  ],
+  "otras": [],
+  "fuentes": [
+   {
+    "f": "atkin",
+    "fn": "Tim Atkin",
+    "raw": 94.0,
+    "anada": "2020",
+    "ed": "",
+    "url": "https://www.bodeboca.com/vino/gallaecia-2020"
    }
   ]
  },
@@ -2975,7 +2966,7 @@ export const VINOS: VinoG[] = [
   "nombre": "Mencía Expresión",
   "bodega": "Regina Viarum",
   "bodega_url": "https://reginaviarum.es/en/",
-  "do": "Rías Baixas",
+  "do": "Ribeira Sacra",
   "subzona": "",
   "anada": "2021",
   "g": 88.9,
