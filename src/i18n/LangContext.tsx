@@ -87,7 +87,7 @@ export const VIEW_META: Record<Lang, Record<string, { title: string; description
       description: 'Crónicas del ático Illas Atlánticas: marisqueo, Sálvora, gastronomía y vida frente al Atlántico en Aguiño, Rías Baixas.',
     },
     legal: {
-      title: 'Aviso legal, privacidad y condiciones · Illas Atlánticas Ático',
+      title: 'Aviso legal, privacidad y condiciones · Illas Atlánticas',
       description: 'Aviso legal, privacidad y condiciones de Illas Atlánticas Ático, alojamiento vacacional en Aguiño (Ribeira, Rías Baixas).',
     },
     condiciones: {
@@ -137,7 +137,7 @@ export const VIEW_META: Record<Lang, Record<string, { title: string; description
       description: 'Chronicles from Illas Atlánticas Ático: shellfish harvesting, Sálvora, gastronomy and life by the Atlantic in Aguiño, Rías Baixas.',
     },
     legal: {
-      title: 'Legal notice, privacy and terms · Illas Atlánticas Ático',
+      title: 'Legal notice, privacy and terms · Illas Atlánticas',
       description: 'Legal notice, privacy and terms of Illas Atlánticas Ático, vacation rental in Aguiño (Ribeira, Rías Baixas).',
     },
     condiciones: {
@@ -187,7 +187,7 @@ export const VIEW_META: Record<Lang, Record<string, { title: string; description
       description: 'Crónicas do ático Illas Atlánticas: marisqueo, Sálvora, gastronomía e vida fronte ao Atlántico en Aguiño, Rías Baixas.',
     },
     legal: {
-      title: 'Aviso legal, privacidade e condicións · Illas Atlánticas Ático',
+      title: 'Aviso legal, privacidade e condicións · Illas Atlánticas',
       description: 'Aviso legal, privacidade e condicións de Illas Atlánticas Ático, aloxamento vacacional en Aguiño (Ribeira, Rías Baixas).',
     },
     condiciones: {

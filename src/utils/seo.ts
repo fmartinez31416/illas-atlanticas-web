@@ -22,13 +22,16 @@ export function seoTitle(s: string): string {
 }
 
 /**
- * Título de página con marca: si el título no incluye ya la marca,
- * la añade. Evita que <title> y <h1> sean idénticos (Pip/WriteCream:
- * Google prefiere dos frases distintas para leer la página dos veces).
+ * Título de página distinto del H1 y dentro del límite de 60 caracteres
+ * (SiteGuru/Google). Evita que <title> y <h1> sean idénticos (Pip/WriteCream:
+ * Google prefiere dos frases distintas) sin crear títulos demasiado largos.
  */
 export function seoTitleConMarca(s: string): string {
-  const t = truncMeta(s, SEO_TITLE_MAX);
-  return t.includes('Illas Atlánticas') ? t : `${t} · Illas Atlánticas Ático`;
+  const t = truncMeta(s, SEO_TITLE_MAX).trim();
+  if (t.includes('Illas Atlánticas')) return t.length > 60 ? truncMeta(t, 58) : t; // ya lleva marca
+  if (t.length <= 41) return `${t} · Illas Atlánticas`; // corto: añade marca (≤60)
+  if (t.length <= 60) return truncMeta(t, t.length - 2); // medio: recorta 2+ caracteres (≠ H1)
+  return truncMeta(t, 58); // largo: recorta a 58
 }
 
 export function seoDescription(s: string): string {
