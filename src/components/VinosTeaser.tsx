@@ -3,21 +3,7 @@ import { VINOS } from '../data/vinos';
 import { t } from '../i18n/translate';
 import { useI18n } from '../i18n/LangContext';
 
-const BAND_STYLE: Record<string, string> = {
-  excepcional: 'bg-[#D4A017] text-[#071522]',
-  sobresaliente: 'bg-emerald-600 text-white',
-  muybueno: 'bg-sky-700 text-white',
-  bueno: 'bg-stone-600 text-white',
-  correcto: 'bg-stone-500 text-white',
-};
-
-const BAND_LABEL: Record<string, { es: string; en: string; gl: string }> = {
-  excepcional: { es: 'Excepcional', en: 'Exceptional', gl: 'Excepcional' },
-  sobresaliente: { es: 'Sobresaliente', en: 'Superb', gl: 'Sobresaínte' },
-  muybueno: { es: 'Muy bueno', en: 'Very good', gl: 'Moi bo' },
-  bueno: { es: 'Bueno', en: 'Good', gl: 'Bo' },
-  correcto: { es: 'Correcto', en: 'Fair', gl: 'Correcto' },
-};
+import { BAND_STYLE, BAND_LABEL } from '../data/bandasG';
 
 interface VinosTeaserProps {
   onOpenVinos?: () => void;
@@ -61,7 +47,7 @@ export function VinosTeaser({ onOpenVinos }: VinosTeaserProps) {
             >
               <div className="space-y-4">
                 <div className="flex items-center justify-between">
-                  <span className={`px-2.5 py-1 font-serif font-bold text-lg ${BAND_STYLE[v.banda] ?? ''}`}>
+                  <span className={`px-2.5 py-1 font-serif font-bold text-lg ${BAND_STYLE[v.banda as keyof typeof BAND_STYLE] ?? ''}`}>
                     {Math.round(v.g ?? 0)}
                   </span>
                   <span className="flex items-center gap-1 text-[11px] uppercase tracking-[0.18em] text-stone-500">
@@ -75,7 +61,7 @@ export function VinosTeaser({ onOpenVinos }: VinosTeaserProps) {
                   {v.bodega}
                   {v.anada ? ` · Añada ${v.anada}` : ''}
                   <span className="block mt-1 text-[11px] uppercase tracking-wider text-stone-500">
-                    {BAND_LABEL[v.banda]?.[lang] ?? ''}
+                    {BAND_LABEL[v.banda as keyof typeof BAND_LABEL]?.[lang] ?? ''}
                     {v.nf === 1 && ' · G provisional'}
                   </span>
                 </p>

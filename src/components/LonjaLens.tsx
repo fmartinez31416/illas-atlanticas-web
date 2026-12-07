@@ -5,7 +5,7 @@ import { CREDITOS_FOTOS } from '../data/creditosEspecies';
 import { Reveal } from './Reveal';
 import { t } from '../i18n/translate';
 import { useI18n } from '../i18n/LangContext';
-import { trc } from '../i18n/dataTranslations';
+import { trc } from '../i18n/translations';
 
 interface LonjaLensProps {
   onBack: () => void;

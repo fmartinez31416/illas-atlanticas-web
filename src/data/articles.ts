@@ -1085,7 +1085,7 @@ Fuentes: reseñas públicas de Google, TripAdvisor, TheFork, Facebook, GastroRan
 ];
 
 // --- Traducciones (ES fuente de verdad) ---
-import { trc } from '../i18n/dataTranslations';
+import { trc } from '../i18n/translations';
 import { Lang } from '../i18n/types';
 
 export const FOOTERS: Record<string, string> = {

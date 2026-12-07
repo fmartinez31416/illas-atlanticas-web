@@ -128,7 +128,7 @@ export const GASTRO_RESTAURANTS = [
 ];
 
 // --- Traducciones (ES fuente de verdad) ---
-import { trc } from '../i18n/dataTranslations';
+import { trc } from '../i18n/translations';
 import { Lang } from '../i18n/types';
 
 export function getExperiences(lang: Lang): GastroExperience[] {

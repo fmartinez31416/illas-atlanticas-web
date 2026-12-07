@@ -108,7 +108,7 @@ export const REVIEWS: Review[] = [
   },
 ];
 // --- Traducciones (ES fuente de verdad) ---
-import { trc } from '../i18n/dataTranslations';
+import { trc } from '../i18n/translations';
 import { Lang } from '../i18n/types';
 
 export function getReviews(lang: Lang): Review[] {

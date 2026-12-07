@@ -49,7 +49,7 @@ export const POINTS_OF_INTEREST: PointOfInterest[] = [
 ];
 
 // --- Traducciones (ES fuente de verdad) ---
-import { trc } from '../i18n/dataTranslations';
+import { trc } from '../i18n/translations';
 import { Lang } from '../i18n/types';
 
 export function getPointsOfInterest(lang: Lang): PointOfInterest[] {

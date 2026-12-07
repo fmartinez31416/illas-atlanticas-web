@@ -89,7 +89,7 @@ export const AMENITIES_CATEGORIES: AmenityCategory[] = [
 ];
 
 // --- Traducciones (ES fuente de verdad) ---
-import { trc } from '../i18n/dataTranslations';
+import { trc } from '../i18n/translations';
 import { Lang } from '../i18n/types';
 
 export function getAmenities(lang: Lang): AmenityCategory[] {

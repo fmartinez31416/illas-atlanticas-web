@@ -20,11 +20,6 @@ const T: Record<string, { es: string; en: string; gl: string }> = {
     gl: 'Cada guía pesa segundo o seu nivel de independencia (w). O viño parte dunha referencia galega conservadora (86) e achégase ás notas publicadas conforme máis fontes independentes o confirman. A discrepancia entre fontes móstrase á parte e non se resta do G.',
   },
   bandas: { es: 'Bandas', en: 'Bands', gl: 'Bandas' },
-  bEx: { es: 'Excepcional', en: 'Exceptional', gl: 'Excepcional' },
-  bSo: { es: 'Sobresaliente', en: 'Superb', gl: 'Sobresaínte' },
-  bMu: { es: 'Muy bueno', en: 'Very good', gl: 'Moi bo' },
-  bBu: { es: 'Bueno', en: 'Good', gl: 'Bo' },
-  bCo: { es: 'Correcto', en: 'Fair', gl: 'Correcto' },
   reglas: { es: 'Reglas de la casa', en: 'House rules', gl: 'Regras da casa' },
   r1: {
     es: 'Solo puntúan guías y críticos independientes. Los concursos que cobran inscripción a las bodegas quedan fuera, y ningún vendedor de vino.',
@@ -78,22 +73,7 @@ const T: Record<string, { es: string; en: string; gl: string }> = {
   vendida: { es: 'a la venta', en: 'on sale', gl: 'á venda' },
 };
 
-const BAND_STYLE: Record<string, string> = {
-  excepcional: 'bg-[#D4A017] text-[#071522]',
-  sobresaliente: 'bg-emerald-600 text-white',
-  muybueno: 'bg-sky-700 text-white',
-  bueno: 'bg-stone-600 text-white',
-  correcto: 'bg-stone-500 text-white',
-  sin: 'bg-stone-800 text-stone-400',
-};
-
-const BAND_LABEL: Record<string, keyof typeof T> = {
-  excepcional: 'bEx',
-  sobresaliente: 'bSo',
-  muybueno: 'bMu',
-  bueno: 'bBu',
-  correcto: 'bCo',
-};
+import { BAND_STYLE, BAND_LABEL, ORDEN_BANDAS, UMBRALES_BANDAS } from '../data/bandasG';
 
 interface Props {
   onBack: () => void;
@@ -162,9 +142,9 @@ export function VinosPage({ onBack, onOpenBooking }: Props) {
             <p className="mt-3 font-serif text-3xl text-white">{T.formula[lang]}</p>
             <p className="mt-2 text-sm text-stone-400 leading-relaxed">{T.formulaTxt[lang]}</p>
             <div className="mt-4 flex flex-wrap gap-2 text-xs">
-              {(['excepcional', 'sobresaliente', 'muybueno', 'bueno', 'correcto'] as const).map((b) => (
+              {ORDEN_BANDAS.map((b) => (
                 <span key={b} className={`px-2.5 py-1 font-medium ${BAND_STYLE[b]}`}>
-                  {T[BAND_LABEL[b]][lang]} {b === 'excepcional' ? '≥93' : b === 'sobresaliente' ? '≥90' : b === 'muybueno' ? '≥87' : b === 'bueno' ? '≥84' : '<84'}
+                  {BAND_LABEL[b][lang]} {b === 'excepcional' ? `≥${UMBRALES_BANDAS.excepcional}` : b === 'sobresaliente' ? `≥${UMBRALES_BANDAS.sobresaliente}` : b === 'muybueno' ? `≥${UMBRALES_BANDAS.muybueno}` : b === 'bueno' ? `≥${UMBRALES_BANDAS.bueno}` : `<${UMBRALES_BANDAS.bueno}`}
                 </span>
               ))}
             </div>
@@ -233,11 +213,11 @@ export function VinosPage({ onBack, onOpenBooking }: Props) {
                 className="w-full text-left p-4 sm:p-5 pb-3 cursor-pointer"
               >
               <div className="flex items-start gap-4">
-                <div className={`shrink-0 w-14 h-14 flex flex-col items-center justify-center font-serif ${BAND_STYLE[v.banda]}`}>
+                <div className={`shrink-0 w-14 h-14 flex flex-col items-center justify-center font-serif ${BAND_STYLE[v.banda as keyof typeof BAND_STYLE]}`}>
                   {v.g !== null ? (
                     <>
                       <span className="text-lg leading-none">{v.g}</span>
-                      <span className="text-[8px] uppercase tracking-wider mt-0.5 opacity-80">{T[BAND_LABEL[v.banda] ?? 'bCo'][lang]}</span>
+                      <span className="text-[8px] uppercase tracking-wider mt-0.5 opacity-80">{BAND_LABEL[v.banda as keyof typeof BAND_LABEL]?.[lang] ?? BAND_LABEL.correcto[lang]}</span>
                     </>
                   ) : (
                     <span className="text-[9px] uppercase leading-tight text-center px-1">{T.sinNota[lang]}</span>

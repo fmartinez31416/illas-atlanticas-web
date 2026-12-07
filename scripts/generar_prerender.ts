@@ -16,6 +16,7 @@ import { PAGE_META, VIEW_META } from '../src/i18n/LangContext';
 import { ARTICLES } from '../src/data/articles';
 import { VINOS } from '../src/data/vinos';
 import { seoTitle, seoDescription, seoTitleConMarca } from '../src/utils/seo';
+import { bandaLabel } from '../src/data/bandasG';
 
 const BASE = 'https://illasatlanticasatico.es';
 const HOY = new Date().toISOString().slice(0, 10);
@@ -428,7 +429,7 @@ function cuerpoVista(lang: Lang, key: string): string {
   };
 
   const b = (k: string) => T[k][lang] ?? T[k].es;
-  const banda = (g: number) => g >= 93 ? (lang === 'en' ? 'Exceptional' : 'Excepcional') : g >= 90 ? (lang === 'en' ? 'Superb' : lang === 'gl' ? 'Sobresaínte' : 'Sobresaliente') : g >= 87 ? (lang === 'en' ? 'Very good' : lang === 'gl' ? 'Moi bo' : 'Muy bueno') : g >= 84 ? (lang === 'en' ? 'Good' : lang === 'gl' ? 'Bo' : 'Bueno') : lang === 'en' ? 'Fair' : 'Correcto';
+  const banda = (g: number) => bandaLabel(g, lang);
 
   if (key === 'puente') return p(b('puenT')) + p(`${a(v('planificador'), b('planL'))} → &nbsp;·&nbsp; ${a(v('lonja'), b('lonjL'))} →`);
   if (key === 'planificador') return p(b('planT')) + p(`${a(v('gastronomia'), b('vinL2'))} → &nbsp;·&nbsp; ${a(v('bitacora'), b('bitL'))} →`);
