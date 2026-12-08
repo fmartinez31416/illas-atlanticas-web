@@ -208,7 +208,7 @@ export function PlanificadorPage({ onBack, onOpenBooking, onOpenLonja }: Planifi
               <p className="text-[11px] uppercase tracking-[0.18em] text-stone-500 font-semibold mb-4">{t("Cómo llegar")}</p>
               <div className="grid sm:grid-cols-2 gap-4">
                 {[
-                  { icon: Plane, label: 'Vuelos', url: `https://www.google.com/travel/flights?q=${encodeURIComponent(t("Vuelos de {origen} a Santiago de Compostela", { origen: ciudadAeropuerto }))}&curr=EUR`, nota: 'Buscador: Google Flights. Aeropuerto: Santiago (SCQ), a 58 min de Aguiño.' },
+                  { icon: Plane, label: 'Vuelos', url: `https://www.google.com/travel/flights?q=${encodeURIComponent(t("Vuelos de {origen} a Santiago de Compostela", { origen: ciudadAeropuerto }))}&curr=EUR`, nota: 'Buscador: Google Flights. Aeropuerto: Santiago (SCQ), a 50 min de Aguiño.' },
                   { icon: Car, label: 'Coche de alquiler', url: `https://www.rentalcars.com/es/airport/es/scq/?dropLocationName=Aeropuerto%20de%20Santiago`, nota: 'Recogida en SCQ. En el ático tienes garaje privado (plaza 12).' },
                   { icon: Train, label: 'Tren', url: `https://www.omio.es/search/${encodeURIComponent(ciudadAeropuerto)}/Santiago%20de%20Compostela/train`, nota: 'Estación de Santiago. Luego coche o autobús a Ribeira.' },
                   { icon: Bus, label: 'Autobús', url: 'https://www.alsa.es/', nota: 'Alsa y Monbus llegan a Ribeira, a 10 min de Aguiño.' },
