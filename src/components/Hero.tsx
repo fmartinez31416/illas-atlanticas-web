@@ -10,6 +10,7 @@ interface HeroProps {
 export function Hero({ onOpenBooking }: HeroProps) {
   const [liveWeather, setLiveWeather] = useState<{ temp: number; waves: number | null } | null>(null);
   const [nochesDiciembre, setNochesDiciembre] = useState<number | null>(null);
+  const [desdeMes, setDesdeMes] = useState<number | null>(null);
 
   // Chip de t("Aguiño ahora") con datos reales (Open-Meteo)
   useEffect(() => {
@@ -54,8 +55,11 @@ export function Hero({ onOpenBooking }: HeroProps) {
         const n = d?.diciembre?.libres;
         // Solo se muestra si hay escasez real (1-15 noches); sin dato o sin escasez: nada.
         if (alive && Number.isInteger(n) && n > 0 && n <= 15) setNochesDiciembre(n);
+        // Precio real del mes en curso (arreglo A2 de la auditoría 8-dic): junto al «desde».
+        const p = d?.desdeMes;
+        if (alive && typeof p === 'number' && p > 0) setDesdeMes(Math.round(p));
       })
-      .catch(() => { /* sin datos: la línea no se muestra */ });
+      .catch(() => { /* sin datos: las líneas no se muestran */ });
     return () => { alive = false; };
   }, []);
 
@@ -132,6 +136,11 @@ export function Hero({ onOpenBooking }: HeroProps) {
         >
           {t("Desde 95 €/noche")}
         </p>
+        {desdeMes != null && desdeMes > 0 && (
+          <p className="-mt-6 mb-6 text-sm font-light text-stone-200/90">
+            {t("hero.mes.desde", { p: desdeMes })}
+          </p>
+        )}
 
         {/* Urgencia real (solo si hay escasez verificada en Beds24) */}
         {nochesDiciembre != null && (

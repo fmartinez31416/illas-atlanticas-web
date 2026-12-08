@@ -1,5 +1,5 @@
 import { useState, useEffect, useId } from 'react';
-import { Calendar, Users, ArrowRight, MessageCircle, Ticket } from 'lucide-react';
+import { Calendar, Users, ArrowRight, MessageCircle, Ticket, AlertTriangle } from 'lucide-react';
 import { t } from '../i18n/translate';
 import { useI18n } from '../i18n/LangContext';
 import { NIA_API_URL } from '../niaConfig';
@@ -7,6 +7,71 @@ import { NIA_API_URL } from '../niaConfig';
 interface BookingWidgetProps {
   initialCheckIn?: string;
   initialCheckOut?: string;
+}
+
+type DiaCal = { libre: boolean; precio: number | null; min: number };
+type CalendarioMap = Record<string, DiaCal>;
+
+function isoLocal(d: Date): string {
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return `${y}-${m}-${day}`;
+}
+
+function sumarDias(iso: string, n: number): string {
+  const d = new Date(iso + 'T12:00:00');
+  d.setDate(d.getDate() + n);
+  return isoLocal(d);
+}
+
+/** ¿El rango [checkIn, checkOut) está libre y cumple estancia mínima? */
+function rangoLibre(cal: CalendarioMap, checkIn: string, checkOut: string, nights: number): boolean {
+  if (!cal || !checkIn || !checkOut) return false;
+  let f = checkIn;
+  for (let i = 0; i < nights; i++) {
+    const d = cal[f];
+    if (!d || !d.libre) return false;
+    f = sumarDias(f, 1);
+  }
+  const primera = cal[checkIn];
+  if (primera && primera.min > 0 && nights < primera.min) return false;
+  return true;
+}
+
+/** Alternativa más cercana a `checkIn` con las mismas noches: {c, d, n, total, p} o null. */
+function alternativa(cal: CalendarioMap, checkIn: string, nights: number): { c: string; d: string; n: number; total: number; p: number } | null {
+  if (!cal) return null;
+  const hoy = new Date();
+  const inicio = isoLocal(hoy);
+  const limite = sumarDias(inicio, 200);
+  const origen = new Date(checkIn + 'T12:00:00').getTime();
+  let mejor: { c: string; d: string; n: number; total: number; p: number } | null = null;
+  let mejorDist = Infinity;
+  let f = inicio;
+  let guard = 0;
+  while (f <= limite && guard < 400) {
+    guard++;
+    // ventana de `nights` noches desde f
+    let ok = true;
+    let total = 0;
+    let g = f;
+    for (let i = 0; i < nights; i++) {
+      const d = cal[g];
+      if (!d || !d.libre) { ok = false; break; }
+      total += d.precio || 0;
+      g = sumarDias(g, 1);
+    }
+    if (ok && cal[f] && (cal[f].min === 0 || nights >= cal[f].min)) {
+      const dist = Math.abs(new Date(f + 'T12:00:00').getTime() - origen);
+      if (dist < mejorDist) {
+        mejorDist = dist;
+        mejor = { c: f, d: g, n: nights, total: Math.round(total), p: Math.round(total / nights) };
+      }
+    }
+    f = sumarDias(f, 1);
+  }
+  return mejor;
 }
 
 export function BookingWidget({ initialCheckIn, initialCheckOut }: BookingWidgetProps) {
@@ -35,6 +100,26 @@ export function BookingWidget({ initialCheckIn, initialCheckOut }: BookingWidget
   const [codigoCopiado, setCodigoCopiado] = useState(false);
   const [avail, setAvail] = useState<{ checkIn: string; checkOut: string; price: number; total?: number; noches?: number } | null>(null);
   const [availLoading, setAvailLoading] = useState(true);
+  const [calendario, setCalendario] = useState<CalendarioMap>({});
+  // El usuario ha tocado las fechas manualmente (hasta entonces rige «primera ventana libre»)
+  const [userTouched, setUserTouched] = useState(false);
+  const [avisoOculto, setAvisoOculto] = useState(false);
+  const [alternativaActiva, setAlternativaActiva] = useState<{ c: string; d: string; n: number; total: number; p: number } | null>(null);
+
+  // Calendario de disponibilidad real (Beds24 vía Nía API): calendario + aviso honesto
+  useEffect(() => {
+    let vivo = true;
+    const buscar = async () => {
+      try {
+        const r = await fetch(`${NIA_API_URL}api/calendario`, { signal: AbortSignal.timeout(12000) });
+        if (!r.ok) return;
+        const d = await r.json();
+        if (vivo && d && d.fechas) setCalendario(d.fechas);
+      } catch { /* silencioso: sin calendario no hay aviso ni cuadrícula */ }
+    };
+    buscar();
+    return () => { vivo = false; };
+  }, []);
 
   // Primera ventana libre con precio: el buscador nunca abre en fechas «No disponible».
   useEffect(() => {
@@ -62,6 +147,22 @@ export function BookingWidget({ initialCheckIn, initialCheckOut }: BookingWidget
     1,
     Math.round((new Date(checkOut).getTime() - new Date(checkIn).getTime()) / 86400000)
   );
+
+  const libre = rangoLibre(calendario, checkIn, checkOut, nights);
+  const alt = userTouched && !libre ? alternativa(calendario, checkIn, nights) : null;
+  const mostrarAviso = userTouched && !libre && !avisoOculto;
+
+  // Total real del rango elegido (para el aviso ✓ cuando el usuario toca fechas)
+  const totalRango = (() => {
+    if (!userTouched || !libre) return null;
+    let f = checkIn;
+    let total = 0;
+    for (let i = 0; i < nights; i++) {
+      total += calendario[f]?.precio || 0;
+      f = sumarDias(f, 1);
+    }
+    return total > 0 ? total : null;
+  })();
 
   const formatearFecha = (iso: string) => {
     const d = new Date(iso + 'T12:00:00');
@@ -99,11 +200,88 @@ export function BookingWidget({ initialCheckIn, initialCheckOut }: BookingWidget
     window.open(`https://wa.me/34606025318?text=${text}`, '_blank', 'noopener,noreferrer');
   };
 
+  // Dos toques en el calendario: primero entrada, segundo salida
+  const clicDia = (iso: string) => {
+    setUserTouched(true);
+    setAvisoOculto(false);
+    if (!userTouched || checkOut || iso <= checkIn) {
+      setCheckIn(iso);
+      setCheckOut('');
+    } else {
+      setCheckOut(iso);
+    }
+  };
+
+  const locCal = lang === 'en' ? 'en-GB' : lang === 'gl' ? 'gl-ES' : 'es-ES';
+  const meses = [0, 1, 2].map((off) => {
+    const hoyCal = new Date();
+    const primero = new Date(hoyCal.getFullYear(), hoyCal.getMonth() + off, 1);
+    const etiqueta = primero.toLocaleDateString(locCal, { month: 'long', year: 'numeric' });
+    const offsetInicio = (primero.getDay() + 6) % 7; // lunes primero
+    const dias = new Date(primero.getFullYear(), primero.getMonth() + 1, 0).getDate();
+    const celdas: (string | null)[] = [];
+    for (let i = 0; i < offsetInicio; i++) celdas.push(null);
+    for (let d = 1; d <= dias; d++) {
+      const fecha = new Date(primero.getFullYear(), primero.getMonth(), d);
+      celdas.push(isoLocal(fecha));
+    }
+    return { etiqueta, celdas, primero };
+  });
+  const diasSemana = [1, 2, 3, 4, 5, 6, 0].map((wd) => {
+    const d = new Date(2026, 0, 4 + wd); // 4-ene-2026 = lunes
+    return d.toLocaleDateString(locCal, { weekday: 'narrow' });
+  });
+
   return (
     <section id="reservas" className="py-10 bg-[#FAF8F5] border-t border-stone-200">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <div className="bg-white border border-stone-200 shadow-sm p-4 sm:p-5">
+
+          {/* Aviso honesto: las fechas pedidas no están libres (arreglo n.º 1 auditoría 8-dic) */}
+          {mostrarAviso && (
+            <div id="aviso-fechas" className="mb-4 border border-red-200 bg-red-50/70 px-4 py-3">
+              <div className="flex items-start gap-2">
+                <AlertTriangle className="w-4 h-4 text-red-600 mt-0.5 shrink-0" />
+                <div className="text-[13px] leading-relaxed text-stone-800">
+                  <p className="font-semibold">{t("reservas.noLibre.titulo")}</p>
+                  {alt ? (
+                    <p className="mt-1">
+                      {t("reservas.noLibre.cuerpo", {
+                        a: formatearFecha(checkIn),
+                        b: formatearFecha(sumarDias(checkOut, -1)),
+                        c: formatearFecha(alt.c),
+                        d: formatearFecha(sumarDias(alt.d, -1)),
+                        n: alt.n,
+                        total: alt.total,
+                        p: alt.p,
+                      })}
+                    </p>
+                  ) : (
+                    <p className="mt-1">
+                      {t("reservas.noLibre.sinAlt", { a: formatearFecha(checkIn), b: formatearFecha(sumarDias(checkOut, -1)) })}
+                    </p>
+                  )}
+                  <div className="mt-2 flex flex-wrap gap-2">
+                    {alt && (
+                      <button
+                        onClick={() => { setCheckIn(alt.c); setCheckOut(alt.d); setAlternativaActiva(alt); setAvisoOculto(true); setMotorAbierto(true); }}
+                        className="px-3 py-1.5 bg-[#1A3A5C] hover:bg-[#132B44] text-white text-[11px] uppercase tracking-wider font-medium"
+                      >
+                        {t("reservas.noLibre.ver")}
+                      </button>
+                    )}
+                    <button
+                      onClick={() => setAvisoOculto(true)}
+                      className="px-3 py-1.5 border border-stone-300 bg-white hover:bg-stone-50 text-stone-700 text-[11px] uppercase tracking-wider font-medium"
+                    >
+                      {t("reservas.noLibre.elegir")}
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
 
           <div className="flex flex-col lg:flex-row lg:items-end gap-4">
 
@@ -120,7 +298,7 @@ export function BookingWidget({ initialCheckIn, initialCheckOut }: BookingWidget
                   type="date"
                   value={checkIn}
                   min={formatDate(today)}
-                  onChange={(e) => setCheckIn(e.target.value)}
+                  onChange={(e) => { setUserTouched(true); setAvisoOculto(false); setCheckIn(e.target.value); }}
                   className="w-full px-3 py-2 bg-stone-50 border border-stone-200 text-stone-900 text-xs focus:outline-none focus:border-stone-500"
                 />
               </div>
@@ -135,7 +313,7 @@ export function BookingWidget({ initialCheckIn, initialCheckOut }: BookingWidget
                   type="date"
                   value={checkOut}
                   min={checkIn}
-                  onChange={(e) => setCheckOut(e.target.value)}
+                  onChange={(e) => { setUserTouched(true); setAvisoOculto(false); setCheckOut(e.target.value); }}
                   className="w-full px-3 py-2 bg-stone-50 border border-stone-200 text-stone-900 text-xs focus:outline-none focus:border-stone-500"
                 />
               </div>
@@ -179,7 +357,10 @@ export function BookingWidget({ initialCheckIn, initialCheckOut }: BookingWidget
             <div className="w-full lg:w-auto">
               <button
                 id="booking-beds24-confirm-btn"
-                onClick={() => { setMotorAbierto(!motorAbierto); }}
+                onClick={() => {
+                  if (mostrarAviso) { setAvisoOculto(false); return; }
+                  setMotorAbierto(!motorAbierto);
+                }}
                 className="w-full px-6 py-3 bg-[#1A3A5C] hover:bg-[#132B44] text-white text-[11px] uppercase tracking-[0.18em] font-medium transition-colors flex items-center justify-center gap-2 shadow-sm"
               >
                 <span>{motorAbierto ? t('Cerrar reserva') : t('Ver precio y reservar')}</span>
@@ -187,6 +368,62 @@ export function BookingWidget({ initialCheckIn, initialCheckOut }: BookingWidget
               </button>
             </div>
 
+          </div>
+
+          {/* Calendario de disponibilidad real (Beds24) — arreglo n.º 1 auditoría 8-dic */}
+          <div className="mt-5 border-t border-stone-200 pt-4">
+            <p className="text-[10px] uppercase tracking-wider text-stone-500 font-medium mb-1">{t("reservas.calendario.titulo")}</p>
+            <p className="text-[11px] text-stone-500 mb-3">{t("reservas.calendario.ayuda")}</p>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              {meses.map((m, mi) => {
+                const hoyIso = isoLocal(new Date());
+                return (
+                  <div key={mi}>
+                    <p className="text-[11px] font-medium text-stone-700 mb-1">{m.etiqueta}</p>
+                    <div className="grid grid-cols-7 gap-0.5 mb-0.5">
+                      {diasSemana.map((dw, di) => (
+                        <span key={di} className="text-center text-[9px] text-stone-400 uppercase">{dw}</span>
+                      ))}
+                    </div>
+                    <div className="grid grid-cols-7 gap-0.5">
+                      {m.celdas.map((iso, ci) => {
+                        if (iso === null) return <span key={ci} />;
+                        const diaData = calendario[iso];
+                        const esPasado = iso < hoyIso;
+                        const libreDia = !esPasado && !!diaData?.libre;
+                        const selIn = iso === checkIn;
+                        const selOut = iso === checkOut;
+                        const enRango = !!checkIn && !!checkOut && iso > checkIn && iso < checkOut;
+                        return (
+                          <button
+                            key={ci}
+                            type="button"
+                            disabled={!libreDia}
+                            onClick={() => clicDia(iso)}
+                            title={libreDia && diaData?.precio ? `${diaData.precio} €` : undefined}
+                            className={[
+                              'h-7 text-[10px] flex items-center justify-center transition-colors',
+                              libreDia ? 'bg-white border border-stone-200 text-stone-700 hover:border-[#1A3A5C] hover:text-[#1A3A5C] cursor-pointer' : '',
+                              !libreDia && !esPasado ? 'bg-red-100/60 text-red-300 line-through' : '',
+                              esPasado ? 'bg-transparent text-stone-300' : '',
+                              selIn ? '!bg-[#1A3A5C] !text-white !border-[#1A3A5C]' : '',
+                              selOut ? '!bg-[#D4A017] !text-white !border-[#D4A017]' : '',
+                              enRango ? 'bg-blue-50' : '',
+                            ].join(' ')}
+                          >
+                            {parseInt(iso.slice(8), 10)}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+            <div className="mt-2 flex items-center gap-4 text-[10px] text-stone-500">
+              <span className="inline-flex items-center gap-1.5"><span className="w-2 h-2 rounded-full bg-emerald-500" /> {t("reservas.calendario.libre")}</span>
+              <span className="inline-flex items-center gap-1.5"><span className="w-2 h-2 rounded-full bg-red-300" /> {t("reservas.calendario.ocupado")}</span>
+            </div>
           </div>
 
           {/* Código de socio (Club de Huéspedes) — línea propia, no compite con las fechas */}
@@ -286,14 +523,18 @@ export function BookingWidget({ initialCheckIn, initialCheckOut }: BookingWidget
             </div>
           )}
 
-          {/* Primera ventana libre con precio (si la API responde) */}
-          {(availLoading || avail) && (
+          {/* Primera ventana libre con precio (si la API responde); con fechas propias, el total real del rango */}
+          {(availLoading || avail || (userTouched && totalRango)) && (
             <p className="mt-3 min-h-[2rem] text-[11px] text-stone-500 text-center">
-              {availLoading
-                ? t("disponibilidad.buscando")
-                : avail
-                  ? t("disponibilidad.hint", { a: formatearFecha(avail.checkIn), b: formatearFecha(avail.checkOut), n: avail.noches || nights, total: avail.total || Math.round((avail.price || 0) * nights), p: avail.price })
-                  : ''}
+              {userTouched
+                ? (totalRango
+                  ? t("disponibilidad.hint", { a: formatearFecha(checkIn), b: formatearFecha(checkOut), n: nights, total: totalRango, p: Math.round(totalRango / nights) })
+                  : '')
+                : availLoading
+                  ? t("disponibilidad.buscando")
+                  : avail
+                    ? t("disponibilidad.hint", { a: formatearFecha(avail.checkIn), b: formatearFecha(avail.checkOut), n: avail.noches || nights, total: avail.total || Math.round((avail.price || 0) * nights), p: avail.price })
+                    : ''}
             </p>
           )}
 

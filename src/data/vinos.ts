@@ -829,7 +829,8 @@ export const VINOS: VinoG[] = [
   "guardia": true,
   "consenso": false,
   "horq": [
-   94.0
+    94.0,
+    94.0
   ],
   "otras": [],
   "fuentes": [
