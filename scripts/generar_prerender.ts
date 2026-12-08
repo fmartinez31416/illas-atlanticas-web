@@ -236,6 +236,76 @@ function alternatesTrilingues(path: string): { lang: string; url: string }[] {
   return alts;
 }
 
+// Contenido estático RICO de la portada (es/en/gl): la casa, condiciones, garantías,
+// reseñas con enlace y FAQ — para que Google y las IAs lean la oferta completa sin
+// ejecutar JavaScript (antes la portada prerenderizada tenía ~350 palabras).
+const GOOGLE_PERFIL = 'https://www.google.com/maps/search/?api=1&query=Illas+Atl%C3%A1nticas+%C3%81tico+Agui%C3%B1o';
+function cuerpoHome(lang: Lang): string {
+  const H2 = 'style="font-family:Georgia,\'Times New Roman\',serif;font-size:1.25rem;color:#1A3A5C;margin:2rem auto 0.75rem;max-width:44rem;padding:0 1.5rem;"';
+  const H3 = 'style="font-family:Georgia,\'Times New Roman\',serif;font-size:1rem;color:#1A3A5C;margin:1.5rem auto 0.5rem;max-width:44rem;padding:0 1.5rem;"';
+  const P = 'style="max-width:44rem;margin:0 auto 0.9rem;padding:0 1.5rem;color:#3a4a5c;line-height:1.85;font-size:0.95rem;"';
+  const T: Record<Lang, Record<string, string>> = {
+    es: {
+      casaH: 'La casa', casaP: 'Ático de 230 m² con tres dormitorios, tres baños y terraza panorámica de 50 m² frente a las islas de Sálvora y Ons, en el puerto de Aguiño. Capacidad para 6 personas. Garaje privado (plaza n.º 12), chimenea de leña, bañera de hidromasaje en la suite principal, cama de 200×200 con ventana Velux, TV de 75 pulgadas, despacho con monitor externo y fibra de 1 Gbps con Wi-Fi 6. Café de bienvenida.',
+      dondeH: 'Dónde está', dondeP: 'Rúa Francisco Lorenzo Mariño 93, Ático F · 15965 Aguiño (Ribeira, A Coruña). La lonja y el puerto pesquero, a 350 metros a pie — famosos por los percebes de los bajos de Aguiño. Playa a pocos minutos, Corrubedo a 6,5 km, Castro de Baroña a 22 km y Santiago de Compostela a 50 minutos por la autovía AG-11. Vivienda de uso turístico VUT-CO-007656.',
+      reservaH: 'Reserva directa: precios y pago', reservaP: 'Desde 95 €/noche (tarifa dinámica por fechas y ocupación; el precio real del mes se muestra en la portada junto al buscador). La limpieza final, la ropa de cama y las toallas están incluidas, sin comisiones de plataforma. Señal del 30 % al reservar (tarjeta Stripe o PayPal, enlace seguro); el 70 % restante se cobra 7 días antes de la entrada. Estancia mínima de 2 noches, suplemento de 15 € por persona y noche a partir de la tercera y fianza de 150 € que se libera 48 horas después de la salida.',
+      cancelH: 'Cancelación flexible', cancelP: 'Cancelación gratuita y reembolso del 100 % hasta 24 horas antes de la entrada (17:00). Con menos de 24 horas solo se cobra la primera noche. Entrada a las 17:00 y salida a las 12:00.',
+      garH: 'Garantías de la reserva directa', garP: 'Garantía de mejor precio: si en las 24 horas siguientes a tu reserva encuentras la misma estancia más barata en Booking, Airbnb, Vrbo, Expedia o HomeToGo, igualamos el precio y añadimos un 5 % extra. Garantía Sol: de mayo a septiembre, un día con más de 5 horas de lluvia entre las 10:00 y las 20:00 genera un crédito del 15 % de ese día para tu próxima estancia.',
+      resH: 'Lo que dicen los huéspedes', resP: 'Calificación oficial 9,5 sobre 10 («Excepcional») en Booking.com con 54 reseñas verificadas: personal 9,8 · servicios 9,6 · confort 9,4 · ubicación 9,4. En Google, 5,0 sobre 5. Puedes comprobarlo en nuestro perfil público.',
+      resLink: 'Ver el perfil y las reseñas en Google →',
+      faqH: 'Preguntas frecuentes',
+      f1q: '¿La cancelación es realmente gratuita?', f1a: 'Sí: hasta 24 horas antes de la entrada (17:00) devolvemos el 100 % de lo pagado, sin preguntas. Es la misma política flexible de los portales, sin sus comisiones.',
+      f2q: '¿Cómo pago la reserva?', f2a: 'Al reservar pagas una señal del 30 % con tarjeta o PayPal mediante un enlace seguro que te enviamos por correo. El 70 % restante se cobra 7 días antes de tu entrada.',
+      f3q: '¿Admitís mascotas?', f3a: 'Consulta previa: escríbenos antes de reservar y te confirmamos si podemos recibir a tu mascota.',
+      f4q: '¿Qué hay cerca de la casa?', f4a: 'La lonja y el puerto a 350 metros, playas a pocos minutos, Corrubedo a 10 minutos en coche y Santiago a 50 minutos. La web incluye guía gastronómica, lonja en vivo y planes de un día.',
+      f5q: '¿Es necesario registrarse?', f5a: 'Sí: por normativa española (RD 933/2021) pedimos el DNI o pasaporte de cada viajero antes de la llegada mediante un enlace seguro (2 minutos por persona).',
+    },
+    en: {
+      casaH: 'The house', casaP: 'A 230 m² penthouse with three bedrooms, three bathrooms and a 50 m² panoramic terrace facing the islands of Sálvora and Ons, in the harbour of Aguiño. Sleeps 6. Private garage (space no. 12), wood-burning fireplace, whirlpool bathtub in the main suite, 200×200 bed with Velux window, 75-inch TV, study with external monitor and 1 Gbps fibre with Wi-Fi 6. Welcome coffee.',
+      dondeH: 'Location', dondeP: 'Rúa Francisco Lorenzo Mariño 93, Ático F · 15965 Aguiño (Ribeira, A Coruña). The fish market and harbour are 350 metres away on foot — famous for the goose barnacles of the Aguiño reefs. Beach minutes away, Corrubedo 6.5 km, Castro de Baroña 22 km, Santiago de Compostela 50 minutes via the AG-11 motorway. Tourist-use licence VUT-CO-007656.',
+      reservaH: 'Direct booking: prices and payment', reservaP: 'From €95/night (dynamic rate by dates and occupancy; the current month\u2019s real price is shown on the homepage next to the booking widget). Final cleaning, bed linen and towels included, no platform commissions. 30% deposit at booking (Stripe card or PayPal, secure link); the remaining 70% is charged 7 days before check-in. Minimum stay 2 nights, €15 per person per night from the third guest, €150 damage hold released 48 hours after departure.',
+      cancelH: 'Flexible cancellation', cancelP: 'Free cancellation with a 100% refund up to 24 hours before check-in (17:00). With less than 24 hours, only the first night is charged. Check-in 17:00, check-out 12:00.',
+      garH: 'Direct booking guarantees', garP: 'Best price guarantee: if within 24 hours of booking you find the same stay cheaper on Booking, Airbnb, Vrbo, Expedia or HomeToGo, we match the price and add an extra 5%. Sun Guarantee: from May to September, a day with more than 5 hours of rain between 10:00 and 20:00 earns a 15% credit of that day for your next stay.',
+      resH: 'What guests say', resP: 'Official rating 9.5/10 («Exceptional») on Booking.com with 54 verified reviews: staff 9.8 · facilities 9.6 · comfort 9.4 · location 9.4. On Google, 5.0 out of 5. Check it on our public profile.',
+      resLink: 'See the profile and reviews on Google →',
+      faqH: 'Frequently asked questions',
+      f1q: 'Is cancellation really free?', f1a: 'Yes: up to 24 hours before check-in (17:00) we refund 100% of what you paid, no questions. The same flexible policy as the portals, without their commissions.',
+      f2q: 'How do I pay?', f2a: 'When booking you pay a 30% deposit by card or PayPal via a secure link sent by email. The remaining 70% is charged 7 days before check-in.',
+      f3q: 'Do you allow pets?', f3a: 'On request: write to us before booking and we will confirm whether we can welcome your pet.',
+      f4q: 'What is near the house?', f4a: 'The fish market and harbour 350 m away, beaches within minutes, Corrubedo 10 minutes by car, Santiago 50 minutes. The website includes a food guide, live fish market and one-day plans.',
+      f5q: 'Do I need to register?', f5a: 'Yes: under Spanish law (RD 933/2021) we collect the ID or passport of every traveller before arrival via a secure link (2 minutes per person).',
+    },
+    gl: {
+      casaH: 'A casa', casaP: 'Ático de 230 m² con tres dormitorios, tres baños e terraza panorámica de 50 m² fronte ás illas de Sálvora e Ons, no porto de Aguiño. Capacidade para 6 persoas. Garaxe privado (praza n.º 12), cheminea de leña, bañeira de hidromasaxe na suite principal, cama de 200×200 con ventá Velux, TV de 75 polgadas, despacho con monitor externo e fibra de 1 Gbps con Wi-Fi 6. Café de benvida.',
+      dondeH: 'Onde está', dondeP: 'Rúa Francisco Lorenzo Mariño 93, Ático F · 15965 Aguiño (Ribeira, A Coruña). A lonxa e o porto pesqueiro, a 350 metros a pé — famosos polos percebes dos baixos de Aguiño. Praia a poucos minutos, Corrubedo a 6,5 km, Castro de Baroña a 22 km e Santiago de Compostela a 50 minutos pola autovía AG-11. Vivenda de uso turístico VUT-CO-007656.',
+      reservaH: 'Reserva directa: prezos e pagamento', reservaP: 'Desde 95 €/noite (tarifa dinámica por datas e ocupación; o prezo real do mes móstrase na portada xunto ao buscador). A limpeza final, a roupa de cama e as toallas están incluídas, sen comisións de plataforma. Sinal do 30 % ao reservar (tarxeta Stripe ou PayPal, ligazón segura); o 70 % restante cóbrase 7 días antes da entrada. Estancia mínima de 2 noites, suplemento de 15 € por persoa e noite a partir da terceira e fianza de 150 € que se libera 48 horas despois da saída.',
+      cancelH: 'Cancelación flexible', cancelP: 'Cancelación gratuíta e reembolso do 100 % ata 24 horas antes da entrada (17:00). Con menos de 24 horas só se cobra a primeira noite. Entrada ás 17:00 e saída ás 12:00.',
+      garH: 'Garantías da reserva directa', garP: 'Garantía de mellor prezo: se nas 24 horas seguintes á túa reserva atopas a mesma estadía máis barata en Booking, Airbnb, Vrbo, Expedia ou HomeToGo, igualamos o prezo e engadimos un 5 % extra. Garantía Sol: de maio a setembro, un día con máis de 5 horas de chuvia entre as 10:00 e as 20:00 xera un crédito do 15 % dese día para a túa próxima estadía.',
+      resH: 'O que din os hóspedes', resP: 'Cualificación oficial 9,5 sobre 10 («Excepcional») en Booking.com con 54 recensións verificadas: persoal 9,8 · servizos 9,6 · confort 9,4 · localización 9,4. En Google, 5,0 sobre 5. Podes comprobalo no noso perfil público.',
+      resLink: 'Ver o perfil e as recensións en Google →',
+      faqH: 'Preguntas frecuentes',
+      f1q: 'A cancelación é realmente gratuíta?', f1a: 'Si: ata 24 horas antes da entrada (17:00) devolvemos o 100 % do pagado, sen preguntas. É a mesma política flexible dos portais, sen as súas comisións.',
+      f2q: 'Como pago a reserva?', f2a: 'Ao reservar pagas un sinal do 30 % con tarxeta ou PayPal mediante unha ligazón segura que che enviamos por correo. O 70 % restante cóbrase 7 días antes da túa entrada.',
+      f3q: 'Admitides mascotas?', f3a: 'Consulta previa: escríbenos antes de reservar e confirmámosche se podemos recibir a túa mascota.',
+      f4q: 'Que hai preto da casa?', f4a: 'A lonxa e o porto a 350 metros, praias a poucos minutos, Corrubedo a 10 minutos en coche e Santiago a 50 minutos. A web inclúe guía gastronómica, lonxa en vivo e plans dun día.',
+      f5q: 'É necesario rexistrarse?', f5a: 'Si: por normativa española (RD 933/2021) pedimos o DNI ou pasaporte de cada viaxeiro antes da chegada mediante unha ligazón segura (2 minutos por persoa).',
+    },
+  };
+  const b = (k: string) => T[lang][k] ?? T.es[k];
+  const faqs = [[b('f1q'), b('f1a')], [b('f2q'), b('f2a')], [b('f3q'), b('f3a')], [b('f4q'), b('f4a')], [b('f5q'), b('f5a')]];
+  return (
+    `<h2 ${H2}>${b('casaH')}</h2><p ${P}>${b('casaP')}</p>` +
+    `<h2 ${H2}>${b('dondeH')}</h2><p ${P}>${b('dondeP')}</p>` +
+    `<h2 ${H2}>${b('reservaH')}</h2><p ${P}>${b('reservaP')}</p>` +
+    `<h2 ${H2}>${b('cancelH')}</h2><p ${P}>${b('cancelP')}</p>` +
+    `<h2 ${H2}>${b('garH')}</h2><p ${P}>${b('garP')}</p>` +
+    `<h2 ${H2}>${b('resH')}</h2><p ${P}>${b('resP')}</p>` +
+    `<p ${P}><a href="${GOOGLE_PERFIL}" rel="noopener" style="color:#1A3A5C;">${b('resLink')}</a> &nbsp;·&nbsp; <a href="${RESERVA}" rel="noopener" style="color:#1A3A5C;">${lang === 'en' ? 'Check dates and book →' : lang === 'gl' ? 'Comprobar datas e reservar →' : 'Comprobar fechas y reservar →'}</a></p>` +
+    `<h2 ${H2}>${b('faqH')}</h2>` +
+    faqs.map(([q, a]) => `<h3 ${H3}>${q}</h3><p ${P}>${a}</p>`).join('')
+  );
+}
+
 const paginas: Pagina[] = [];
 
 // 1. Portada (3 idiomas)
@@ -260,6 +330,7 @@ for (const lang of LANGS) {
     alternates: alternatesTrilingues(''),
     breadcrumb: [],
     listaArticulos: listaArticulosHtml(lang),
+    cuerpo: cuerpoHome(lang),
   });
 }
 

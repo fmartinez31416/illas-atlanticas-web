@@ -1,5 +1,5 @@
 import { useRef, useState, useEffect, useCallback } from 'react';
-import { Star, ShieldCheck, CalendarCheck, Quote, ChevronLeft, ChevronRight } from 'lucide-react';
+import { Star, ShieldCheck, CalendarCheck, Quote, ChevronLeft, ChevronRight, ExternalLink } from 'lucide-react';
 import { getReviews, REVIEW_STATS } from '../data/reviews';
 import { t } from '../i18n/translate';
 import { useI18n } from '../i18n/LangContext';
@@ -66,6 +66,15 @@ export function ReviewsAndPress() {
               <p className="text-xs sm:text-sm text-stone-600 font-light mt-0.5">
                 {t("{total} comentarios verificados de huéspedes tras completar su estancia.", { total: REVIEW_STATS.total })}
               </p>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Illas+Atl%C3%A1nticas+%C3%81tico+Agui%C3%B1o"
+                target="_blank"
+                rel="noopener"
+                className="inline-flex items-center gap-1.5 mt-2 text-xs font-medium text-[#1A3A5C] underline underline-offset-2 hover:text-[#132B44]"
+              >
+                <ExternalLink className="w-3 h-3" />
+                <span>{t("Ver las reseñas en Google")}</span>
+              </a>
             </div>
           </div>
 
