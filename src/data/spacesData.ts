@@ -69,8 +69,9 @@ export const SPACES_DATA: Space[] = [
     name: 'Salón Principal',
     subtitle: 'Chimenea de ambiente y Smart TV 75"',
     tag: 'Estar & Confort',
-    coverImage: '/fotos/salon_04.jpg',
+    coverImage: '/fotos/salon_chimenea_01.jpg',
     gallery: [
+      '/fotos/salon_chimenea_01.jpg',
       '/fotos/salon_05.jpg',
       '/fotos/salon_06.jpg',
       '/fotos/salon_07.jpg',
