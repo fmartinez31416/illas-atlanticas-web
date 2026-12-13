@@ -104,7 +104,7 @@ export const VIEW_META: Record<Lang, Record<string, { title: string; description
     },
     musica: {
       title: 'Música de la casa en Aguiño · Illas Atlánticas Ático',
-      description: 'La banda sonora original del ático de Aguiño: BSO Oficial, Bailable y Alegre, compuestas por el propietario para cada estación y cada momento de la estancia.',
+      description: 'La banda sonora original del ático de Aguiño: BSO Oficial, Bailable y Alegre, compuestas por el propietario de la casa.',
     },
     club: {
       title: 'Club de Huéspedes · Illas Atlánticas Ático',
@@ -126,7 +126,7 @@ export const VIEW_META: Record<Lang, Record<string, { title: string; description
   en: {
     puente: {
       title: 'Atlantic Bridge Deck · Live sea views from Aguiño penthouse',
-      description: 'The Bridge Deck of Illas Atlánticas Ático: sea, moon and Sálvora in real time from the Aguiño terrace. A signature experience of this Atlantic-front penthouse.',
+      description: 'The Bridge Deck of Illas Atlánticas Ático: sea, moon and Sálvora live from the Aguiño terrace, from this Atlantic-front penthouse.',
     },
     lonja: {
       title: 'LonjaLens · Aguiño fish market and seafood guide',

@@ -357,7 +357,7 @@ for (const view of VIEWS) {
       ],
       cuerpo: cuerpoVista(lang, view.key ?? ''),
       article: GUÍAS_CON_ARTICLE.has(view.path)
-        ? { headline: meta.title, description: meta.description, author: 'Cuaderno Atlántico' }
+        ? { headline: meta.title, description: meta.description, author: 'Cuaderno Atlántico', datePublished: '2026-09-07' }
         : undefined,
     });
   }
