@@ -338,6 +338,9 @@ export function Footer({ onOpenLegal }: FooterProps) {
             <a href="/condiciones" className="hover:text-amber-200 transition-colors uppercase tracking-wider text-[11px]">
               {t("Condiciones de reserva")}
             </a>
+            <a href="https://webspot.app" target="_blank" rel="noopener" className="hover:text-amber-200 transition-colors uppercase tracking-wider text-[11px]">
+              Webspot
+            </a>
           </div>
         </div>
 
