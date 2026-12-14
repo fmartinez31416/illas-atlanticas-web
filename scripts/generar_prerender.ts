@@ -610,8 +610,8 @@ function pieEnlacesHtml(lang: Lang): string {
   };
   const internos = items[lang].map(([p, t]) => `<a href="${v(p)}" ${A}>${t}</a>`).join(' &nbsp;·&nbsp; ');
   const ext = lang === 'en'
-    ? '<a href="https://www.turismo.gal/" rel="noopener" style="color:#1A3A5C;">Turismo de Galicia</a> &nbsp;·&nbsp; <a href="https://www.aemet.es/es/eltiempo/prediccion/municipios/ribeira-id15073" rel="noopener" style="color:#1A3A5C;">AEMET Ribeira</a> &nbsp;·&nbsp; <a href="https://illasatlanticas.gal/es" rel="noopener" style="color:#1A3A5C;">Atlantic Islands National Park</a>'
-    : '<a href="https://www.turismo.gal/" rel="noopener" style="color:#1A3A5C;">Turismo de Galicia</a> &nbsp;·&nbsp; <a href="https://www.aemet.es/es/eltiempo/prediccion/municipios/ribeira-id15073" rel="noopener" style="color:#1A3A5C;">AEMET Ribeira</a> &nbsp;·&nbsp; <a href="https://illasatlanticas.gal/es" rel="noopener" style="color:#1A3A5C;">Parque Nacional das Illas Atlánticas</a>';
+    ? '<a href="https://www.turismo.gal/" rel="noopener" style="color:#1A3A5C;">Turismo de Galicia</a> &nbsp;·&nbsp; <a href="https://www.aemet.es/es/eltiempo/prediccion/municipios/ribeira-id15073" rel="noopener" style="color:#1A3A5C;">AEMET Ribeira</a> &nbsp;·&nbsp; <a href="https://illasatlanticas.gal/es" rel="noopener" style="color:#1A3A5C;">Atlantic Islands National Park</a> &nbsp;·&nbsp; <a href="https://webspot.app" rel="noopener" style="color:#1A3A5C;">Webspot</a>'
+    : '<a href="https://www.turismo.gal/" rel="noopener" style="color:#1A3A5C;">Turismo de Galicia</a> &nbsp;·&nbsp; <a href="https://www.aemet.es/es/eltiempo/prediccion/municipios/ribeira-id15073" rel="noopener" style="color:#1A3A5C;">AEMET Ribeira</a> &nbsp;·&nbsp; <a href="https://illasatlanticas.gal/es" rel="noopener" style="color:#1A3A5C;">Parque Nacional das Illas Atlánticas</a> &nbsp;·&nbsp; <a href="https://webspot.app" rel="noopener" style="color:#1A3A5C;">Webspot</a>';
   return `\n      <p ${P}>${internos}</p>\n      <p ${P}>${ext}</p>`;
 }
 
