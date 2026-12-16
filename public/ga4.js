@@ -3,7 +3,7 @@
 // localStorage con clave 'ia_consent'). Sin aceptar no se instala ninguna
 // cookie de GA4 y no se envía ninguna petición a Google.
 (function () {
-  var ID = 'G-4Y03EQFX5H';
+  var ID = 'G-5MCCGY5LWW';
   var loaded = false;
   function load() {
     if (loaded) return;
