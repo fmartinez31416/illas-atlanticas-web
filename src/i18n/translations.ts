@@ -488,6 +488,8 @@ export const TRANSLATIONS: Record<string, Partial<Record<Lang, string>>> = {
   "disponibilidad.hint": { es: "✓ Libre del {a} al {b} · {n} noches · total {total} € (≈{p} €/noche)", en: "✓ Available from {a} to {b} · {n} nights · €{total} total (≈€{p}/night)", gl: "✓ Libre do {a} ao {b} · {n} noites · total {total} € (≈{p} €/noite)" },
   "hero.mes.desde": { es: "Este mes: desde {p} €/noche", en: "This month: from €{p}/night", gl: "Este mes: desde {p} €/noite" },
   "reservas.calendario.titulo": { es: "Calendario de disponibilidad", en: "Availability calendar", gl: "Calendario de dispoñibilidade" },
+  "Mes anterior": { es: "Mes anterior", en: "Previous month", gl: "Mes anterior" },
+  "Mes siguiente": { es: "Mes siguiente", en: "Next month", gl: "Mes seguinte" },
   "reservas.calendario.ayuda": { es: "Toca un día libre para la entrada y otro para la salida", en: "Tap a free day for check-in and another for check-out", gl: "Toca un día libre para a entrada e outro para a saída" },
   "reservas.calendario.libre": { es: "Libre", en: "Available", gl: "Libre" },
   "reservas.calendario.ocupado": { es: "Ocupado", en: "Booked", gl: "Ocupado" },

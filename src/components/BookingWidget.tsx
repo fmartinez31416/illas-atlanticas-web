@@ -213,9 +213,11 @@ export function BookingWidget({ initialCheckIn, initialCheckOut }: BookingWidget
   };
 
   const locCal = lang === 'en' ? 'en-GB' : lang === 'gl' ? 'gl-ES' : 'es-ES';
-  const meses = [0, 1, 2].map((off) => {
-    const hoyCal = new Date();
-    const primero = new Date(hoyCal.getFullYear(), hoyCal.getMonth() + off, 1);
+  // Calendario: UN mes visible con navegación (antes 3 meses siempre desplegados)
+  const [mesOffset, setMesOffset] = useState(0); // 0 = mes actual … 2 = dentro de dos meses
+  const mesActual = (() => {
+    const hoy = new Date();
+    const primero = new Date(hoy.getFullYear(), hoy.getMonth() + mesOffset, 1);
     const etiqueta = primero.toLocaleDateString(locCal, { month: 'long', year: 'numeric' });
     const offsetInicio = (primero.getDay() + 6) % 7; // lunes primero
     const dias = new Date(primero.getFullYear(), primero.getMonth() + 1, 0).getDate();
@@ -225,8 +227,8 @@ export function BookingWidget({ initialCheckIn, initialCheckOut }: BookingWidget
       const fecha = new Date(primero.getFullYear(), primero.getMonth(), d);
       celdas.push(isoLocal(fecha));
     }
-    return { etiqueta, celdas, primero };
-  });
+    return { etiqueta, celdas };
+  })();
   const diasSemana = [1, 2, 3, 4, 5, 6, 0].map((wd) => {
     const d = new Date(2026, 0, 4 + wd); // 4-ene-2026 = lunes
     return d.toLocaleDateString(locCal, { weekday: 'narrow' });
@@ -370,53 +372,65 @@ export function BookingWidget({ initialCheckIn, initialCheckOut }: BookingWidget
 
           </div>
 
-          {/* Calendario de disponibilidad real (Beds24) — arreglo n.º 1 auditoría 8-dic */}
+          {/* Calendario de disponibilidad real (Beds24) — UN mes con navegación */}
           <div className="mt-5 border-t border-stone-200 pt-4">
             <p className="text-[10px] uppercase tracking-wider text-stone-500 font-medium mb-1">{t("reservas.calendario.titulo")}</p>
             <p className="text-[11px] text-stone-500 mb-3">{t("reservas.calendario.ayuda")}</p>
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-              {meses.map((m, mi) => {
+            <div className="flex items-center justify-between gap-2 mb-2">
+              <button
+                type="button"
+                onClick={() => setMesOffset((o) => Math.max(0, o - 1))}
+                disabled={mesOffset === 0}
+                aria-label={t("Mes anterior")}
+                className="w-8 h-8 flex items-center justify-center border border-stone-300 bg-white hover:bg-stone-50 text-stone-700 text-lg leading-none disabled:opacity-40 disabled:cursor-default"
+              >
+                ‹
+              </button>
+              <p className="text-[13px] font-medium text-stone-800">{mesActual.etiqueta}</p>
+              <button
+                type="button"
+                onClick={() => setMesOffset((o) => Math.min(2, o + 1))}
+                disabled={mesOffset === 2}
+                aria-label={t("Mes siguiente")}
+                className="w-8 h-8 flex items-center justify-center border border-stone-300 bg-white hover:bg-stone-50 text-stone-700 text-lg leading-none disabled:opacity-40 disabled:cursor-default"
+              >
+                ›
+              </button>
+            </div>
+            <div className="grid grid-cols-7 gap-0.5 mb-0.5">
+              {diasSemana.map((dw, di) => (
+                <span key={di} className="text-center text-[9px] text-stone-400 uppercase">{dw}</span>
+              ))}
+            </div>
+            <div className="grid grid-cols-7 gap-0.5">
+              {mesActual.celdas.map((iso, ci) => {
+                if (iso === null) return <span key={ci} />;
                 const hoyIso = isoLocal(new Date());
+                const diaData = calendario[iso];
+                const esPasado = iso < hoyIso;
+                const libreDia = !esPasado && !!diaData?.libre;
+                const selIn = iso === checkIn;
+                const selOut = iso === checkOut;
+                const enRango = !!checkIn && !!checkOut && iso > checkIn && iso < checkOut;
                 return (
-                  <div key={mi}>
-                    <p className="text-[11px] font-medium text-stone-700 mb-1">{m.etiqueta}</p>
-                    <div className="grid grid-cols-7 gap-0.5 mb-0.5">
-                      {diasSemana.map((dw, di) => (
-                        <span key={di} className="text-center text-[9px] text-stone-400 uppercase">{dw}</span>
-                      ))}
-                    </div>
-                    <div className="grid grid-cols-7 gap-0.5">
-                      {m.celdas.map((iso, ci) => {
-                        if (iso === null) return <span key={ci} />;
-                        const diaData = calendario[iso];
-                        const esPasado = iso < hoyIso;
-                        const libreDia = !esPasado && !!diaData?.libre;
-                        const selIn = iso === checkIn;
-                        const selOut = iso === checkOut;
-                        const enRango = !!checkIn && !!checkOut && iso > checkIn && iso < checkOut;
-                        return (
-                          <button
-                            key={ci}
-                            type="button"
-                            disabled={!libreDia}
-                            onClick={() => clicDia(iso)}
-                            title={libreDia && diaData?.precio ? `${diaData.precio} €` : undefined}
-                            className={[
-                              'h-7 text-[10px] flex items-center justify-center transition-colors',
-                              libreDia ? 'bg-white border border-stone-200 text-stone-700 hover:border-[#1A3A5C] hover:text-[#1A3A5C] cursor-pointer' : '',
-                              !libreDia && !esPasado ? 'bg-red-100/60 text-red-300 line-through' : '',
-                              esPasado ? 'bg-transparent text-stone-300' : '',
-                              selIn ? '!bg-[#1A3A5C] !text-white !border-[#1A3A5C]' : '',
-                              selOut ? '!bg-[#D4A017] !text-white !border-[#D4A017]' : '',
-                              enRango ? 'bg-blue-50' : '',
-                            ].join(' ')}
-                          >
-                            {parseInt(iso.slice(8), 10)}
-                          </button>
-                        );
-                      })}
-                    </div>
-                  </div>
+                  <button
+                    key={ci}
+                    type="button"
+                    disabled={!libreDia}
+                    onClick={() => clicDia(iso)}
+                    title={libreDia && diaData?.precio ? `${diaData.precio} €` : undefined}
+                    className={[
+                      'h-7 text-[10px] flex items-center justify-center transition-colors',
+                      libreDia ? 'bg-white border border-stone-200 text-stone-700 hover:border-[#1A3A5C] hover:text-[#1A3A5C] cursor-pointer' : '',
+                      !libreDia && !esPasado ? 'bg-red-100/60 text-red-300 line-through' : '',
+                      esPasado ? 'bg-transparent text-stone-300' : '',
+                      selIn ? '!bg-[#1A3A5C] !text-white !border-[#1A3A5C]' : '',
+                      selOut ? '!bg-[#D4A017] !text-white !border-[#D4A017]' : '',
+                      enRango ? 'bg-blue-50' : '',
+                    ].join(' ')}
+                  >
+                    {parseInt(iso.slice(8), 10)}
+                  </button>
                 );
               })}
             </div>

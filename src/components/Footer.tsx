@@ -332,7 +332,10 @@ export function Footer({ onOpenLegal }: FooterProps) {
             <button onClick={onOpenLegal} className="hover:text-amber-200 transition-colors uppercase tracking-wider text-[11px]">
               {t("Privacidad")}
             </button>
-            <button onClick={onOpenLegal} className="hover:text-amber-200 transition-colors uppercase tracking-wider text-[11px]">
+            <button
+              onClick={() => window.dispatchEvent(new CustomEvent('ia-consent-open'))}
+              className="hover:text-amber-200 transition-colors uppercase tracking-wider text-[11px]"
+            >
               {t("Cookies")}
             </button>
             <a href="/condiciones" className="hover:text-amber-200 transition-colors uppercase tracking-wider text-[11px]">

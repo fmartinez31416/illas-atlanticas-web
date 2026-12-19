@@ -27,6 +27,10 @@ export function ConsentBanner() {
     } catch {
       setVisible(true); // localStorage bloqueado: mostramos el aviso igualmente
     }
+    // El pie de la web («Cookies») reabre el banner para cambiar la elección
+    const abrir = () => setVisible(true);
+    window.addEventListener('ia-consent-open', abrir);
+    return () => window.removeEventListener('ia-consent-open', abrir);
   }, []);
 
   const choose = (choice: 'accepted' | 'necessary') => {
