@@ -3,7 +3,7 @@
    la caché HTTP (immutable) los cubre y el cache-first del SW estaba
    interfiriendo con las imágenes de /lovart/. Solo navegación (shell) y
    los 4 ficheros precargados del install. */
-const CACHE = 'illas-v3';
+const CACHE = 'illas-v4';
 const SHELL = ['/', '/site.webmanifest', '/favicon.ico', '/favicon_192.png'];
 
 self.addEventListener('install', (event) => {
