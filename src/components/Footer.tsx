@@ -272,7 +272,7 @@ export function Footer({ onOpenLegal }: FooterProps) {
               </div>
               <div className="flex items-start gap-2.5">
                 <Mail className="w-4 h-4 text-amber-200 shrink-0 mt-0.5" />
-                <a href="mailto:reservas@illasatlanticasatico.es" className="hover:text-amber-200 transition-colors break-all">reservas@illasatlanticasatico.es</a>
+                <a href="mailto:info@illasatlanticasatico.es" className="hover:text-amber-200 transition-colors break-all">info@illasatlanticasatico.es</a>
               </div>
               <div className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-amber-200 shrink-0 mt-0.5" />

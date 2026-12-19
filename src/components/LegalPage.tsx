@@ -35,7 +35,7 @@ export function LegalPage({ onBack }: LegalPageProps) {
               NIF: <span className="text-white">35444540E</span>
             </p>
             <p>
-              {t("Contacto:")} <span className="text-white">+34 606 025 318</span> · <span className="text-white">reservas@illasatlanticasatico.es</span>
+              {t("Contacto:")} <span className="text-white">+34 606 025 318</span> · <span className="text-white">info@illasatlanticasatico.es</span>
             </p>
           </section>
 
@@ -67,7 +67,7 @@ export function LegalPage({ onBack }: LegalPageProps) {
               {t("legal.conservacion.p")}
             </p>
             <p>
-              {t("Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a")} <span className="text-white">reservas@illasatlanticasatico.es</span> {t("o llamando al")} <span className="text-white">+34 606 025 318</span>. {t("Si consideras que el tratamiento no es conforme, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).")}
+              {t("Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a")} <span className="text-white">info@illasatlanticasatico.es</span> {t("o llamando al")} <span className="text-white">+34 606 025 318</span>. {t("Si consideras que el tratamiento no es conforme, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).")}
             </p>
           </section>
 
