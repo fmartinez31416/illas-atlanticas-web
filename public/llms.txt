@@ -7,7 +7,7 @@
 - [Condiciones](https://illasatlanticasatico.es/condiciones): precios, pago, cancelación, normas y registro de viajeros
 - [Puente de Mando](https://illasatlanticasatico.es/puente): meteorología local en tiempo real, mareas y avisos AEMET
 - [LonjaLens](https://illasatlanticasatico.es/lonja): la lonja de Aguiño, especies de la ría y vedas
-- [Planificador](https://illasatlanticasatico.es/planificador): planes de un día por la ría de Arousa
+- [Atalaia](https://illasatlanticasatico.es/planificador): planes de un día por la ría de Arousa
 - [Gastronomía](https://illasatlanticasatico.es/gastronomia): guía de la ría de Arousa y Barbanza
 - [Índice G · Guía de vinos](https://illasatlanticasatico.es/vinos): índice de vinos gallegos
 - [Cuaderno de Bitácora](https://illasatlanticasatico.es/bitacora): artículos documentados sobre la ría, Sálvora, cartografía y gastronomía

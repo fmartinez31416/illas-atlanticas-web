@@ -147,7 +147,7 @@ export function PlanificadorPage({ onBack, onOpenBooking, onOpenLonja }: Planifi
             <LanguageSwitcher dark />
             <div>
               <h1 className="font-serif text-2xl sm:text-3xl text-white tracking-tight">
-                {t("Planificador")} <span className="italic text-[#D4A017]">{t("de Viajes")}</span>
+                Atalaia <span className="italic text-[#D4A017]">{t("Planificador de viajes")}</span>
               </h1>
               <p className="text-[11px] tracking-[0.22em] uppercase text-[#A9C9DD] font-medium">{t("De tu casa a Aguiño, sin cabos sueltos")}</p>
               <p className="text-sm text-stone-400 max-w-xl mx-auto leading-relaxed">

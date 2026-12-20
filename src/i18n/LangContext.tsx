@@ -111,7 +111,7 @@ export const VIEW_META: Record<Lang, Record<string, { title: string; description
       description: 'Únete gratis al Club de Huéspedes: 5 % de descuento en tu primera reserva directa y 10 % en crédito por cada amigo que traigas.',
     },
     planificador: {
-      title: 'Qué hacer en Aguiño y Ribeira: plan a tu medida',
+      title: 'Atalaia: qué hacer en Aguiño y Ribeira — tu plan a medida',
       description: 'Qué hacer en Aguiño y Ribeira (Rías Baixas): lonja, islas de Sálvora y Ons, calas, playas y restaurantes. Plan personalizado para tu estancia en el ático.',
     },
     colaboraciones: {
@@ -161,7 +161,7 @@ export const VIEW_META: Record<Lang, Record<string, { title: string; description
       description: 'Join the Guest Club free: 5 % off your first direct booking and 10 % credit for every friend you bring. No fees, clear terms.',
     },
     planificador: {
-      title: 'Things to do in Aguiño and Ribeira: a plan made for you',
+      title: 'Atalaia: things to do in Aguiño and Ribeira — a plan made for you',
       description: 'Things to do in Aguiño and Ribeira (Rías Baixas): fish auction, Sálvora and Ons islands, coves, beaches and restaurants, planned around your stay.',
     },
     colaboraciones: {
@@ -211,7 +211,7 @@ export const VIEW_META: Record<Lang, Record<string, { title: string; description
       description: 'Únete gratis ao Club de Hóspedes: 5 % de desconto na túa primeira reserva directa e 10 % en crédito por cada amigo que traias.',
     },
     planificador: {
-      title: 'Que facer en Aguiño e Ribeira: plan á túa medida',
+      title: 'Atalaia: que facer en Aguiño e Ribeira — plan á túa medida',
       description: 'Que facer en Aguiño e Ribeira (Rías Baixas): lonxa, illas de Sálvora e Ons, calas, praias e restaurantes. Plan personalizado para a túa estadía no ático.',
     },
     colaboraciones: {

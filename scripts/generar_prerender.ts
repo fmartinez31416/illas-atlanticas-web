@@ -88,9 +88,9 @@ function fechaISO(date: string): string | undefined {
 }
 
 const NAV_LABELS: Record<Lang, { inicio: string; club: string; gastro: string; bitacora: string; plan: string; lonja: string; musica: string; legal: string; reserva: string }> = {
-  es: { inicio: 'Inicio', club: 'El club', gastro: 'Gastronomía', bitacora: 'Bitácora', plan: 'Planificador', lonja: 'La lonja', musica: 'Música', legal: 'Legal', reserva: 'Reserva directa' },
-  en: { inicio: 'Home', club: 'The club', gastro: 'Gastronomy', bitacora: 'Journal', plan: 'Trip planner', lonja: 'Fish market', musica: 'Music', legal: 'Legal', reserva: 'Direct booking' },
-  gl: { inicio: 'Inicio', club: 'O club', gastro: 'Gastronomía', bitacora: 'Bitácora', plan: 'Planificador', lonja: 'A lonxa', musica: 'Música', legal: 'Legal', reserva: 'Reserva directa' },
+  es: { inicio: 'Inicio', club: 'El club', gastro: 'Gastronomía', bitacora: 'Bitácora', plan: 'Atalaia', lonja: 'La lonja', musica: 'Música', legal: 'Legal', reserva: 'Reserva directa' },
+  en: { inicio: 'Home', club: 'The club', gastro: 'Gastronomy', bitacora: 'Journal', plan: 'Atalaia', lonja: 'Fish market', musica: 'Music', legal: 'Legal', reserva: 'Direct booking' },
+  gl: { inicio: 'Inicio', club: 'O club', gastro: 'Gastronomía', bitacora: 'Bitácora', plan: 'Atalaia', lonja: 'A lonxa', musica: 'Música', legal: 'Legal', reserva: 'Reserva directa' },
 };
 
 /** Navegación estática con <a> REALES dentro de #root: los rastreadores de HTML crudo
@@ -486,7 +486,7 @@ function cuerpoVista(lang: Lang, key: string): string {
     legL: { es: 'Condiciones de reserva', en: 'Booking conditions', gl: 'Condicións de reserva' },
     bitL: { es: 'Cuaderno de Bitácora', en: 'Logbook', gl: 'Caderno de Bitácora' },
     pueL: { es: 'Puente de Mando', en: 'Bridge Deck', gl: 'Ponte de Mando' },
-    planL: { es: 'Planificador', en: 'Planner', gl: 'Planificador' },
+    planL: { es: 'Atalaia', en: 'Atalaia', gl: 'Atalaia' },
     lonjL: { es: 'Lonja en vivo', en: 'Live fish market', gl: 'Lonxa en vivo' },
     musL: { es: 'Música gallega', en: 'Galician music', gl: 'Música galega' },
     cluL: { es: 'Club de Huéspedes', en: 'Guest Club', gl: 'Club de Hóspedes' },
@@ -608,7 +608,7 @@ function pieEnlacesHtml(lang: Lang): string {
   const P = 'style="max-width:44rem;margin:0 auto 0.4rem;padding:0 1.5rem;font-family:Georgia,\'Times New Roman\',serif;font-size:0.8rem;color:#5a6a7c;line-height:1.9;text-align:center;"';
   const items: Record<Lang, [string, string][]> = {
     es: [
-      ['', 'Inicio'], ['puente', 'Puente de Mando'], ['planificador', 'Planificador'],
+      ['', 'Inicio'], ['puente', 'Puente de Mando'], ['planificador', 'Atalaia'],
       ['bitacora', 'Bitácora'], ['lonja', 'Lonja en vivo'], ['gastronomia', 'Gastronomía'],
       ['gastronomia/ribeira', 'Dónde comer en Ribeira'],
       ['vinos', 'Índice G · Guía de vinos'], ['musica', 'Música gallega'],
@@ -616,7 +616,7 @@ function pieEnlacesHtml(lang: Lang): string {
       ['legal', 'Aviso legal'], ['condiciones', 'Condiciones'],
     ],
     en: [
-      ['', 'Home'], ['puente', 'Bridge Deck'], ['planificador', 'Planner'],
+      ['', 'Home'], ['puente', 'Bridge Deck'], ['planificador', 'Atalaia'],
       ['bitacora', 'Logbook'], ['lonja', 'Live fish market'], ['gastronomia', 'Gastronomy'],
       ['gastronomia/ribeira', 'Where to eat in Ribeira'],
       ['vinos', 'Índice G · Wine guide'], ['musica', 'Galician music'],
@@ -624,7 +624,7 @@ function pieEnlacesHtml(lang: Lang): string {
       ['legal', 'Legal notice'], ['condiciones', 'Booking conditions'],
     ],
     gl: [
-      ['', 'Inicio'], ['puente', 'Ponte de Mando'], ['planificador', 'Planificador'],
+      ['', 'Inicio'], ['puente', 'Ponte de Mando'], ['planificador', 'Atalaia'],
       ['bitacora', 'Bitácora'], ['lonja', 'Lonxa en vivo'], ['gastronomia', 'Gastronomía'],
       ['gastronomia/ribeira', 'Onde comer en Ribeira'],
       ['vinos', 'Índice G · Guía de viños'], ['musica', 'Música galega'],

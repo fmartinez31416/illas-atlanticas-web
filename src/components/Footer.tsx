@@ -227,7 +227,7 @@ export function Footer({ onOpenLegal }: FooterProps) {
               </li>
               <li>
                 <a href="/planificador" className="hover:text-amber-200 transition-colors">
-                  {t("Planificador de viajes")}
+                  Atalaia
                 </a>
               </li>
               <li>
