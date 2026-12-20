@@ -1082,6 +1082,47 @@ Un índice no sustituye a una comida en la barra del puerto. Pero al menos, ante
 
 Fuentes: reseñas públicas de Google, TripAdvisor, TheFork, Facebook, GastroRanking, Carta.menu, Guía Repsol, Guía Michelin, Turismo Ribeira, Turismo de Galicia, Páxinas Galegas y La Voz de Galicia (extracción del 17 de octubre de 2026); verificación directa del propietario. Modelo v1.3, publicado el 18 de octubre de 2026.`,
   },
+  {
+    id: '24',
+    slug: 'uva-que-vino-a-pie',
+    category: 'Tratado de Producto & Lonja',
+    title: 'La uva que vino a pie',
+    excerpt: 'De Cluny a Armenteira, de Paradisus al Umia: la historia del albariño entre la leyenda de los monjes, el documento real y la brisa del Atlántico.',
+    readTime: '6 min de lectura',
+    date: 'Diciembre 2026',
+    author: 'Cuaderno Atlántico',
+    tags: ['Albariño', 'Rías Baixas', 'Historia'],
+    featured: false,
+    cover: 'https://illasatlanticasatico.es/laminas/uva-que-vino-a-pie_v.webp',
+    coverSquare: 'https://illasatlanticasatico.es/laminas/uva-que-vino-a-pie_c.webp',
+    content: `Quien bebe albariño en Galicia suele oír la misma historia con la primera copa: que la uva no nació aquí, que la trajeron los monjes. La historia es preciosa, y como todas las historias preciosas, es mitad verdad, mitad niebla. Las dos mitades merecen contarse por separado — y por su orden.
+
+## La leyenda
+
+Todo empieza en el Camino. En los siglos XI y XII, la ruta jacobea era la gran carretera de Europa, y por ella bajaban hacia Compostela gentes, mercancías y órdenes religiosas. La leyenda dice que los monjes de Cluny trajeron desde Francia las primeras cepas de albariño, y que los cistercienses — los monjes blancos, llegados tras ellos — las criaron y perfeccionaron en el valle del Salnés. El epicentro de la tradición es el monasterio de Santa María de Armenteira, fundado en 1150 en las faldas del monte Castrove por el noble gallego Ero, y adscrito al Císter en 1162.
+
+Armenteira guarda, además, la leyenda más hermosa del románico gallego: la del propio Ero, que cansado del mundo pidió a la Virgen que le mostrara cómo era el Paraíso. Un día, en el monte, quedó prendado del canto de un pájaro; cuando volvió al monasterio, nadie lo reconocía: habían pasado trescientos años. Alfonso X el Sabio la cantó en sus Cantigas. Un monasterio que produce dos leyendas a la vez es un monasterio que da buen vino, o que al menos sabe contarlo.
+
+## La ciencia
+
+La genética, más sobria, ha respondido lo que la leyenda dejaba en suspenso. Los estudios de ADN de las últimas décadas sitúan la familia del albariño en el noroeste ibérico: una variedad atlántica y antigua, emparentada con las uvas del norte de Portugal — no un trasplante medieval traído a pie desde Borgoña. Hasta el nombre es local: *albar*, blanco, luminoso, como la uva que madura a la luz del Atlántico.
+
+La ciencia no desmonta la leyenda: la completa. Quizá los monjes no trajeron la uva, pero sí la orden. La disciplina cisterciense convertía eriales en viñedo, seleccionaba las mejores cepas y llevaba cuentas de todo; sin los monasterios, el albariño habría quedado en uva de huerta, mezclada en parras de sombra. La leyenda yerra el origen y acierta el espíritu.
+
+## El documento
+
+Y hay un lugar donde la historia deja de ser cuento y asoma en pergamino. El 30 de abril de 1165, el rey Fernando II de León —el gran protector de Compostela y del Císter— donó al monasterio de Armenteira una heredad llamada **Paradisus**, situada en Santa María de Portas, a orillas del río Umia. Allí establecieron los monjes una explotación agrícola: la **Granxa Paraíso**, cuyo nombre ha llegado hasta hoy. Ciento ochenta años después, en 1347, los monjes la aforaron: cedieron la granja en foro —la cesión a largo plazo a cambio de renta que fue durante siglos la arquitectura legal del campo gallego— a vecinos de la parroquia vecina de Lantaño, incluyéndoles los derechos sobre las aguas del Umia que lindaban con la finca.
+
+Esa cesión es el mecanismo exacto por el que el saber vitícola salió del claustro y pasó a los campesinos de la comarca, extendiéndose por las riberas del Umia y del Salnés. Conviene decirlo con honestidad: ningún documento llama a Paradisus «reserva del albariño» — ese título es licencia de narradores de vino, que cosen el pergamino real a la leyenda para que todo encaje. El pergamino es real; la licencia, no. Y el Paraíso existe: está junto al Umia, en Portas, a un paso del país del albariño.
+
+## El mar
+
+Aquí no hay discusión posible: el albariño es un vino de costa. Las viñas del valle del Salnés crecen en laderas que bajan hacia la ría de Arousa, a pocos kilómetros del Atlántico, barridas por vientos cargados de sal. El salitre se posa en la piel de la uva y deja en el vino su firma: esa punta mineral, ese recuerdo de brisa, ese final que sabe a piedra mojada. Es la influencia del mar, que no es metáfora de sumiller: es geografía.
+
+Por eso la parra gallega se cría en alto, en emparrados que la separan del suelo húmedo y la dejan respirar la brisa — el paisaje del Salnés es un toldo verde sobre columnas de granito. Las rías hacen de regulador térmico: suavizan el verano, templan el invierno y alargan la maduración de una uva que no tiene prisa. El resultado es ese equilibrio raro entre acidez vivaz y cuerpo amable que ha hecho del albariño el gran vino blanco atlántico de la península.
+
+Quien bebe la copa y cierra los ojos puede saborearlo todo: la abadía de piedra, el pergamino de Paradisus, la brisa salina y el granito. La leyenda, el documento y el mar, en ese orden. Y a quien quiera comprobarlo en persona, la guía del vino gallego de la casa — 171 vinos de las cinco denominaciones — está a un paso: [la guía](/vinos).`,
+  },
 ];
 
 // --- Traducciones (ES fuente de verdad) ---
@@ -1111,6 +1152,7 @@ export const FOOTERS: Record<string, string> = {
   '7': 'Este artículo describe la casa por dentro; la única forma de comprobar que no exagera es dormir en ella. Las vistas no se describen dos veces: se comprueban.',
   '8': 'Por la noche, desde la terraza, se ven dos faros de la bocana: Sálvora, delante, y Ons al fondo. Corrubedo queda para el mirador de A Pedra da Ra — y para quien navega.',
   '9': 'El Índice puntúa con matemáticas; el paladar puntúa con la cena. Duerme en la casa y somete el ranking a prueba en persona: los 27 locales están a un paseo o a un paseo en coche.',
+  '24': "La copa no miente: bebe el albariño y sabrás a qué sabe la niebla del Salnés.",
 };
 
 export const REL: Record<string, string> = {
@@ -1136,6 +1178,7 @@ export const REL: Record<string, string> = {
   '22': "### Para seguir leyendo\n\n- [**la mariscada de invierno en la ría de Arousa**](/bitacora/mariscada-invierno-ria-arousa)\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)\n- [**dónde comer en Aguiño**](/gastronomia)",
   '23': "### Para seguir leyendo\n\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)\n- [**Corrubedo en invierno**](/bitacora/corrubedo-en-invierno)\n- [**la ilusión de la línea recta**](/bitacora/la-ilusion-de-la-linea-recta-cartografia-aguiño-a-lanzada)\n- [**la mariscada de invierno en la ría de Arousa**](/bitacora/mariscada-invierno-ria-arousa)\n- [**la guía del vino de Galicia**](/vinos)",
   'la-falacia-del-mapa-del-tiempo-microclima-aguiño': "### Para seguir leyendo\n\n- [**la casa que lee el mar**](/bitacora/casa-lee-el-mar-ingenieria-interna-alojamiento-salvora)\n- [**la ilusión de la línea recta**](/bitacora/la-ilusion-de-la-linea-recta-cartografia-aguiño-a-lanzada)",
+  '24': "### Para seguir leyendo\n\n- [**la guía del vino de Galicia**](/vinos)\n- [**la mariscada de invierno en la ría de Arousa**](/bitacora/mariscada-invierno-ria-arousa)\n- [**las dos orillas de la ría de Arousa**](/bitacora/dos-orillas-ria-arousa)\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)",
 };
 
 export function getArticles(lang: Lang): Article[] {
