@@ -596,4 +596,12 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://illasatlanticasatico.es/bitacora/indice-atlantico-como-puntuamos-gastronomia-barbanza" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://illasatlanticasatico.es/bitacora/indice-atlantico-como-puntuamos-gastronomia-barbanza" />
   </url>
+  <url>
+    <loc>https://illasatlanticasatico.es/bitacora/uva-que-vino-a-pie</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://illasatlanticasatico.es/bitacora/uva-que-vino-a-pie" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://illasatlanticasatico.es/bitacora/uva-que-vino-a-pie" />
+  </url>
 </urlset>
