@@ -13,7 +13,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 import { dirname, join } from 'node:path';
 
 import { PAGE_META, VIEW_META } from '../src/i18n/LangContext';
-import { ARTICLES } from '../src/data/articles';
+import { ARTICLES, REL } from '../src/data/articles';
 import { VINOS } from '../src/data/vinos';
 import { seoTitle, seoDescription, seoTitleConMarca } from '../src/utils/seo';
 import { bandaLabel } from '../src/data/bandasG';
@@ -365,6 +365,29 @@ for (const view of VIEWS) {
 
 // 3. Artículos: solo ES como canónico; las rutas /en/ y /gl/ sirven el MISMO html
 //    (contenido ES — getArticles cae al ES) con canonical hacia la URL ES.
+
+/** Enlaces «Para seguir leyendo» del artículo como HTML estático: la malla interna
+ *  artículo→artículo debe ser rastreable SIN JavaScript (REGRESO 19-dic: los bloques
+ *  related solo vivían en React y el rastreador veía 0 enlaces de artículo a artículo). */
+function relHtml(artId: string): string {
+  const md = REL[artId];
+  if (!md) return '';
+  const items: string[] = [];
+  for (const linea of md.split('\n')) {
+    const m = linea.trim().match(/^-\s*\[([^\]]+)\]\(([^)]+)\)/);
+    if (!m) continue;
+    const ancla = m[1].replace(/\*\*/g, '').trim();
+    const ruta = m[2];
+    if (!ancla || !ruta.startsWith('/')) continue;
+    items.push(`<li><a href="${esc(ruta)}" style="color:#1A3A5C;text-decoration:underline;">${esc(ancla)}</a></li>`);
+  }
+  if (items.length === 0) return '';
+  return `<section style="max-width:44rem;margin:2rem auto 0;padding:0 1.5rem;font-family:Georgia,'Times New Roman',serif;">
+<h2 style="font-size:1.25rem;color:#1A3A5C;margin:0 0 0.5rem;">Para seguir leyendo</h2>
+<ul style="list-style:none;margin:0;padding:0;font-size:0.95rem;color:#3a4a5c;line-height:1.9;">${items.join('')}</ul>
+</section>`;
+}
+
 for (const art of ARTICLES) {
   if (!art.slug) continue;
   const path = `bitacora/${art.slug}`;
@@ -379,6 +402,7 @@ for (const art of ARTICLES) {
       description: seoDescription(art.excerpt),
       h1: art.title,
       intro: art.excerpt,
+      cuerpo: relHtml(art.id),
       alternates: alts,
       breadcrumb: [
         { name: 'Illas Atlánticas Ático', url: `${BASE}/` },
