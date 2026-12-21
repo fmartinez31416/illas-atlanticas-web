@@ -212,6 +212,34 @@ function articleLd(p: Pagina): string {
     </script>`;
 }
 
+/** Blog (listado de /bitacora): fechas legibles por máquina y enlaces a los artículos ES canónicos. */
+function blogLd(p: Pagina): string {
+  const posts = ARTICLES.filter((a) => a.slug)
+    .map((a) => {
+      const iso = fechaISO(a.date ?? '');
+      const fecha = iso ? `,\n          "datePublished": "${iso}"` : '';
+      return `        {
+          "@type": "BlogPosting",
+          "headline": "${esc(a.title)}",
+          "url": "${urlDe('es', `bitacora/${a.slug}`)}",
+          "author": { "@type": "Organization", "name": "Cuaderno Atlántico" }${fecha}
+        }`;
+    })
+    .join(',\n');
+  return `    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Blog",
+      "name": "Cuaderno de Bitácora",
+      "url": "${p.url}",
+      "inLanguage": "${p.lang}",
+      "blogPost": [
+${posts}
+      ]
+    }
+    </script>`;
+}
+
 function urlDe(lang: Lang, path: string): string {
   const pref = LANG_URL[lang];
   if (!path) return `${BASE}/${pref ? pref + '/' : ''}`;
@@ -357,7 +385,7 @@ for (const view of VIEWS) {
       ],
       cuerpo: cuerpoVista(lang, view.key ?? ''),
       article: GUÍAS_CON_ARTICLE.has(view.path)
-        ? { headline: meta.title, description: meta.description, author: 'Cuaderno Atlántico', datePublished: '2026-09-07' }
+        ? { headline: meta.title, description: meta.description, author: 'Cuaderno Atlántico' }
         : undefined,
     });
   }
@@ -413,7 +441,7 @@ for (const art of ARTICLES) {
         headline: art.title,
         description: art.excerpt,
         author: art.author ?? 'Cuaderno Atlántico',
-        datePublished: fechaISO(art.date) ?? '2026-09-07',
+        datePublished: fechaISO(art.date),
       },
     });
   }
@@ -750,7 +778,7 @@ for (const p of paginas) {
   // MENOS la portada (que ya lo trae en su chunk original de index.html)
   html = html.replace(
     '</head>',
-    `${p.article ? articleLd(p) + '\n' : ''}${(p.url === `${BASE}/en/` || p.url === `${BASE}/gl/`) ? productLd(p) + '\n' : ''}${p.url === `${BASE}/` ? '' : orgLd()}${p.archivo.endsWith('/vinos/index.html') ? itemListLd() + productVinosLd(p) : ''}\n  </head>`,
+    `${p.article ? articleLd(p) + '\n' : ''}${(p.url === `${BASE}/en/` || p.url === `${BASE}/gl/`) ? productLd(p) + '\n' : ''}${p.url === `${BASE}/` ? '' : orgLd()}${p.archivo.endsWith('/bitacora/index.html') ? blogLd(p) + '\n' : ''}${p.archivo.endsWith('/vinos/index.html') ? itemListLd() + productVinosLd(p) : ''}\n  </head>`,
   );
   mkdirSync(dirname(p.archivo), { recursive: true });
   writeFileSync(p.archivo, html);
