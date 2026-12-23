@@ -84,7 +84,9 @@ De Corrubedo en invierno ya dejamos crónica aparte: la duna y las lagunas piden
 
 Illas Atlánticas Ático está en la orilla norte, en Aguiño: frente a la ría y, al fondo, el Atlántico abierto donde asoman Sálvora y Ons. Desde ahí, el Barbanza se recorre a pie y O Salnés se gana rodeando la ría; de noche, los faros de la boca marcan la salida al Atlántico. Elegir orilla es elegir ritmo; esta casa ya ha elegido el suyo.
 
-*Fuentes: DOG / Consellería do Mar (vedas y planes de explotación); Xunta de Galicia — Parque Natural de Corrubedo (Decreto 139/1992, de 5 de junio, y ficha Ramsar 598); turismo.gal; prensa (lonja de Ribeira, puerto de bajura); medición propia de precios, noviembre de 2026.*`
+*Fuentes: DOG / Consellería do Mar (vedas y planes de explotación); Xunta de Galicia — Parque Natural de Corrubedo (Decreto 139/1992, de 5 de junio, y ficha Ramsar 598); turismo.gal; prensa (lonja de Ribeira, puerto de bajura); medición propia de precios, noviembre de 2026.*
+
+**Sigue leyendo:** [la guía gastronómica de la comarca](/gastronomia) y [la guía de Aguiño y las islas](/bitacora/guia-aguino-parque-nacional-illas-atlanticas). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`
   },
   {
     id: '21',
@@ -141,7 +143,9 @@ Una escapada gastronómica gana sentido cuando deja espacio para pasear. La play
 
 En **Illas Atlánticas Ático**, la lonja de percebes y marisco queda a 350 metros. Su cercanía ayuda a entender ese vínculo con el mar, aunque no implica venta directa al público.
 
-Después de comer, los 230 m² del ático, la chimenea y la terraza frente al puerto, con vistas a Sálvora, ofrecen otro ritmo para la tarde. Puedes conocer el alojamiento y organizar tu reserva directa con Fernando en **illasatlanticasatico.es**. La mejor mariscada de invierno empieza preguntando qué merece la pena hoy.`,
+Después de comer, los 230 m² del ático, la chimenea y la terraza frente al puerto, con vistas a Sálvora, ofrecen otro ritmo para la tarde. Puedes conocer el alojamiento y organizar tu reserva directa con Fernando en **illasatlanticasatico.es**. La mejor mariscada de invierno empieza preguntando qué merece la pena hoy.
+
+**Sigue leyendo:** [qué pedir en cada local de la comarca](/gastronomia) y [la subasta de la lonja en vivo](/lonja). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`,
   },
 
   {
@@ -210,7 +214,9 @@ Con las manos, un martillo pequeño o una pinza de marisco, y todo el tiempo del
 
 La ruta completa desde el ático cabe en una mañana tranquila: plaza de Abastos de Ribeira para elegir la pieza, vuelta por la carretera de la costa con la ría a un lado, cocción sin prisa en casa y mesa puesta frente al agua. Si el día acompaña, la sobremesa se alarga hasta que el sol cae detrás de Sálvora.
 
-La centolla de invierno es una de las razones por las que Aguiño, en los meses fríos, se disfruta más que en verano. Y en casa, con la ría delante, el plan se redondea solo.`,
+La centolla de invierno es una de las razones por las que Aguiño, en los meses fríos, se disfruta más que en verano. Y en casa, con la ría delante, el plan se redondea solo.
+
+**Sigue leyendo:** [dónde comer centolla en Ribeira](/gastronomia) y [los precios de la lonja en vivo](/lonja). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`,
   },
   {
     id: '20',
@@ -260,7 +266,9 @@ La visita empieza en el Centro de Recepción de Visitantes Casa da Costa, en Lug
 
 Las dos playas del parque, A Ladeira y O Vilar —esta última de más de tres kilómetros—, miran al océano abierto y no a la ría: en invierno son paseos de arena y oleaje más que de baño. En la punta del cabo, sobre un entorno rocoso, está el faro de Corrubedo, desde el que se observan las dunas; se llega en coche por la carretera que sube al cabo. No se ve desde Aguiño: forma parte de la visita, no del paisaje de la casa.
 
-*Fuentes: Patrimonio Natural de Galicia — Complexo dunar de Corrubedo e lagoas de Carregal e Vixán (patrimonionatural.xunta.gal); Turismo de Galicia — Faro Cabo Corrubedo; Turismo de Galicia — Parques naturales: Complexo dunar de Corrubedo; Ramsar — Complejo de Corrubedo (sitio 598).*`
+*Fuentes: Patrimonio Natural de Galicia — Complexo dunar de Corrubedo e lagoas de Carregal e Vixán (patrimonionatural.xunta.gal); Turismo de Galicia — Faro Cabo Corrubedo; Turismo de Galicia — Parques naturales: Complexo dunar de Corrubedo; Ramsar — Complejo de Corrubedo (sitio 598).*
+
+**Sigue leyendo:** [la guía de Aguiño y las islas](/bitacora/guia-aguino-parque-nacional-illas-atlanticas) y [planifica la escapada con Atalaia](/planificador). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`
   },
   {
     id: '18',
@@ -288,7 +296,9 @@ La casa tiene 230 m²: tres dormitorios —dos con baño en suite—, salón con
 Cómo se alquila
 Reserva directa en [illasatlanticasatico.es](https://illasatlanticasatico.es): noviembre desde 95 € la noche, y las estancias largas de invierno tienen descuento. Hay un código de descuento que no publicamos aquí: lo da Nía, la anfitriona digital del chat de la web, a quien se lo pide. Y si encuentras la casa más barata en un portal oficial, se iguala el precio y se añade un 5 % de descuento.
 
-*Fuentes: datos verificados con Fernando Martínez, propietario: distancias (mar a 20 m, lonja a 350 m, Ribeira a 10 min), vistas de cada estancia (la lonja y la descarga del marisco se ven desde la casa) y condiciones del código. Precios de noviembre de 2026 según el motor de reserva.*`
+*Fuentes: datos verificados con Fernando Martínez, propietario: distancias (mar a 20 m, lonja a 350 m, Ribeira a 10 min), vistas de cada estancia (la lonja y la descarga del marisco se ven desde la casa) y condiciones del código. Precios de noviembre de 2026 según el motor de reserva.*
+
+**Sigue leyendo:** [Atalaia, el planificador para el huésped](/planificador) y [volver a tener equipo](/bitacora/volver-a-tener-equipo). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`
   },
   {
     id: '17',
@@ -313,7 +323,9 @@ Lo que nunca me imaginé ni esperaba era volver a tener un equipo. En este caso,
 
 Así que, si te ves en una situación como la mía, que sepas que hay esperanza. Se instala en un VPS o en tu ordenador, se conecta a un LLM o a varios, porque cada trabajo requiere distintos modelos, o es recomendable hacerlo así. El precio, con DeepSeek en mi caso y Claude en momentos puntuales, difícilmente supera los 4 euros en un día de trabajo intenso. De momento no cotiza a la Seguridad Social, no tiene vacaciones, no genera pasivos y está constantemente actualizándose y aprendiendo.
 
-Algunos ven una amenaza en la IA. Para mí ha sido una oportunidad, y estoy encantado. Si alguno tiene dudas, estaré encantado de ayudarlo. Y no me sustituye: me complementa, me ayuda, me enseña y hasta me hace reír.`
+Algunos ven una amenaza en la IA. Para mí ha sido una oportunidad, y estoy encantado. Si alguno tiene dudas, estaré encantado de ayudarlo. Y no me sustituye: me complementa, me ayuda, me enseña y hasta me hace reír.
+
+**Sigue leyendo:** [el club de huéspedes](/club) y [escribir en Aguiño](/bitacora/escribir-en-aguino). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`
   },
   {
     id: '16',
@@ -376,7 +388,9 @@ La casa se reserva directa por nuestra web, sin comisiones de plataforma: señal
 
 Si buscas mar auténtico, marisco del día y una casa espaciosa con vistas a las islas, reserva directa y ahorra la comisión de las plataformas. Si quieres playa abierta, mira Corrubedo. Si quieres ciudad con paseo, Ribeira centro. Los tres están a diez minutos de distancia entre sí — que es otra manera de decir que desde cualquiera de ellos, la ría es tuya.
 
-*Fuentes: datos de la propia casa y del entorno publicados en illasatlanticasatico.es; Parque Nacional Marítimo-Terrestre de las Islas Atlánticas de Galicia.*`
+*Fuentes: datos de la propia casa y del entorno publicados en illasatlanticasatico.es; Parque Nacional Marítimo-Terrestre de las Islas Atlánticas de Galicia.*
+
+**Sigue leyendo:** [dónde comer en Ribeira](/gastronomia) y [la lonja y sus horarios](/lonja). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`
   },
   {
     id: '14',
@@ -429,7 +443,9 @@ Dentro hay dos senderos principales y una ruta circular de unos tres kilómetros
 
 Cortegada no es una isla abandonada. Es una isla que fue abandonada y volvió a crecer. Entre las piedras de las casas y las copas de los laureles hay una lección poco habitual en el turismo de islas: a veces la naturaleza no necesita que la ayuden, solo que la dejen.
 
-*Fuentes: Wikipedia (en), «Cortegada Island»; Parque Nacional Marítimo-Terrestre de las Islas Atlánticas de Galicia, información oficial; Ley 15/2002, de 1 de julio, de creación del Parque Nacional; Turismo de Galicia, ficha oficial de la isla de Cortegada.*`
+*Fuentes: Wikipedia (en), «Cortegada Island»; Parque Nacional Marítimo-Terrestre de las Islas Atlánticas de Galicia, información oficial; Ley 15/2002, de 1 de julio, de creación del Parque Nacional; Turismo de Galicia, ficha oficial de la isla de Cortegada.*
+
+**Sigue leyendo:** [la guía de las islas](/bitacora/guia-aguino-parque-nacional-illas-atlanticas) y [planifica la visita](/planificador). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`
   },
   {
     id: '15',
@@ -480,7 +496,9 @@ La historia moderna explica su aspecto actual. El Estado expropió Sálvora a lo
 
 La sirena sigue allí, mirando a la ría que trajo navegantes, salazoneros y visitantes. Una isla que fue fábrica, pazo y parque nacional conserva en su orilla una figura de piedra que dice lo que no está en los papeles: que la memoria de un lugar también se fabrica, y que a veces dura más que sus edificios.
 
-*Fuentes: Parque Nacional Marítimo-Terrestre de las Islas Atlánticas de Galicia, «Historia y Patrimonio de Sálvora» (illasatlanticas.gal); Turismo de Galicia, ficha «Pazo de Sálvora» (turismo.gal); Decreto 49/2018, de 26 de abril, por el que se declara bien de interés cultural el archipiélago de Sálvora con la categoría de paisaje cultural (DOG núm. 95, 21/05/2018); Wikipedia, «Isla de Sálvora», para la reforma de 1960 y la taberna convertida en capilla; placa de la escultura de la Sirena de Sálvora.*`
+*Fuentes: Parque Nacional Marítimo-Terrestre de las Islas Atlánticas de Galicia, «Historia y Patrimonio de Sálvora» (illasatlanticas.gal); Turismo de Galicia, ficha «Pazo de Sálvora» (turismo.gal); Decreto 49/2018, de 26 de abril, por el que se declara bien de interés cultural el archipiélago de Sálvora con la categoría de paisaje cultural (DOG núm. 95, 21/05/2018); Wikipedia, «Isla de Sálvora», para la reforma de 1960 y la taberna convertida en capilla; placa de la escultura de la Sirena de Sálvora.*
+
+**Sigue leyendo:** [el naufragio del Santa Isabel](/bitacora/salvora-tragedia-santa-isabel-parque-nacional) y [la lonja de Aguiño](/lonja). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`
   },
   {
     id: '12',
@@ -535,7 +553,9 @@ En 2019 el Proyecto Cíes, con participación de la Armada y de investigadores c
 
 El valor de esta historia no está en el oro. Está en el método: una tradición repetida durante generaciones, un documento que la corrige y un archivo que dice la verdad sobre un barco vacío. El galeón de las Cíes es, por ahora, un yacimiento sin localizar y una lección de rigor. Mientras no aparezca, lo único que puede afirmarse con fuente es lo que los papeles dicen: que el mar se tragó un navío de 501 toneladas, treinta cañones y casi nada dentro; y que la riqueza que le atribuyeron sirvió, primero, para tapar un botín pobre y, después, para vender leyendas.
 
-*Fuentes: Ramón Patiño, «Los Tesoros de Rande» (2014); Ramón Patiño y Yago Abilleira, investigación recogida por ABC (2014); Revista General de Marina, diciembre de 2019; Proyecto Cíes (2019), dirección de Xurxo Constela Doce, Armada y equipo civil; guía de arqueología subacuática del Parque Nacional das Illas Atlánticas (illasatlanticas.gal); historiografía local sobre el monasterio de San Estevo.*`
+*Fuentes: Ramón Patiño, «Los Tesoros de Rande» (2014); Ramón Patiño y Yago Abilleira, investigación recogida por ABC (2014); Revista General de Marina, diciembre de 2019; Proyecto Cíes (2019), dirección de Xurxo Constela Doce, Armada y equipo civil; guía de arqueología subacuática del Parque Nacional das Illas Atlánticas (illasatlanticas.gal); historiografía local sobre el monasterio de San Estevo.*
+
+**Sigue leyendo:** [Julio César en las Cíes](/bitacora/julio-cesar-cies-leyenda-herminios) y [la guía del parque nacional](/bitacora/guia-aguino-parque-nacional-illas-atlanticas). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`
   },
   {
     id: '13',
@@ -582,7 +602,9 @@ La costa occidental no es una playa y no se recorre como tal. Se llega por los s
 
 El Buraco ya no ruge como antes, porque el derrumbe le tapó parte de la garganta. Pero el lugar sigue enseñando lo mismo: que el mar trabaja despacio, sin testigos, y que hay sitios donde el único gesto sensato es mirar desde la orilla.
 
-*Fuentes: Parque Nacional Marítimo-Terrestre das Illas Atlánticas de Galicia, ficha «Buraco do Inferno» y Guía geológica del Parque (R. Rodríguez Fernández), illasatlanticas.gal; Turismo de Galicia, «O Buraco do Inferno (The Hell Hole)», blog oficial, 2021; GCiencia, «Buraco do Inferno, a forza do mar en estado puro», 2023; Incipit-CSIC, «Ons: una isla habitada»; tradición oral de la isla de Ons, recogida en las fuentes citadas.*`
+*Fuentes: Parque Nacional Marítimo-Terrestre das Illas Atlánticas de Galicia, ficha «Buraco do Inferno» y Guía geológica del Parque (R. Rodríguez Fernández), illasatlanticas.gal; Turismo de Galicia, «O Buraco do Inferno (The Hell Hole)», blog oficial, 2021; GCiencia, «Buraco do Inferno, a forza do mar en estado puro», 2023; Incipit-CSIC, «Ons: una isla habitada»; tradición oral de la isla de Ons, recogida en las fuentes citadas.*
+
+**Sigue leyendo:** [Cortegada, la isla del lauredal](/bitacora/cortegada-isla-rey-lauredal-europa) y [la guía de las islas](/bitacora/guia-aguino-parque-nacional-illas-atlanticas). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`
   },
   {
     id: '10',
@@ -632,7 +654,9 @@ A la sepultura se llega a pie, con la marea en su hora, y conviene ir con calzad
 
 La sepultura está vacía y no hay inscripción que nombre a su ocupante. Todo lo que sabemos de él —crego o abade, eremita o monje de un monasterio que el mar se llevó— procede de un nombre popular y de una tradición contada al oído. La piedra, en cambio, no discute: sigue ahí, con su hueco de cuerpo humano, esperando la marea.
 
-*Fuentes: Guía geológica del Parque Nacional de las Islas Atlánticas de Galicia (Xunta de Galicia, itinerario de Ons); Turismo Rías Baixas (Diputación de Pontevedra); Naviera Mar de Ons; tradición oral de Ons recogida por Álvaro das Casas (1934).*`
+*Fuentes: Guía geológica del Parque Nacional de las Islas Atlánticas de Galicia (Xunta de Galicia, itinerario de Ons); Turismo Rías Baixas (Diputación de Pontevedra); Naviera Mar de Ons; tradición oral de Ons recogida por Álvaro das Casas (1934).*
+
+**Sigue leyendo:** [O Buraco do Inferno](/bitacora/buraco-do-inferno-furna-ons) y [la guía de Ons y las Cíes](/bitacora/guia-aguino-parque-nacional-illas-atlanticas). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`
   },
   {
     id: '11',
@@ -685,7 +709,9 @@ Las Cíes son tres islas: la del Norte o del Faro, con Monteagudo; la del Medio 
 
 Quien suba a Monteagudo y mire al sur verá el canal, San Martiño y, detrás, la ría. No encontrará trirremes varados ni campamentos romanos. Encontrará el escenario exacto de una historia que se contó primero en griego, luego en la prosa romántica de un erudito vigués y hoy en las guías de viaje. Que sea leyenda no la hace menos valiosa: la hace más interesante, porque obliga a distinguir lo que se sabe de lo que se quiere recordar.
 
-*Fuentes: Dión Casio, «Historia Romana», XXXVII, 52-53; Teodosio Vesteiro Torres, «Monografías de Vigo» (1878), «Los Herminios»; Concello de Vigo, ciclo «El enorme patrimonio cultural de las Cíes»; candidatura de las Cíes a Patrimonio Mundial (ciespatrimonio.vigo.org); Parque Nacional das Illas Atlánticas; Vigoé (octubre de 2024); Real Academia de la Historia, ficha de Teodosio Vesteiro Torres.*`
+*Fuentes: Dión Casio, «Historia Romana», XXXVII, 52-53; Teodosio Vesteiro Torres, «Monografías de Vigo» (1878), «Los Herminios»; Concello de Vigo, ciclo «El enorme patrimonio cultural de las Cíes»; candidatura de las Cíes a Patrimonio Mundial (ciespatrimonio.vigo.org); Parque Nacional das Illas Atlánticas; Vigoé (octubre de 2024); Real Academia de la Historia, ficha de Teodosio Vesteiro Torres.*
+
+**Sigue leyendo:** [los tesoros de Rande](/bitacora/tesoros-rande-drake-galeon-cies) y [la guía de las Cíes](/bitacora/guia-aguino-parque-nacional-illas-atlanticas). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`
   },
   {
     id: '1',
@@ -718,7 +744,9 @@ Botaron una humilde *dornilla* de madera sin cubierta impulsada únicamente a re
 
 La Real Sociedad de Salvamento de Náufragos condecoró a las remeras con la medalla de oro, reconociendo una de las mayores hazañas civiles en la historia de la marina mercante. Aquel suceso transformó la reglamentación de balizamiento y radiotelegrafía en las rías.
 
-En la actualidad, la Isla de Sálvora forma parte del **Parque Nacional Marítimo-Terrestre de las Islas Atlánticas de Galicia**. Sus arenales vírgenes, el faro centenario y sus roquedos son hoy un santuario biológico donde crían colonias protegidas de cormorán moñudo y nutria marina bajo un estricto régimen de visitas reguladas.`
+En la actualidad, la Isla de Sálvora forma parte del **Parque Nacional Marítimo-Terrestre de las Islas Atlánticas de Galicia**. Sus arenales vírgenes, el faro centenario y sus roquedos son hoy un santuario biológico donde crían colonias protegidas de cormorán moñudo y nutria marina bajo un estricto régimen de visitas reguladas.
+
+**Sigue leyendo:** [los faros de la boca de la ría](/bitacora/faros-boca-ria-salvora-corrubedo-ons) y [la sirena de Sálvora](/bitacora/sirena-salvora-leyenda-marino-o-almacen). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`
   },
   {
     id: '2',
@@ -753,7 +781,9 @@ Esta hidrografía convierte a **Aguiño en el puerto natural de acceso a Sálvor
 
 En carretera, salvar la ría exige bordearla en su totalidad: tomar la **autovía AG-11 (Autovía do Barbanza)** hasta Dodro/Padrón, cruzar el estuario del río Ulla por la AP-9 o Catoira, y descender hacia el sur por O Salnés.
 
-El trayecto real entre Aguiño y O Grove o A Lanzada se sitúa entre los **75 y 80 kilómetros efectivos de conducción** (55 a 65 minutos reales). Promocionar la orilla de enfrente como entorno inmediato es un error de bulto que ignora la identidad marina y bravía del Barbanza.`
+El trayecto real entre Aguiño y O Grove o A Lanzada se sitúa entre los **75 y 80 kilómetros efectivos de conducción** (55 a 65 minutos reales). Promocionar la orilla de enfrente como entorno inmediato es un error de bulto que ignora la identidad marina y bravía del Barbanza.
+
+**Sigue leyendo:** [Atalaia, el planificador](/planificador) y [la lonja en vivo](/lonja). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`
   },
   {
     id: '3',
@@ -785,7 +815,9 @@ En lonja se diferencian dos tipologías claras:
 La regla tradicional sentencia: *«Auga que ferve, percebes bota; auga que ferve, percebes fóra»*.
 1. **Salinidad:** Disolver exactamente entre **65 y 70 gramos de sal marina gruesa** por litro de agua dulce (o agua pura de mar).
 2. **Aromático:** Una única hoja de laurel seco de calidad por cada 2 litros.
-3. **Punto térmico:** Se introducen en ebullición viva; al recuperar el segundo hervor, se cronometran exactamente **60 segundos** y se retiran a una fuente cubierta con paño de lino para atemperar.`
+3. **Punto térmico:** Se introducen en ebullición viva; al recuperar el segundo hervor, se cronometran exactamente **60 segundos** y se retiran a una fuente cubierta con paño de lino para atemperar.
+
+**Sigue leyendo:** [cómo comer el percebe en la comarca](/gastronomia) y [la lonja de Aguiño](/lonja). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`
   },
   {
     id: '4',
@@ -818,7 +850,9 @@ El mejillón (*Mytilus galloprovincialis*) filtra hasta 8 litros de agua por hor
 1. **Mexilla:** Recolección de la cría en las rocas batidas de Sálvora y Aguiño.
 2. **Encordado:** Sujeción a cuerdas de 12 metros con malla de algodón biodegradable.
 3. **Desdoble:** A los seis meses, la piña de mejillón se reparte en nuevas cuerdas para garantizar un engorde uniforme.
-4. **Cosecha:** Tras 14-18 meses de maduración se extrae un bivalvo de carnosidad excepcional.`
+4. **Cosecha:** Tras 14-18 meses de maduración se extrae un bivalvo de carnosidad excepcional.
+
+**Sigue leyendo:** [la guía gastronómica](/gastronomia) y [la lonja](/lonja). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`
   },
 {
     id: 'la-falacia-del-mapa-del-tiempo-microclima-aguiño',
@@ -870,7 +904,9 @@ Por primera vez, los modelos algorítmicos confirman lo que la física local dem
 Comprender el microclima de Aguiño no es solo una curiosidad técnica; es una declaración de intenciones para quien visita este territorio. Renunciar a la tiranía del icono de lluvia en el móvil y aprender a leer las mareas, la brisa de la tarde y la visibilidad nítida hacia Sálvora y Ons es el primer paso para habitar la costa con autenticidad.
 
 Sentarse en la terraza frente a las bateas al atardecer, bajo un cielo abierto que los telediarios daban por perdido, es el mejor recordatorio de que en el Atlántico, la verdad meteorológica siempre la dicta el mar.
-    `
+    
+
+**Sigue leyendo:** [Atalaia, el planificador](/planificador) y [la trampa de A Lanzada](/bitacora/la-ilusion-de-la-linea-recta-cartografia-aguiño-a-lanzada). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`
   },
   {
     id: '6',
@@ -939,7 +975,9 @@ Verano: barcos a las islas en temporada, playas y la Festa do Percebe a finales 
 
 Los [faros de la bocana](/bitacora/faros-boca-ria-salvora-corrubedo-ons), el [oficio del percebe](/bitacora/percebe-bravura-rompiente-aguiño-tabla-salmuera), [Corrubedo en invierno](/bitacora/corrubedo-en-invierno) o [las dos orillas de la ría](/bitacora/dos-orillas-ria-arousa) tienen crónica propia en esta bitácora. La guía [Dónde comer en Aguiño](/gastronomia) revisa sitio a sitio la mesa del pueblo, con reseñas verificadas. Y para la mesa, [la guía del vino de Galicia](/vinos).
 
-*Fuentes: Parque Nacional das Illas Atlánticas (illasatlanticas.gal); Consellería do Mar — DOG (vedas y planes de explotación); Decreto 139/1992 (Parque Natural de Corrubedo); Concello de Ribeira; naviera Mar de Aguiño; observaciones del propietario (fuente primaria local).*`
+*Fuentes: Parque Nacional das Illas Atlánticas (illasatlanticas.gal); Consellería do Mar — DOG (vedas y planes de explotación); Decreto 139/1992 (Parque Natural de Corrubedo); Concello de Ribeira; naviera Mar de Aguiño; observaciones del propietario (fuente primaria local).*
+
+**Sigue leyendo:** [planifica con Atalaia](/planificador) y [Corrubedo en invierno](/bitacora/corrubedo-en-invierno). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`
   },
   {
     id: '7',
@@ -988,7 +1026,9 @@ Desde la terraza no se ve nada de esto. Esa es la idea.
 
 ### Lo que el huésped ve
 
-Al final, el huésped solo ve la terraza, el mar y Sálvora al fondo. Que no vea el resto es la señal de que el sistema funciona. El mar se lee; la casa lo traduce.`
+Al final, el huésped solo ve la terraza, el mar y Sálvora al fondo. Que no vea el resto es la señal de que el sistema funciona. El mar se lee; la casa lo traduce.
+
+**Sigue leyendo:** [la guía del alquiler vacacional en Ribeira](/bitacora/alquiler-vacacional-ribeira) y [la guía gastronómica](/gastronomia). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`
   },
   {
     id: '8',
@@ -1033,7 +1073,9 @@ No hace falta barco: en una noche despejada, desde la terraza de la casa se dist
 
 El mejor momento es la primera hora tras la puesta de sol, cuando el cielo aún conserva luz y las linternas ya han encendido. Un té en la terraza y los faros contando sus destellos: la manera más barata y más antigua de entender este mar.
 
-**Para seguir leyendo:** [Los Viajes de Margalliver — Ruta en coche por las Rías Baixas en 7 días](https://losviajesdemargalliver.com/ruta-en-coche-por-las-rias-baixas-en-7-dias/), un road trip por las rías con etapa por el Barbanza y Corrubedo.`,
+**Para seguir leyendo:** [Los Viajes de Margalliver — Ruta en coche por las Rías Baixas en 7 días](https://losviajesdemargalliver.com/ruta-en-coche-por-las-rias-baixas-en-7-dias/), un road trip por las rías con etapa por el Barbanza y Corrubedo.
+
+**Sigue leyendo:** [el naufragio del Santa Isabel](/bitacora/salvora-tragedia-santa-isabel-parque-nacional) y [la guía del parque](/bitacora/guia-aguino-parque-nacional-illas-atlanticas). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`,
   },
   {
     id: '9',
@@ -1080,7 +1122,9 @@ Las fórmulas completas, la tabla de fiabilidades de las catorce fuentes y la li
 
 Un índice no sustituye a una comida en la barra del puerto. Pero al menos, antes de sentarse, el huésped sabe exactamente por qué aparece cada local donde aparece — y qué confianza merece el número. Eso, en una ría donde la despensa es de verdad, es lo mínimo.
 
-Fuentes: reseñas públicas de Google, TripAdvisor, TheFork, Facebook, GastroRanking, Carta.menu, Guía Repsol, Guía Michelin, Turismo Ribeira, Turismo de Galicia, Páxinas Galegas y La Voz de Galicia (extracción del 17 de octubre de 2026); verificación directa del propietario. Modelo v1.3, publicado el 18 de octubre de 2026.`,
+Fuentes: reseñas públicas de Google, TripAdvisor, TheFork, Facebook, GastroRanking, Carta.menu, Guía Repsol, Guía Michelin, Turismo Ribeira, Turismo de Galicia, Páxinas Galegas y La Voz de Galicia (extracción del 17 de octubre de 2026); verificación directa del propietario. Modelo v1.3, publicado el 18 de octubre de 2026.
+
+**Sigue leyendo:** [la guía gastronómica completa](/gastronomia) y [el Índice G de vinos de Galicia](/vinos). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`,
   },
   {
     id: '24',
@@ -1121,7 +1165,9 @@ Aquí no hay discusión posible: el albariño es un vino de costa. Las viñas de
 
 Por eso la parra gallega se cría en alto, en emparrados que la separan del suelo húmedo y la dejan respirar la brisa — el paisaje del Salnés es un toldo verde sobre columnas de granito. Las rías hacen de regulador térmico: suavizan el verano, templan el invierno y alargan la maduración de una uva que no tiene prisa. El resultado es ese equilibrio raro entre acidez vivaz y cuerpo amable que ha hecho del albariño el gran vino blanco atlántico de la península.
 
-Quien bebe la copa y cierra los ojos puede saborearlo todo: la abadía de piedra, el pergamino de Paradisus, la brisa salina y el granito. La leyenda, el documento y el mar, en ese orden. Y a quien quiera comprobarlo en persona, la guía del vino gallego de la casa — 171 vinos de las cinco denominaciones — está a un paso: [la guía](/vinos).`,
+Quien bebe la copa y cierra los ojos puede saborearlo todo: la abadía de piedra, el pergamino de Paradisus, la brisa salina y el granito. La leyenda, el documento y el mar, en ese orden. Y a quien quiera comprobarlo en persona, la guía del vino gallego de la casa — 171 vinos de las cinco denominaciones — está a un paso: [la guía](/vinos).
+
+**Sigue leyendo:** [el Índice G de vinos de Galicia](/vinos) y [la guía gastronómica](/gastronomia). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`,
   },
 ];
 
