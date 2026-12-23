@@ -294,6 +294,18 @@ export function VinosPage({ onBack, onOpenBooking }: Props) {
       {/* Nota de datos */}
       <div className="max-w-6xl mx-auto px-4 sm:px-6 pb-16">
         <p className="text-[11px] text-stone-600 leading-relaxed max-w-4xl">{T.datos[lang]}</p>
+        {/* Enlaces relacionados (SEO interno) */}
+        <p className="mt-4 text-sm text-stone-400 leading-relaxed">
+          {lang === 'en' ? 'Keep exploring: ' : lang === 'gl' ? 'Segue explorando: ' : 'Sigue explorando: '}
+          <a href={`/${lang === 'es' ? '' : lang + '/'}gastronomia`} className="text-[#2BA8A8] hover:underline">
+            {lang === 'en' ? 'the verified dining guide of the area' : lang === 'gl' ? 'a guía gastronómica verificada da comarca' : 'la guía gastronómica verificada de la comarca'}
+          </a>
+          {' · '}
+          <a href={`/${lang === 'es' ? '' : lang + '/'}lonja`} className="text-[#2BA8A8] hover:underline">
+            {lang === 'en' ? 'the live fish auction at the lonja' : lang === 'gl' ? 'a poxa da lonxa en vivo' : 'la subasta de la lonja en vivo'}
+          </a>
+          .
+        </p>
       </div>
 
       {/* Cierre CTA */}

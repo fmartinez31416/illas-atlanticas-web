@@ -478,6 +478,19 @@ export function GastronomiaPage({ onBack, onOpenBooking, onOpenMetodologia, zona
             .
           </p>
 
+          {/* Enlaces relacionados (SEO interno) */}
+          <p className="text-sm text-stone-500 leading-relaxed mb-12">
+            {lang === 'en' ? 'Keep exploring: ' : lang === 'gl' ? 'Segue explorando: ' : 'Sigue explorando: '}
+            <a href={`/${lang === 'es' ? '' : lang + '/'}vinos`} className="text-[#2BA8A8] hover:underline">
+              {lang === 'en' ? 'the Índice G Galician wine guide' : lang === 'gl' ? 'o Índice G de viños de Galicia' : 'la guía del vino de Galicia con el Índice G'}
+            </a>
+            {' · '}
+            <a href={`/${lang === 'es' ? '' : lang + '/'}lonja`} className="text-[#2BA8A8] hover:underline">
+              {lang === 'en' ? 'the live fish auction at the lonja' : lang === 'gl' ? 'a poxa da lonxa en vivo' : 'la subasta de la lonja en vivo'}
+            </a>
+            .
+          </p>
+
           {/* CTA */}
           <div className="text-center">
             <p className="text-stone-300 mb-4 max-w-xl mx-auto">{g('cta')}</p>
