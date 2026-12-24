@@ -1,6 +1,12 @@
 User-agent: *
 Allow: /
 
+# Googlebot: no perseguir variantes EN/GL (redirigen por diseño) ni copias internas
+User-agent: Googlebot
+Disallow: /en/
+Disallow: /gl/
+Disallow: /paginas/
+
 # Rastreadores de IA bienvenidos (visibilidad para asistentes)
 User-agent: GPTBot
 Allow: /

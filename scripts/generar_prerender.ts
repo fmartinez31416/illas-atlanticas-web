@@ -259,9 +259,10 @@ function metaDe(lang: Lang, view: (typeof VIEWS)[number]): { title: string; desc
 }
 
 function alternatesTrilingues(path: string): { lang: string; url: string }[] {
-  const alts: { lang: string; url: string }[] = LANGS.map((l) => ({ lang: l, url: urlDe(l, path) }));
-  alts.push({ lang: 'x-default', url: urlDe('es', path) });
-  return alts;
+  // 23-dic-2026: hreflang reducido a es + x-default. Las variantes EN/GL ya no se
+  // declaran (sus artículos redirigen 301 por diseño y Google las contaba como
+  // «página con redirección»). Los bots de IA siguen leyendo /en/ y /gl/ por robots.txt.
+  return [{ lang: 'es', url: urlDe('es', path) }, { lang: 'x-default', url: urlDe('es', path) }];
 }
 
 // Contenido estático RICO de la portada (es/en/gl): la casa, condiciones, garantías,
@@ -738,8 +739,6 @@ const plantillaFin = plantilla.slice(HEAD_END);
 // quitarlo de ese trozo y añadir por página el bloque hreflang correcto.
 const HREFLANG_HOME =
   `      <link rel="alternate" hreflang="es" href="${BASE}/" />\n` +
-  `    <link rel="alternate" hreflang="en" href="${BASE}/en/" />\n` +
-  `    <link rel="alternate" hreflang="gl" href="${BASE}/gl/" />\n` +
   `    <link rel="alternate" hreflang="x-default" href="${BASE}/" />\n`;
 let chunkLd = plantilla.slice(LD_VAC, HEAD_END);
 if (!chunkLd.includes(HREFLANG_HOME)) {
@@ -792,17 +791,16 @@ function urlXml(p: Pagina, priority: string, changefreq: string): string {
 }
 
 const enSitemap: string[] = [];
-// Portadas
-for (const lang of LANGS) {
-  const p = paginas.find((x) => x.archivo === archivoDe(lang, ''))!;
-  enSitemap.push(urlXml(p, lang === 'es' ? '1.0' : '0.9', 'weekly'));
+// Portadas y vistas: SOLO ES (23-dic-2026: las EN/GL están bloqueadas para Googlebot
+// en robots.txt; declararlas en sitemap era la fuente de «página con redirección» en GSC)
+{
+  const p = paginas.find((x) => x.archivo === archivoDe('es', ''))!;
+  enSitemap.push(urlXml(p, '1.0', 'weekly'));
 }
 // Vistas
 for (const view of VIEWS) {
-  for (const lang of LANGS) {
-    const p = paginas.find((x) => x.archivo === archivoDe(lang, view.path))!;
-    enSitemap.push(urlXml(p, '0.8', view.path === 'planificador' || view.path === 'lonja' ? 'weekly' : 'monthly'));
-  }
+  const p = paginas.find((x) => x.archivo === archivoDe('es', view.path))!;
+  enSitemap.push(urlXml(p, '0.8', view.path === 'planificador' || view.path === 'lonja' ? 'weekly' : 'monthly'));
 }
 // Artículos (solo ES canónico)
 for (const art of ARTICLES) {
