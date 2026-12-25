@@ -4,7 +4,8 @@ AddDefaultCharset utf-8
   RewriteEngine On
   RewriteBase /
 
-  # www -> sin www (consolidar; solo actúa cuando el certificado cubre www)
+  # HTTP→HTTPS y www→sin-www en UN SOLO salto (evita la cadena de redirección que marca SEMrush)
+  RewriteCond %{HTTPS} off [OR]
   RewriteCond %{HTTP_HOST} ^www\. [NC]
   RewriteRule ^ https://illasatlanticasatico.es%{REQUEST_URI} [R=301,L]
   # Rutas retiradas de versiones antiguas → portada (evita 404 residuales en GSC)

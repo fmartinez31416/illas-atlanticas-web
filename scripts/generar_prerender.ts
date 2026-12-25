@@ -82,6 +82,7 @@ function fechaISO(date: string): string | undefined {
   }
   if (date.toLowerCase().includes('otoño') || date.toLowerCase().includes('outono')) return `${y}-09-22`;
   if (date.toLowerCase().includes('verano') || date.toLowerCase().includes('verán')) return `${y}-06-21`;
+  if (date.toLowerCase().includes('temporada')) return `${y}-07-01`; // 'Temporada 2026' = alta, sin mes concreto; inicio julio
   if (date.toLowerCase().includes('primavera')) return `${y}-03-20`;
   if (date.toLowerCase().includes('invierno') || date.toLowerCase().includes('inverno')) return `${y}-12-21`;
   return undefined;
