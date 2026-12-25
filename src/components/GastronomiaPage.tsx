@@ -29,6 +29,7 @@ const G: Record<string, { es: string; en: string; gl: string }> = {
     gl: 'A cidade grande da ría, a dez minutos do ático: do marisco recén poxado no porto á cociña de autor. Estas son as fichas de Ribeira da nosa guía — verificadas con fontes públicas, sen patrocinios. Usa o buscador ou volve á guía completa do Barbanza.',
   },
   ribeiraGuia: { es: '← Guía completa del Barbanza', en: '← Full Barbanza guide', gl: '← Guía completa do Barbanza' },
+  ribeiraAlquiler: { es: 'Alquiler vacacional en Ribeira →', en: 'Holiday rental in Ribeira →', gl: 'Aluguer vacacional en Ribeira →' },
   intro: {
     es: 'Del mar a la mesa sin intermediarios: esta es la despensa de la ría. Aquí no se viene a carta larga — se come de barra, ración y marisco del día. Tres anillos por distancia desde el ático, con buscador: filtra, mira el mapa y traza la ruta. Todo verificado en reseñas públicas, sin patrocinios; las sombras también se cuentan.',
     en: 'From the sea to the table with no middlemen: this is the ría\u2019s pantry. Here you don\u2019t come for a long menu — you eat at the bar, generous raciones and the day\u2019s shellfish. Three rings by distance from the penthouse, with a search engine: filter, check the map and trace the route. Everything checked against public reviews, no sponsorships; the downsides are told too.',
@@ -298,6 +299,11 @@ export function GastronomiaPage({ onBack, onOpenBooking, onOpenMetodologia, zona
             </p>
           )}
           <p className="text-stone-300 leading-relaxed">{zona === 'ribeira' ? g('ribeiraIntro') : g('intro')}</p>
+          {zona === 'ribeira' && (
+            <a href={`/${lang === 'es' ? '' : lang + '/'}bitacora/alquiler-vacacional-ribeira`} className="inline-block mt-4 text-amber-200 hover:text-amber-100 hover:underline">
+              {g('ribeiraAlquiler')}
+            </a>
+          )}
         </div>
       </header>
 

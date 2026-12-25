@@ -35,7 +35,7 @@ export function LegalPage({ onBack }: LegalPageProps) {
               NIF: <span className="text-white">35444540E</span>
             </p>
             <p>
-              {t("Contacto:")} <span className="text-white">+34 606 025 318</span> · <span className="text-white">info@illasatlanticasatico.es</span>
+              {t("Contacto:")} <span className="text-white">+34 606 025 318</span> · <a href="mailto:info@illasatlanticasatico.es" className="text-white underline hover:text-amber-200">info@illasatlanticasatico.es</a>
             </p>
           </section>
 
