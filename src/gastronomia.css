@@ -1,0 +1,9 @@
+/* Mapa gastronómico: OSM en modo oscuro (inversión cromática) y fondo del
+   contenedor Leaflet. Se carga con el chunk lazy de /gastronomia, DESPUÉS de
+   leaflet.css, para que la sobrescritura gane la cascada. */
+.tiles-oscuras {
+  filter: invert(100%) hue-rotate(180deg) brightness(0.88) contrast(0.9) saturate(0.6);
+}
+.leaflet-container {
+  background: #0A1A2A;
+}

@@ -1,6 +1,7 @@
 import { useMemo, useRef, useState, useEffect, ReactNode, Key } from 'react';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
+import '../gastronomia.css';
 import { ArrowLeft, CalendarCheck, MapPin, Star, Euro, Filter, Route, FileText } from 'lucide-react';
 import { useI18n } from '../i18n/LangContext';
 import { ANILLOS, GastroFicha } from '../data/gastroRings';

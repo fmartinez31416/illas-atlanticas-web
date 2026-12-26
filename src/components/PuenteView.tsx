@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import '../puente.css';
 import { PuenteGate } from './PuenteGate';
 import { DashboardNautico } from './DashboardNautico';
 import { startOcean, stopOcean } from '../lib/oceanSound';

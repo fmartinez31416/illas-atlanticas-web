@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@import "./puente.css";
 
 /* Tipografías del Puente de Mando: Cinzel para rótulos grabados, Cormorant Garamond
    para textos de bitácora y Plus Jakarta Sans para la interfaz. */
@@ -10,17 +9,9 @@
 }
 
 @layer base {
-  @keyframes marquee {
-    0% { transform: translateX(0); }
-    100% { transform: translateX(-50%); }
-  }
   @keyframes hudPulse {
     0%, 100% { opacity: 1; }
     50% { opacity: 0.4; }
-  }
-  @keyframes gateFade {
-    from { opacity: 0; transform: translateY(14px); }
-    to { opacity: 1; transform: translateY(0); }
   }
   :root {
     --font-serif: 'Cormorant Garamond', Georgia, serif;
@@ -62,27 +53,6 @@
   background: #d97706;
 }
 
-/* Luxury glassmorphism utilities matching Elegant Dark */
-.glass-panel {
-  background: rgba(24, 24, 27, 0.75);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(63, 63, 70, 0.5);
-}
-
-.glass-panel-subtle {
-  background: rgba(24, 24, 27, 0.45);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(63, 63, 70, 0.4);
-}
-
-.glass-dropdown {
-  background: rgba(9, 9, 11, 0.95);
-  backdrop-filter: blur(20px);
-  border: 1px solid rgba(217, 119, 6, 0.3);
-}
-
 /* Ken Burns suave para imágenes destacadas */
 @keyframes kenburns {
   0% { transform: scale(1) translate(0, 0); }
@@ -119,50 +89,14 @@
   }
 }
 
-/* Puente de Mando HUD */
-@keyframes spin360 {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
-}
-@keyframes waveDrift {
-  from { transform: translateX(0); }
-  to { transform: translateX(-120px); }
-}
-@keyframes hudPulse {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.4; }
-}
+/* Puente de Mando HUD (los keyframes hudPulse/hudSweep los usan también
+   Header, Hero y DirectBookingSection — viven aquí, no en el chunk del puente) */
 @keyframes hudSweep {
   from { transform: rotate(0deg); }
   to { transform: rotate(360deg); }
 }
-@keyframes digitPop {
-  0% { opacity: 0.35; transform: scale(0.965); }
-  100% { opacity: 1; transform: scale(1); }
-}
-.anim-digit { animation: digitPop 0.8s ease-out both; }
 
 /* Respeta las preferencias de movimiento reducido */
 @media (prefers-reduced-motion: reduce) {
   .anim-kenburns, .anim-scroll-zoom, .anim-hero-parallax { animation: none; }
-}
-
-.amber-border-glow:hover {
-  border-color: rgba(245, 158, 11, 0.5);
-  box-shadow: 0 0 25px -5px rgba(245, 158, 11, 0.2);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .marquee,
-  div[style*="marquee"] {
-    animation: none !important;
-  }
-}
-
-/* Mapa gastronómico: OSM en modo oscuro (inversión cromática) */
-.tiles-oscuras {
-  filter: invert(100%) hue-rotate(180deg) brightness(0.88) contrast(0.9) saturate(0.6);
-}
-.leaflet-container {
-  background: #0A1A2A;
 }
