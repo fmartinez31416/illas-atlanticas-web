@@ -1,13 +1,13 @@
 // Datos de opiniones — fuentes: Booking.com y Google (reseñas verificadas por el propietario)
-// Última actualización: 2026-11-10. VERDAD DE FERNANDO: el 9,5 que muestra Booking hoy es el
-// listado suspendido (no computa la reseña de Magnolia); cuando se desbloquee el agregado real
-// será 9,3. En Google las reseñas SÍ son reales, pero son las que son (2 de 10/10).
+// Última actualización: 2026-12-26. VERDAD DE FERNANDO: tras la última evaluación de huéspedes,
+// Booking muestra 9,4 (agregado real, listado desbloqueado). En Google las reseñas SÍ son reales,
+// pero son las que son (2 de 10/10).
 // Principio: sin trampas, solo inteligencia. No autocertificar AggregateRating en markup
 // (Google ya no pinta reseñas de alojamientos desde schema autocertificado; las estrellas
-// reales salen de la ficha de Google). El 9,5 visible en la web es decisión previa de Fernando.
+// reales salen de la ficha de Google).
 
 export const REVIEW_STATS = {
-  score: '9,5',
+  score: '9,4',
   total: 54,
   personal: '9,8',
   servicios: '9,6',
