@@ -10,6 +10,14 @@ AddDefaultCharset utf-8
   RewriteRule ^ https://illasatlanticasatico.es%{REQUEST_URI} [R=301,L]
   # Rutas retiradas de versiones antiguas → portada (evita 404 residuales en GSC)
   RewriteRule ^(fotos|actividades|galeria|precios)/?$ / [R=301,L]
+  # SEMrush 26-dic (#19): 7 404 internos de la web antigua → equivalentes actuales
+  RewriteRule ^(home|reservas|tarifas|opiniones)/?$ / [R=301,L]
+  RewriteRule ^articulos/?$ /bitacora [R=301,L]
+  RewriteRule ^(aviso-legal|privacidad)/?$ /legal [R=301,L]
+  RewriteRule ^como-llegar/?$ / [R=301,L]
+  # Saltos directos para variantes /es/index.html y /en/index.html (matar la cadena)
+  RewriteRule ^es/index\.html$ / [R=301,L]
+  RewriteRule ^en/index\.html$ /en [R=301,L]
 
   # --- 1. URLs antiguas que ya tienen posiciones en Google -> cada una a su equivalente nuevo ---
   # (datos Search Console 3m: /ubicacion/gastronomia 60 clics · /ubicacion 27 · parque-nacional 3 · preguntas-frecuentes 2 · contacto 1)
