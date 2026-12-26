@@ -8,7 +8,7 @@
 
 export const REVIEW_STATS = {
   score: '9,4',
-  total: 54,
+  total: 61,
   personal: '9,8',
   servicios: '9,6',
   confort: '9,4',

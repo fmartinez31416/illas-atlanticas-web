@@ -361,7 +361,7 @@ export const TRANSLATIONS: Record<string, Partial<Record<Lang, string>>> = {
   "Gastronomía de la ría": { es: "Gastronomía de la ría", en: "Ría gastronomy", gl: "Gastronomía da ría" },
   "Dónde comer a pie del ático: 27 sitios con su Índice Atlántico, mapa y ruta a la mesa.": { es: "Dónde comer a pie del ático: 27 sitios con su Índice Atlántico, mapa y ruta a la mesa.", en: "Where to eat within walking distance: 27 places scored with the Atlantic Index, map and route to the table.", gl: "Onde comer a pé do ático: 27 locais co seu Índice Atlántico, mapa e ruta á mesa." },
   "Abrir la guía gastronómica": { es: "Abrir la guía gastronómica", en: "Open the food guide", gl: "Abrir a guía gastronómica" },
-  "54 opiniones en Booking.com": { es: "54 opiniones en Booking.com", en: "54 reviews on Booking.com", gl: "54 opinións en Booking.com" },
+  "54 opiniones en Booking.com": { es: "61 opiniones en Booking.com", en: "61 reviews on Booking.com", gl: "61 opinións en Booking.com" },
   "Desde 95 €/noche": { es: "Desde 95 €/noche", en: "From €95/night", gl: "Desde 95 €/noite" },  "Desde 95 €/noche en temporada baja": { es: "Desde 95 €/noche", en: "From €95/night", gl: "Desde 95 €/noite" },
   "Despierta mirando las islas": { es: "Despierta mirando las islas", en: "Wake up facing the islands", gl: "Esperta mirando as illas" },
   "Terraza privada al mar": { es: "Terraza privada al mar", en: "Private terrace facing the sea", gl: "Terraza privada ao mar" },
