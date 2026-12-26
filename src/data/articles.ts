@@ -363,7 +363,7 @@ Somos propietarios, no una agencia: Illas Atlánticas Ático es nuestra casa y l
 - **3 dormitorios y 3 baños, hasta 6 personas** — espacio real, no un sofá cama contado como habitación.
 - **Terraza panorámica de 50 m²** frente a Sálvora y Ons, a 20 metros del agua.
 - **A 4 minutos andando de la lonja** (350 m): el pulso del puerto, casi sin desplazarte; para tu mesa, la plaza de abastos de Ribeira.
-- **Registro oficial VUT-CO-007656** y **9,5 sobre 10 en 54 reseñas verificadas**.
+- **Registro oficial VUT-CO-007656** y **9,4 sobre 10 en 61 reseñas verificadas**.
 - Playas a 3 minutos andando; Corrubedo a 10 minutos en coche; Santiago a 50 minutos.
 
 La casa se reserva directa por nuestra web, sin comisiones de plataforma: señal del 30 % para confirmar y el resto antes de la entrada, con condiciones claras por escrito y atención directa del propietario.
