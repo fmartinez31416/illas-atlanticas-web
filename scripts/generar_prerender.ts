@@ -26,6 +26,10 @@ const LANGS: Lang[] = ['es', 'en', 'gl'];
 const LANG_URL: Record<Lang, string> = { es: '', en: 'en', gl: 'gl' };
 
 /** Vistas trilingües: clave de VIEW_META o meta propio. */
+/** Fecha de publicación de las guías editoriales (SEMrush 26-dic: faltaba fecha legible).
+ *  Lanzamiento del sitio en este dominio: verano-otoño 2026; se usa 2026-09-01 como
+ *  fecha conservadora «publicado a más tardar en sept-2026». */
+const GUÍA_FECHA: Record<string, string> = { puente: '2026-09-01', lonja: '2026-09-01', gastronomia: '2026-09-01', 'gastronomia/ribeira': '2026-09-01', 'gastronomia/metodologia': '2026-09-01', musica: '2026-09-01', vinos: '2026-09-01' };
 const VIEWS: { path: string; key?: string; meta?: Record<Lang, { title: string; description: string }> }[] = [
   { path: 'puente', key: 'puente' },
   { path: 'lonja', key: 'lonja' },
@@ -387,7 +391,7 @@ for (const view of VIEWS) {
       ],
       cuerpo: cuerpoVista(lang, view.key ?? ''),
       article: GUÍAS_CON_ARTICLE.has(view.path)
-        ? { headline: meta.title, description: meta.description, author: 'Cuaderno Atlántico' }
+        ? { headline: meta.title, description: meta.description, author: 'Cuaderno Atlántico', datePublished: GUÍA_FECHA[view.path] ?? '2026-09-01' }
         : undefined,
     });
   }
