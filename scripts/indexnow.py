@@ -11,7 +11,7 @@ Bing/Yandex/Seznam/Naver sí lo recogen.
 import json, sys, urllib.request, urllib.error
 
 HOST = "illasatlanticasatico.es"
-KEY = "b82f7ad94e9e99b7d2487746577b31f2"
+KEY = "4d7ca331e8fbcdb4ffe0bcd7548f183f2e8ca00b29eec8e941a8ab3de7067be0"
 KEY_LOC = f"https://{HOST}/{KEY}.txt"
 
 def ping(payload):

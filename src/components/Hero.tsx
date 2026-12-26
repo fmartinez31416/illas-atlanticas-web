@@ -88,7 +88,7 @@ export function Hero({ onOpenBooking }: HeroProps) {
           <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/25 shadow-sm">
             <div className="flex items-center gap-1 text-white font-medium text-xs">
               <Star className="w-3.5 h-3.5 fill-white text-white" />
-              <span className="font-semibold">9,5 / 10</span>
+              <span className="font-semibold">9,4 / 10</span>
               <span className="italic font-serif text-stone-200">{t("Excepcional")}</span>
             </div>
             <span className="text-white/40">·</span>
