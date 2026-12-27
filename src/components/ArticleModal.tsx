@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { X, Clock, Calendar, ArrowLeft, ShieldCheck, MapPin } from 'lucide-react';
-import { Article } from '../data/articles';
+import { Article, isoFecha } from '../data/articles';
 import { t } from '../i18n/translate';
 
 interface ArticleModalProps {
@@ -135,6 +135,24 @@ export function ArticleModal({ article, onClose, onOpenBooking }: ArticleModalPr
 
   return (
     <div className="fixed inset-0 z-50 bg-stone-950/85 backdrop-blur-md overflow-y-auto animate-fadeIn">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'BlogPosting',
+            headline: article.title,
+            description: article.excerpt,
+            datePublished: isoFecha(article.date),
+            dateModified: isoFecha(article.date),
+            inLanguage: 'es',
+            mainEntityOfPage: `https://illasatlanticasatico.es/bitacora/${article.slug ?? ''}`,
+            image: article.cover,
+            author: { '@type': 'Organization', name: 'Illas Atlánticas Ático' },
+            publisher: { '@type': 'Organization', name: 'Illas Atlánticas Ático' },
+          }),
+        }}
+      />
       <div className="min-h-full flex items-start justify-center p-0 sm:p-6 lg:p-8">
         <div className="relative w-full max-w-4xl bg-[#FAF8F5] text-stone-900 shadow-2xl sm:rounded-sm border border-stone-200 my-0 sm:my-8 flex flex-col">
           

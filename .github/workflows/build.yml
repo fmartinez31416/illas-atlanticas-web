@@ -24,12 +24,12 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: produccion
           publish_dir: ./dist
-      - name: IndexNow ping (sitemap + portada)
+      - name: IndexNow ping (sitemap + portada + páginas principales)
         run: |
           for i in 1 2 3; do
             code=$(curl -s -o /dev/null -w "%{http_code}" -X POST https://api.indexnow.org/indexnow \
               -H "Content-Type: application/json; charset=utf-8" \
-              -d '{"host":"illasatlanticasatico.es","key":"4d7ca331e8fbcdb4ffe0bcd7548f183f2e8ca00b29eec8e941a8ab3de7067be0","keyLocation":"https://illasatlanticasatico.es/4d7ca331e8fbcdb4ffe0bcd7548f183f2e8ca00b29eec8e941a8ab3de7067be0.txt","urlList":["https://illasatlanticasatico.es/sitemap.xml","https://illasatlanticasatico.es/"]}')
+              -d '{"host":"illasatlanticasatico.es","key":"4d7ca331e8fbcdb4ffe0bcd7548f183f2e8ca00b29eec8e941a8ab3de7067be0","keyLocation":"https://illasatlanticasatico.es/4d7ca331e8fbcdb4ffe0bcd7548f183f2e8ca00b29eec8e941a8ab3de7067be0.txt","urlList":["https://illasatlanticasatico.es/sitemap.xml","https://illasatlanticasatico.es/","https://illasatlanticasatico.es/lonja","https://illasatlanticasatico.es/puente","https://illasatlanticasatico.es/planificador","https://illasatlanticasatico.es/bitacora","https://illasatlanticasatico.es/gastronomia","https://illasatlanticasatico.es/vinos","https://illasatlanticasatico.es/musica","https://illasatlanticasatico.es/club","https://illasatlanticasatico.es/colaboraciones","https://illasatlanticasatico.es/legal","https://illasatlanticasatico.es/condiciones"]}')
             [ "$code" = "200" ] && break; sleep 45
           done
           echo "IndexNow: $code"

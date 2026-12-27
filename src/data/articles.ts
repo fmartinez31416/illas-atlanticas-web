@@ -16,6 +16,19 @@ export interface Article {
   related?: string;
 }
 
+// Fecha legible por máquina a partir de la fecha editorial («Diciembre 2026» → 2026-12-01)
+const MESES_ISO: Record<string, string> = {
+  enero: '01', febrero: '02', marzo: '03', abril: '04', mayo: '05', junio: '06',
+  julio: '07', agosto: '08', septiembre: '09', octubre: '10', noviembre: '11', diciembre: '12',
+};
+export function isoFecha(fecha: string): string {
+  const partes = fecha.trim().toLowerCase().split(/\s+/);
+  const mes = MESES_ISO[partes[0]];
+  const anio = partes[partes.length - 1];
+  if (!mes || !/^\d{4}$/.test(anio)) return '';
+  return `${anio}-${mes}-01`;
+}
+
 export const ARTICLES: Article[] = [
   {
     id: '23',
