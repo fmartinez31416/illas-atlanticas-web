@@ -302,7 +302,7 @@ export function VinosPage({ onBack, onOpenBooking }: Props) {
           </a>
           {' · '}
           <a href={`/${lang === 'es' ? '' : lang + '/'}lonja`} className="text-[#2BA8A8] hover:underline">
-            {lang === 'en' ? 'the live fish auction at the lonja' : lang === 'gl' ? 'a poxa da lonxa en vivo' : 'la subasta de la lonja en vivo'}
+            {lang === 'en' ? 'the latest fish market prices' : lang === 'gl' ? 'os últimos prezos da lonxa' : 'los últimos precios de la lonja'}
           </a>
           .
         </p>
