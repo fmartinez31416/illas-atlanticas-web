@@ -248,6 +248,8 @@ export const TRANSLATIONS: Record<string, Partial<Record<Lang, string>>> = {
   "Últimos precios en subasta (€/kg)": { es: "Últimos precios en subasta (€/kg)", en: "Latest auction prices (€/kg)", gl: "Últimos prezos na poxa (€/kg)" },
   "La lonja publica la subasta del día tras la poxa (13:30 – 15:00). Vuelve esta tarde.": { es: "La lonja publica la subasta del día tras la poxa (13:30 – 15:00). Vuelve esta tarde.", en: "The market publishes the day's auction after the sale (1:30 pm – 3:00 pm). Check back this afternoon.", gl: "A lonxa publica a poxa do día despois da poxa (13:30 – 15:00). Volve esta tarde." },
   "actualizado": { es: "actualizado", en: "updated", gl: "actualizado" },
+  "lonja.ultimaPoxa": { es: "última poxa publicada", en: "last published auction", gl: "última poxa publicada" },
+  "lonja.sinPoxaDesde": { es: "Sin subastas publicadas desde el {fecha}. Los datos muestran la última poxa disponible.", en: "No auctions published since {fecha}. Showing the last available auction.", gl: "Sen poxas publicadas desde o {fecha}. Os datos mostran a última poxa dispoñible." },
   "la lonja no vende al público": { es: "la lonja no vende al público", en: "the market does not sell to the public", gl: "a lonxa non vende ao público" },
   "Fuente:": { es: "Fuente:", en: "Source:", gl: "Fonte:" },
   "sube": { es: "sube", en: "up", gl: "sobe" },

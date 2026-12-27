@@ -53,6 +53,22 @@ export function LonjaLens({ onBack, onOpenBooking, onOpenArticle }: LonjaLensPro
     });
   }, [query, filtro, lang]);
 
+  // Fecha real del último dato con contenido (foto del día por puerto)
+  const fotoFechas = useMemo(() => {
+    const f = lonja?.foto || {};
+    const fechas: string[] = [];
+    for (const bl of Object.values(f)) {
+      const hora = (bl as { hora?: string })?.hora;
+      if (hora) fechas.push(hora.slice(0, 10));
+    }
+    return fechas.sort().reverse();
+  }, [lonja]);
+  const hoyConLotes = (lonja?.lonjas || []).some((bl) => bl.hoy.length > 0);
+  const ultimaFecha = fotoFechas[0] || '';
+  const ultimaFechaCorta = ultimaFecha ? `${ultimaFecha.slice(8, 10)}/${ultimaFecha.slice(5, 7)}/${ultimaFecha.slice(0, 4)}` : '';
+  const datosViejos = !hoyConLotes && ultimaFecha !== '' &&
+    (Date.now() - new Date(ultimaFecha + 'T12:00:00').getTime()) > 2 * 86400000;
+
   return (
     <div id="lonjalens" className="min-h-screen overflow-x-clip bg-[#EBE6DD] text-stone-800 font-sans selection:bg-[#D4A017]/30 selection:text-stone-950">
       {/* Cabecera */}
@@ -142,12 +158,21 @@ export function LonjaLens({ onBack, onOpenBooking, onOpenArticle }: LonjaLensPro
             <div className="flex items-center justify-between flex-wrap gap-3">
               <h2 className="font-serif text-xl text-[#EBE6DD]">{t('La poxa de hoy en las lonjas de la ría')}</h2>
               <span className="inline-flex items-center gap-2 text-[10px] tracking-[0.2em] uppercase text-[#D4A017] border border-[#D4A017]/40 rounded-full px-3 py-1">
-                {t('actualizado')} {lonja?.actualizado?.split(' ')[1]?.slice(0, 5) || '…'}
+                {hoyConLotes
+                  ? `${t('actualizado')} ${lonja?.actualizado?.split(' ')[1]?.slice(0, 5) || '…'}`
+                  : ultimaFechaCorta
+                    ? `${t('lonja.ultimaPoxa')} · ${ultimaFechaCorta}`
+                    : t('actualizado') + ' …'}
               </span>
             </div>
             <p className="mt-2 text-[11px] text-[#A9C9DD]/70 font-light max-w-2xl">
               {t('Los lotes se anuncian antes de la poxa; los precios son los resultados de las últimas subastas.')}
             </p>
+            {datosViejos && (
+              <p className="mt-3 px-3 py-2 bg-[#D4A017]/10 border border-[#D4A017]/30 text-[#E8CF8A] text-xs font-light">
+                ⚠ {t('lonja.sinPoxaDesde', { fecha: ultimaFechaCorta })}
+              </p>
+            )}
             {lonja?.error === 'no-disponible' ? (
               <p className="mt-3 text-sm text-[#A9C9DD]/85 font-light">
                 {t('Los datos de la lonja no están disponibles ahora mismo. Vuelve en un rato.')}
@@ -171,7 +196,7 @@ export function LonjaLens({ onBack, onOpenBooking, onOpenArticle }: LonjaLensPro
                     </div>
                     {fotoModo && (
                       <p className="mt-2 inline-flex items-center gap-2 text-[10px] tracking-[0.16em] uppercase text-[#D4A017] border border-[#D4A017]/40 rounded-full px-3 py-1">
-                        📸 {t('La foto del día')} · {f?.hora?.split(' ')[1]?.slice(0, 5) || '…'}
+                        📸 {t('La foto del día')} · {(f?.hora || '').slice(0, 10).split('-').reverse().join('/')}
                       </p>
                     )}
                     {hoyMostrar.length > 0 ? (
