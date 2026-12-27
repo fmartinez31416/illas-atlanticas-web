@@ -18,6 +18,13 @@ AddDefaultCharset utf-8
   # Saltos directos para variantes /es/index.html y /en/index.html (matar la cadena)
   RewriteRule ^es/index\.html$ / [R=301,L]
   RewriteRule ^en/index\.html$ /en [R=301,L]
+  # Variantes con sufijo /index.html de las reglas genéricas de abajo (antes de ellas,
+  # para no acabar en 301→404): /es/X/index.html, /paginas/X/index.html, /gl, /bitacora
+  RewriteRule ^es/(.+?)/index\.html$ /$1 [R=301,L]
+  RewriteRule ^paginas/(.+?)/index\.html$ /$1 [R=301,L]
+  RewriteRule ^(en|gl)/index\.html$ /$1 [R=301,L]
+  RewriteRule ^(en|gl)/bitacora/index\.html$ /bitacora [R=301,L]
+  RewriteRule ^bitacora/index\.html$ /bitacora [R=301,L]
 
   # --- 1. URLs antiguas que ya tienen posiciones en Google -> cada una a su equivalente nuevo ---
   # (datos Search Console 3m: /ubicacion/gastronomia 60 clics · /ubicacion 27 · parque-nacional 3 · preguntas-frecuentes 2 · contacto 1)
@@ -83,6 +90,9 @@ AddDefaultCharset utf-8
   RewriteRule ^ - [R=404,L]
 </IfModule>
 
+# 404 personalizada de la web (la del hosting no sirve)
+ErrorDocument 404 /404.html
+
 # Tipos MIME para descubrimiento agéntico
 <Files "llms.txt">
   ForceType text/markdown
@@ -90,6 +100,10 @@ AddDefaultCharset utf-8
 <Files "ai-catalog.json">
   ForceType application/ai-catalog+json
 </Files>
+<Files "ical/calendario.ics">
+  ForceType text/calendar
+</Files>
+AddType text/calendar .ics
 
 # --- Rendimiento: caché de navegador (los assets llevan hash -> inmutables) ---
 <IfModule mod_expires.c>
