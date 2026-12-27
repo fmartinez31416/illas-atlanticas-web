@@ -291,7 +291,7 @@ function cuerpoHome(lang: Lang): string {
       f1q: '¿La cancelación es realmente gratuita?', f1a: 'Sí: hasta 24 horas antes de la entrada (17:00) devolvemos el 100 % de lo pagado, sin preguntas. Es la misma política flexible de los portales, sin sus comisiones.',
       f2q: '¿Cómo pago la reserva?', f2a: 'Al reservar pagas una señal del 30 % con tarjeta o PayPal mediante un enlace seguro que te enviamos por correo. El 70 % restante se cobra 7 días antes de tu entrada.',
       f3q: '¿Admitís mascotas?', f3a: 'Consulta previa: escríbenos antes de reservar y te confirmamos si podemos recibir a tu mascota.',
-      f4q: '¿Qué hay cerca de la casa?', f4a: 'La lonja y el puerto a 350 metros, playas a pocos minutos, Corrubedo a 10 minutos en coche y Santiago a 50 minutos. La web incluye guía gastronómica, lonja en vivo y planes de un día.',
+      f4q: '¿Qué hay cerca de la casa?', f4a: 'La lonja y el puerto a 350 metros, playas a pocos minutos, Corrubedo a 10 minutos en coche y Santiago a 50 minutos. La web incluye guía gastronómica, los precios de la lonja y planes de un día.',
       f5q: '¿Es necesario registrarse?', f5a: 'Sí: por normativa española (RD 933/2021) pedimos el DNI o pasaporte de cada viajero antes de la llegada mediante un enlace seguro (2 minutos por persona).',
     },
     en: {
@@ -321,7 +321,7 @@ function cuerpoHome(lang: Lang): string {
       f1q: 'A cancelación é realmente gratuíta?', f1a: 'Si: ata 24 horas antes da entrada (17:00) devolvemos o 100 % do pagado, sen preguntas. É a mesma política flexible dos portais, sen as súas comisións.',
       f2q: 'Como pago a reserva?', f2a: 'Ao reservar pagas un sinal do 30 % con tarxeta ou PayPal mediante unha ligazón segura que che enviamos por correo. O 70 % restante cóbrase 7 días antes da túa entrada.',
       f3q: 'Admitides mascotas?', f3a: 'Consulta previa: escríbenos antes de reservar e confirmámosche se podemos recibir a túa mascota.',
-      f4q: 'Que hai preto da casa?', f4a: 'A lonxa e o porto a 350 metros, praias a poucos minutos, Corrubedo a 10 minutos en coche e Santiago a 50 minutos. A web inclúe guía gastronómica, lonxa en vivo e plans dun día.',
+      f4q: 'Que hai preto da casa?', f4a: 'A lonxa e o porto a 350 metros, praias a poucos minutos, Corrubedo a 10 minutos en coche e Santiago a 50 minutos. A web inclúe guía gastronómica, os prezos da lonxa e plans dun día.',
       f5q: 'É necesario rexistrarse?', f5a: 'Si: por normativa española (RD 933/2021) pedimos o DNI ou pasaporte de cada viaxeiro antes da chegada mediante unha ligazón segura (2 minutos por persoa).',
     },
   };
@@ -521,7 +521,7 @@ function cuerpoVista(lang: Lang, key: string): string {
     bitL: { es: 'Cuaderno de Bitácora', en: 'Logbook', gl: 'Caderno de Bitácora' },
     pueL: { es: 'Puente de Mando', en: 'Bridge Deck', gl: 'Ponte de Mando' },
     planL: { es: 'Atalaia', en: 'Atalaia', gl: 'Atalaia' },
-    lonjL: { es: 'Lonja en vivo', en: 'Live fish market', gl: 'Lonxa en vivo' },
+    lonjL: { es: 'Lonja · precios', en: 'Market prices', gl: 'Lonxa · prezos' },
     musL: { es: 'Música gallega', en: 'Galician music', gl: 'Música galega' },
     cluL: { es: 'Club de Huéspedes', en: 'Guest Club', gl: 'Club de Hóspedes' },
     vinG: { es: 'Índice G · Guía de vinos', en: 'Índice G · Wine guide', gl: 'Índice G · Guía de viños' },
@@ -541,9 +541,9 @@ function cuerpoVista(lang: Lang, key: string): string {
       gl: 'O Caderno de Bitácora conta a vida do ático e de Aguiño: a enxeñaría da casa, as lendas das illas, a lonxa e o mar. Entradas novas cada tempada.',
     },
     lonjT: {
-      es: 'La lonja de Aguiño está a 350 metros del portal: la subasta de cada día, según la marea, con fama de los mejores percebes de la ría. En esta página, los precios reales del marisco, en vivo.',
-      en: 'The Aguiño fish market sits 350 metres from the front door: a daily auction ruled by the tide, famous for the finest goose barnacles of the ría. This page shows real seafood prices, live.',
-      gl: 'A lonxa de Aguiño está a 350 metros do portal: a poxa de cada día, segundo a marea, con fama dos mellores percebes da ría. Nesta páxina, os prezos reais do marisco, en vivo.',
+      es: 'La lonja de Aguiño está a 350 metros del portal: la subasta de cada día, según la marea, con fama de los mejores percebes de la ría. En esta página, los precios reales del marisco, con la fecha de cada subasta.',
+      en: 'The Aguiño fish market sits 350 metres from the front door: a daily auction ruled by the tide, famous for the finest goose barnacles of the ría. This page shows real seafood prices, each with its auction date.',
+      gl: 'A lonxa de Aguiño está a 350 metros do portal: a poxa de cada día, segundo a marea, con fama dos mellores percebes da ría. Nesta páxina, os prezos reais do marisco, coa data de cada poxa.',
     },
     gastT: {
       es: 'La gastronomía del Barbanza, medida con el Índice Atlántico: puntuaciones de fuentes públicas, ponderadas y enlazables, nunca una opinión a puerta cerrada. Marisco, mesa y vinos de las cinco denominaciones gallegas.',
@@ -643,7 +643,7 @@ function pieEnlacesHtml(lang: Lang): string {
   const items: Record<Lang, [string, string][]> = {
     es: [
       ['', 'Inicio'], ['puente', 'Puente de Mando'], ['planificador', 'Atalaia'],
-      ['bitacora', 'Bitácora'], ['lonja', 'Lonja en vivo'], ['gastronomia', 'Gastronomía'],
+      ['bitacora', 'Bitácora'], ['lonja', 'Lonja · precios'], ['gastronomia', 'Gastronomía'],
       ['gastronomia/ribeira', 'Dónde comer en Ribeira'],
       ['vinos', 'Índice G · Guía de vinos'], ['musica', 'Música gallega'],
       ['club', 'Club de Huéspedes'], ['colaboraciones', 'Colaboraciones'],
@@ -651,7 +651,7 @@ function pieEnlacesHtml(lang: Lang): string {
     ],
     en: [
       ['', 'Home'], ['puente', 'Bridge Deck'], ['planificador', 'Atalaia'],
-      ['bitacora', 'Logbook'], ['lonja', 'Live fish market'], ['gastronomia', 'Gastronomy'],
+      ['bitacora', 'Logbook'], ['lonja', 'Market prices'], ['gastronomia', 'Gastronomy'],
       ['gastronomia/ribeira', 'Where to eat in Ribeira'],
       ['vinos', 'Índice G · Wine guide'], ['musica', 'Galician music'],
       ['club', 'Guest Club'], ['colaboraciones', 'Collaborations'],
@@ -659,7 +659,7 @@ function pieEnlacesHtml(lang: Lang): string {
     ],
     gl: [
       ['', 'Inicio'], ['puente', 'Ponte de Mando'], ['planificador', 'Atalaia'],
-      ['bitacora', 'Bitácora'], ['lonja', 'Lonxa en vivo'], ['gastronomia', 'Gastronomía'],
+      ['bitacora', 'Bitácora'], ['lonja', 'Lonxa · prezos'], ['gastronomia', 'Gastronomía'],
       ['gastronomia/ribeira', 'Onde comer en Ribeira'],
       ['vinos', 'Índice G · Guía de viños'], ['musica', 'Música galega'],
       ['club', 'Club de Hóspedes'], ['colaboraciones', 'Colaboracións'],
