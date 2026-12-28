@@ -1182,6 +1182,53 @@ Quien bebe la copa y cierra los ojos puede saborearlo todo: la abadía de piedra
 
 **Sigue leyendo:** [el Índice G de vinos de Galicia](/vinos) y [la guía gastronómica](/gastronomia). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`,
   },
+  {
+    id: '25',
+    slug: 'alquiler-vacacional-aguino',
+    category: 'Guías & Entorno',
+    title: 'Alquiler vacacional en Aguiño: ático frente a la ría para parejas',
+    excerpt: 'La perpendicular de la terraza cruza la ría hasta O Grove; a la derecha, Noro, Sálvora y Ons. Ático de 230 m² con suite, hidromasaje y tres baños, desde 95 €/noche para dos.',
+    readTime: '3 min de lectura',
+    date: 'Diciembre 2026',
+    author: 'Cuaderno Atlántico',
+    tags: ['Aguiño', 'Parejas', 'Alquiler vacacional'],
+    featured: false,
+    cover: 'https://illasatlanticasatico.es/laminas/atico-aguino_v.webp',
+    coverSquare: 'https://illasatlanticasatico.es/laminas/atico-aguino_c.webp',
+    content: `Una pareja que busca ático frente al mar en Galicia suele hacerse la misma pregunta: ¿y si el sitio bueno de verdad es uno que todavía no sale en las listas? Aguiño es ese lugar. Y esta casa, la de la ría: enfrente, el agua y O Grove; a la derecha, las islas.
+
+## La casa en un vistazo
+
+- Ático de 230 m² en primera línea del puerto de Aguiño, con **terraza panorámica de 50 m²** abierta a la ría: enfrente, O Grove al otro lado del agua; a la derecha, Noro, Sálvora, Ons y, los días despejados, Cíes al fondo.
+- **Suite principal** con cama de 200×200, dos ventanas (una Velux a la ría y al pueblo, otra a la perpendicular de la terraza) y **bañera de hidromasaje** en su baño, con otra Velux.
+- **3 baños y 3 dormitorios** para 6 personas: una pareja usa una habitación y tiene la casa entera para dos.
+- **Salida a las 12:00** y entrada a las 17:00: desayuno sin prisa el último día.
+- Chimenea de leña, garaje privado, fibra de 1 Gbps con Wi-Fi 6 y café de bienvenida.
+
+## Qué se ve desde la casa
+
+Desde la terraza, la perpendicular cruza la ría y termina en O Grove. A la izquierda queda la Illa de Arousa (no pertenece al Parque Nacional); a la derecha, en orden, Noro, Sálvora, Ons y, muy al fondo y solo en días despejados, Cíes. El amanecer da de lleno en la terraza y, al atardecer, la luz se queda sobre el mar. Por la noche, dos faros de la bocana: Sálvora y Ons.
+
+## Precios para parejas
+
+- Desde **95 €/noche** para 2 personas, tarifa dinámica por fechas. El suplemento de 15 €/persona/noche empieza en la tercera persona: una pareja paga siempre el precio base.
+- Estancia mínima de 2 noches. Señal del 30 % al reservar (tarjeta o PayPal); el 70 % restante, 7 días antes de la entrada.
+- **Cancelación gratuita hasta 24 h antes.** Limpieza final, sábanas y toallas incluidas. Sin comisiones de plataforma: la mejor tarifa oficial.
+
+## El plan de dos en Aguiño
+
+- **Marisco del día:** la lonja de Aguiño está a 350 m (4 min a pie) y subasta el marisco de la flota del marisqueo según la marea; los bares del puerto lo sirven el mismo día. Para cocinar en casa, la plaza de abastos de Ribeira queda a 10 min en coche.
+- **Las islas, en temporada:** en primavera-verano salen del puerto los barcos a Sálvora y Ons, dentro del Parque Nacional Marítimo-Terrestre de las Illas Atlánticas. En invierno se ven desde la terraza.
+- **Playas a 3 min a pie** y Corrubedo a 10 min en coche; Santiago de Compostela a 50 min por la AG-11.
+
+## Cómo reservar
+
+Todo directo en la web (/#reservas): eliges fechas, ves el precio real y confirmas con la señal del 30 %. Atención directa del propietario por WhatsApp o teléfono. Vivienda registrada VUT-CO-007656 · 9,4/10 en Booking con 61 reseñas verificadas.
+
+*Fuentes: datos de la casa y de la zona publicados en illasatlanticasatico.es y verificados con el propietario; Parque Nacional Marítimo-Terrestre das Illas Atlánticas de Galicia.*
+
+**Sigue leyendo:** [la guía del alquiler vacacional en Ribeira](/bitacora/alquiler-vacacional-ribeira), [qué ver en Aguiño](/bitacora/guia-aguino-parque-nacional-illas-atlanticas) y [dónde comer en el Barbanza](/gastronomia). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`,
+  },
 ];
 
 // --- Traducciones (ES fuente de verdad) ---
@@ -1212,6 +1259,7 @@ export const FOOTERS: Record<string, string> = {
   '8': 'Por la noche, desde la terraza, se ven dos faros de la bocana: Sálvora, delante, y Ons al fondo. Corrubedo queda para el mirador de A Pedra da Ra — y para quien navega.',
   '9': 'El Índice puntúa con matemáticas; el paladar puntúa con la cena. Duerme en la casa y somete el ranking a prueba en persona: los 27 locales están a un paseo o a un paseo en coche.',
   '24': "La copa no miente: bebe el albariño y sabrás a qué sabe la niebla del Salnés.",
+  '25': "Enfrente, la ría y O Grove; a la derecha, Sálvora y Ons. El ático, para dos, espera en illasatlanticasatico.es.",
 };
 
 export const REL: Record<string, string> = {
@@ -1238,6 +1286,7 @@ export const REL: Record<string, string> = {
   '23': "### Para seguir leyendo\n\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)\n- [**Corrubedo en invierno**](/bitacora/corrubedo-en-invierno)\n- [**la ilusión de la línea recta**](/bitacora/la-ilusion-de-la-linea-recta-cartografia-aguiño-a-lanzada)\n- [**la mariscada de invierno en la ría de Arousa**](/bitacora/mariscada-invierno-ria-arousa)\n- [**la guía del vino de Galicia**](/vinos)",
   'la-falacia-del-mapa-del-tiempo-microclima-aguiño': "### Para seguir leyendo\n\n- [**la casa que lee el mar**](/bitacora/casa-lee-el-mar-ingenieria-interna-alojamiento-salvora)\n- [**la ilusión de la línea recta**](/bitacora/la-ilusion-de-la-linea-recta-cartografia-aguiño-a-lanzada)",
   '24': "### Para seguir leyendo\n\n- [**la guía del vino de Galicia**](/vinos)\n- [**la mariscada de invierno en la ría de Arousa**](/bitacora/mariscada-invierno-ria-arousa)\n- [**las dos orillas de la ría de Arousa**](/bitacora/dos-orillas-ria-arousa)\n- [**el Índice G: cómo puntuamos la gastronomía**](/bitacora/indice-atlantico-como-puntuamos-gastronomia-barbanza)",
+  '25': "### Para seguir leyendo\n\n- [**la guía del alquiler vacacional en Ribeira**](/bitacora/alquiler-vacacional-ribeira)\n- [**qué ver en Aguiño y las Islas Atlánticas**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)\n- [**dónde comer en el Barbanza**](/gastronomia)",
 };
 
 export function getArticles(lang: Lang): Article[] {

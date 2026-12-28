@@ -294,4 +294,11 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://illasatlanticasatico.es/bitacora/uva-que-vino-a-pie" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://illasatlanticasatico.es/bitacora/uva-que-vino-a-pie" />
   </url>
+  <url>
+    <loc>https://illasatlanticasatico.es/bitacora/alquiler-vacacional-aguino</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://illasatlanticasatico.es/bitacora/alquiler-vacacional-aguino" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://illasatlanticasatico.es/bitacora/alquiler-vacacional-aguino" />
+  </url>
 </urlset>
