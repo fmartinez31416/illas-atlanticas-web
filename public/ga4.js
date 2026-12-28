@@ -1,27 +1,39 @@
-// GA4 con consentimiento real: la librería SOLO se carga si el usuario acepta
-// (evento 'ia-consent' del banner React, o consentimiento guardado en
-// localStorage con clave 'ia_consent'). Sin aceptar no se instala ninguna
-// cookie de GA4 y no se envía ninguna petición a Google.
+// GA4 en consent mode avanzado (RGPD):
+// - La librería de Google carga SIEMPRE, pero sin aceptar el banner no se
+//   instala ninguna cookie: Google recibe solo pings anónimos (procedencia,
+//   página, duración estimada), sin identificadores persistentes.
+// - Al aceptar (evento 'ia-consent' del banner React, o consentimiento ya
+//   guardado en localStorage 'ia_consent'), se activa analytics_storage y
+//   GA4 mide sesiones completas.
+// - Publicidad personalizada: DENEGADA siempre (no se usa).
 (function () {
   var ID = 'G-5MCCGY5LWW';
-  var loaded = false;
-  function load() {
-    if (loaded) return;
-    loaded = true;
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function () { window.dataLayer.push(arguments); };
-    window.gtag('js', new Date());
-    window.gtag('config', ID, { anonymize_ip: true });
-    var s = document.createElement('script');
-    s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
-    document.head.appendChild(s);
+  function leido() {
+    try { return localStorage.getItem('ia_consent'); } catch (e) { return null; }
   }
-  function consentido() {
-    try { return localStorage.getItem('ia_consent') === 'accepted'; } catch (e) { return false; }
-  }
-  if (consentido()) load();
+  var aceptado = leido() === 'accepted';
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  window.gtag = gtag;
+  gtag('js', new Date());
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: aceptado ? 'granted' : 'denied'
+  });
+  gtag('config', ID, { anonymize_ip: true });
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
+  document.head.appendChild(s);
   window.addEventListener('ia-consent', function (e) {
-    if (e.detail && e.detail.accepted) load();
+    var ok = !!(e.detail && e.detail.accepted);
+    gtag('consent', 'update', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: ok ? 'granted' : 'denied'
+    });
   });
 })();
