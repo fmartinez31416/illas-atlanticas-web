@@ -1,0 +1,11 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Illas Atlánticas Ático — disponibilidad",
+  "name_for_model": "illas_atlanticas_attico",
+  "description_for_human": "Noches libres, precios base y condiciones del alquiler vacacional Illas Atlánticas Ático en Aguiño (Ribeira). Reserva directa en Beds24.",
+  "description_for_model": "Plugin de SOLO LECTURA: consulta la disponibilidad (próximos 90 días), el precio base (desde 95 €/noche para 2 personas) y las condiciones (señal 30 %, cancelación gratuita 24 h, suplemento 15 €/persona/noche desde la 3ª, máx. 6) del ático vacacional Illas Atlánticas en Aguiño. La reserva real se confirma siempre en Beds24 con depósito del 30 %.",
+  "api": { "type": "openapi", "url": "https://illasatlanticasatico.es/openapi.json" },
+  "auth": { "type": "none" },
+  "contact_email": "info@illasatlanticasatico.es",
+  "legal_info_url": "https://illasatlanticasatico.es/legal"
+}

@@ -1,0 +1,29 @@
+{
+  "@context": ["https://a2a-protocol.org/context/v1"],
+  "name": "Illas Atlánticas Ático — Agente de disponibilidad",
+  "description": "Agente de SOLO LECTURA del alquiler vacacional Illas Atlánticas Ático (Aguiño, Ribeira, A Coruña, Galicia): noches libres, precio base desde 95 €/noche para 2 personas, condiciones (señal 30 %, cancelación gratuita 24 h, suplemento 15 €/persona/noche desde la 3ª, máx. 6) y enlace de reserva directa. La reserva real se confirma siempre en Beds24.",
+  "url": "https://illasatlanticasatico.es",
+  "version": "1.0.0",
+  "interfaces": [
+    { "url": "https://illasatlanticasatico.es/openapi.json", "type": "openapi", "format": "json" }
+  ],
+  "skills": [
+    {
+      "name": "disponibilidad",
+      "description": "Noches libres de los próximos 90 días con precio base por noche y estancia mínima.",
+      "endpoint": "https://illasatlanticasatico.es/api/availability.json",
+      "readOnly": true
+    },
+    {
+      "name": "condiciones",
+      "description": "Precios, pago, cancelación y suplementos de la reserva directa (ES/EN/GL).",
+      "endpoint": "https://illasatlanticasatico.es/api/condiciones.json",
+      "readOnly": true
+    }
+  ],
+  "booking": {
+    "url": "https://beds24.com/booking2.php?propid=349411&lang=es",
+    "note": "La API no escribe ni guarda datos: la reserva con el depósito del 30 % se hace en Beds24."
+  },
+  "contact": { "email": "info@illasatlanticasatico.es", "phone": "+34606025318" }
+}
