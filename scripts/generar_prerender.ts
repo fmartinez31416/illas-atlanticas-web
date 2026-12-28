@@ -264,10 +264,20 @@ function metaDe(lang: Lang, view: (typeof VIEWS)[number]): { title: string; desc
 }
 
 function alternatesTrilingues(path: string): { lang: string; url: string }[] {
-  // 23-dic-2026: hreflang reducido a es + x-default. Las variantes EN/GL ya no se
-  // declaran (sus artículos redirigen 301 por diseño y Google las contaba como
-  // «página con redirección»). Los bots de IA siguen leyendo /en/ y /gl/ por robots.txt.
-  return [{ lang: 'es', url: urlDe('es', path) }, { lang: 'x-default', url: urlDe('es', path) }];
+  // 28-dic-2026: restaurado hreflang trilingüe es/en/gl/x-default.
+  // Lo que redirigía (y provocaba «página con redirección» en GSC) eran las
+  // variantes CON barra final de las raíces idiomáticas (/en/ -> /en, /gl/ -> /gl),
+  // no las páginas EN/GL en sí. Los alternates se emiten SIN barra final.
+  const u = (lang: Lang) => {
+    const raw = urlDe(lang, path);
+    return !path && lang !== 'es' ? raw.replace(/\/$/, '') : raw;
+  };
+  return [
+    { lang: 'es', url: u('es') },
+    { lang: 'en', url: u('en') },
+    { lang: 'gl', url: u('gl') },
+    { lang: 'x-default', url: u('es') },
+  ];
 }
 
 // Contenido estático RICO de la portada (es/en/gl): la casa, condiciones, garantías,
@@ -790,14 +800,18 @@ for (const p of paginas) {
 }
 
 // ---------- sitemap ----------
-function urlXml(p: Pagina, priority: string, changefreq: string): string {
+// 28-dic-2026: lastmod real por página o retirado (sin fecha fiable no se declara).
+// Artículos: su fecha de publicación si es ISO completo. Guías: GUÍA_FECHA.
+// Vistas y portada: sin lastmod (no tenemos fecha fiable de cambio).
+function urlXml(p: Pagina, priority: string, changefreq: string, lastmod?: string): string {
   const alts = p.alternates.map((a) => `    <xhtml:link rel="alternate" hreflang="${a.lang}" href="${a.url}" />`).join('\n');
-  return `  <url>\n    <loc>${p.url}</loc>\n    <lastmod>${HOY}</lastmod>\n    <changefreq>${changefreq}</changefreq>\n    <priority>${priority}</priority>\n${alts}\n  </url>`;
+  const lm = lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : '';
+  return `  <url>\n    <loc>${p.url}</loc>\n${lm}    <changefreq>${changefreq}</changefreq>\n    <priority>${priority}</priority>\n${alts}\n  </url>`;
 }
 
 const enSitemap: string[] = [];
-// Portadas y vistas: SOLO ES (23-dic-2026: las EN/GL están bloqueadas para Googlebot
-// en robots.txt; declararlas en sitemap era la fuente de «página con redirección» en GSC)
+// Portadas y vistas: SOLO ES como <loc> (los alternates hreflang en/en/gl/x-default
+// dentro de cada entrada cubren los tres idiomas — patrón de Google para multilingüe)
 {
   const p = paginas.find((x) => x.archivo === archivoDe('es', ''))!;
   enSitemap.push(urlXml(p, '1.0', 'weekly'));
@@ -805,13 +819,14 @@ const enSitemap: string[] = [];
 // Vistas
 for (const view of VIEWS) {
   const p = paginas.find((x) => x.archivo === archivoDe('es', view.path))!;
-  enSitemap.push(urlXml(p, '0.8', view.path === 'planificador' || view.path === 'lonja' ? 'weekly' : 'monthly'));
+  enSitemap.push(urlXml(p, '0.8', view.path === 'planificador' || view.path === 'lonja' ? 'weekly' : 'monthly', GUÍA_FECHA[view.path]));
 }
-// Artículos (solo ES canónico)
+// Artículos (solo ES canónico; lastmod = fecha de publicación si es ISO completo)
 for (const art of ARTICLES) {
   if (!art.slug) continue;
   const p = paginas.find((x) => x.archivo === archivoDe('es', `bitacora/${art.slug}`))!;
-  enSitemap.push(urlXml(p, '0.6', 'monthly'));
+  const iso = /^\d{4}-\d{2}-\d{2}/.test(art.date ?? '') ? (art.date ?? '').slice(0, 10) : undefined;
+  enSitemap.push(urlXml(p, '0.6', 'monthly', iso));
 }
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${enSitemap.join('\n')}\n</urlset>\n`;
