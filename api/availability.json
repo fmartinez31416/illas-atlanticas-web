@@ -1,42 +1,427 @@
 {
-  "generado": "2026-12-28T15:18:56Z",
+  "generado": "2026-12-28T21:46:44Z",
   "fuente": "Beds24 getRoomDates (v1)",
   "nota": "Disponibilidad de SOLO LECTURA para agentes, refrescada a diario. La reserva real se confirma SIEMPRE en Beds24 con el deposito del 30%.",
   "estancia_minima_noches": 2,
   "dias_libres": [
     {
-      "fecha": "20270211",
-      "precio_base": 100.0,
+      "fecha": "20261228",
+      "precio_base": 175.0,
+      "min_noches": 4
+    },
+    {
+      "fecha": "20261229",
+      "precio_base": 175.0,
+      "min_noches": 4
+    },
+    {
+      "fecha": "20261230",
+      "precio_base": 175.0,
+      "min_noches": 4
+    },
+    {
+      "fecha": "20261231",
+      "precio_base": 175.0,
+      "min_noches": 4
+    },
+    {
+      "fecha": "20270101",
+      "precio_base": 175.0,
+      "min_noches": 4
+    },
+    {
+      "fecha": "20270102",
+      "precio_base": 175.0,
+      "min_noches": 4
+    },
+    {
+      "fecha": "20270103",
+      "precio_base": 175.0,
+      "min_noches": 4
+    },
+    {
+      "fecha": "20270104",
+      "precio_base": 175.0,
+      "min_noches": 4
+    },
+    {
+      "fecha": "20270105",
+      "precio_base": 175.0,
+      "min_noches": 4
+    },
+    {
+      "fecha": "20270106",
+      "precio_base": 175.0,
+      "min_noches": 4
+    },
+    {
+      "fecha": "20270107",
+      "precio_base": 95.0,
       "min_noches": 2
     },
     {
-      "fecha": "20270212",
+      "fecha": "20270108",
+      "precio_base": 95.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270109",
+      "precio_base": 95.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270110",
+      "precio_base": 95.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270111",
+      "precio_base": 95.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270112",
+      "precio_base": 95.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270113",
+      "precio_base": 95.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270114",
+      "precio_base": 95.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270115",
+      "precio_base": 95.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270116",
       "precio_base": 98.0,
       "min_noches": 2
     },
     {
-      "fecha": "20270213",
-      "precio_base": 98.0,
-      "min_noches": 3
+      "fecha": "20270117",
+      "precio_base": 95.0,
+      "min_noches": 2
     },
     {
-      "fecha": "20270214",
+      "fecha": "20270118",
+      "precio_base": 95.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270119",
+      "precio_base": 96.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270120",
+      "precio_base": 96.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270121",
+      "precio_base": 95.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270122",
+      "precio_base": 95.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270123",
+      "precio_base": 95.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270124",
+      "precio_base": 95.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270125",
+      "precio_base": 97.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270126",
+      "precio_base": 99.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270127",
+      "precio_base": 101.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270128",
+      "precio_base": 110.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270129",
+      "precio_base": 107.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270130",
+      "precio_base": 112.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270131",
+      "precio_base": 109.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270201",
+      "precio_base": 114.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270202",
+      "precio_base": 119.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270203",
+      "precio_base": 118.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270204",
+      "precio_base": 108.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270205",
+      "precio_base": 104.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270206",
+      "precio_base": 105.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270207",
       "precio_base": 106.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270208",
+      "precio_base": 102.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270209",
+      "precio_base": 97.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270210",
+      "precio_base": 98.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270215",
+      "precio_base": 109.0,
       "min_noches": 3
     },
     {
-      "fecha": "20270326",
-      "precio_base": 168.0,
+      "fecha": "20270216",
+      "precio_base": 120.0,
+      "min_noches": 3
+    },
+    {
+      "fecha": "20270217",
+      "precio_base": 112.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270218",
+      "precio_base": 118.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270219",
+      "precio_base": 116.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270220",
+      "precio_base": 123.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270221",
+      "precio_base": 120.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270222",
+      "precio_base": 120.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270223",
+      "precio_base": 123.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270224",
+      "precio_base": 125.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270225",
+      "precio_base": 120.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270226",
+      "precio_base": 122.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270227",
+      "precio_base": 119.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270228",
+      "precio_base": 119.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270301",
+      "precio_base": 130.0,
+      "min_noches": 3
+    },
+    {
+      "fecha": "20270302",
+      "precio_base": 137.0,
+      "min_noches": 3
+    },
+    {
+      "fecha": "20270303",
+      "precio_base": 130.0,
+      "min_noches": 3
+    },
+    {
+      "fecha": "20270304",
+      "precio_base": 131.0,
+      "min_noches": 3
+    },
+    {
+      "fecha": "20270305",
+      "precio_base": 134.0,
+      "min_noches": 3
+    },
+    {
+      "fecha": "20270306",
+      "precio_base": 146.0,
+      "min_noches": 3
+    },
+    {
+      "fecha": "20270307",
+      "precio_base": 140.0,
+      "min_noches": 3
+    },
+    {
+      "fecha": "20270308",
+      "precio_base": 139.0,
+      "min_noches": 3
+    },
+    {
+      "fecha": "20270309",
+      "precio_base": 136.0,
+      "min_noches": 3
+    },
+    {
+      "fecha": "20270310",
+      "precio_base": 141.0,
+      "min_noches": 3
+    },
+    {
+      "fecha": "20270311",
+      "precio_base": 140.0,
+      "min_noches": 3
+    },
+    {
+      "fecha": "20270312",
+      "precio_base": 139.0,
+      "min_noches": 3
+    },
+    {
+      "fecha": "20270313",
+      "precio_base": 137.0,
+      "min_noches": 3
+    },
+    {
+      "fecha": "20270314",
+      "precio_base": 135.0,
+      "min_noches": 3
+    },
+    {
+      "fecha": "20270315",
+      "precio_base": 129.0,
+      "min_noches": 3
+    },
+    {
+      "fecha": "20270316",
+      "precio_base": 121.0,
+      "min_noches": 3
+    },
+    {
+      "fecha": "20270317",
+      "precio_base": 117.0,
+      "min_noches": 3
+    },
+    {
+      "fecha": "20270318",
+      "precio_base": 114.0,
+      "min_noches": 3
+    },
+    {
+      "fecha": "20270319",
+      "precio_base": 121.0,
+      "min_noches": 3
+    },
+    {
+      "fecha": "20270320",
+      "precio_base": 126.0,
+      "min_noches": 3
+    },
+    {
+      "fecha": "20270321",
+      "precio_base": 135.0,
       "min_noches": 4
     },
     {
-      "fecha": "20270327",
-      "precio_base": 168.0,
+      "fecha": "20270322",
+      "precio_base": 137.0,
       "min_noches": 4
     },
     {
-      "fecha": "20270328",
+      "fecha": "20270323",
       "precio_base": 132.0,
+      "min_noches": 4
+    },
+    {
+      "fecha": "20270324",
+      "precio_base": 161.0,
+      "min_noches": 4
+    },
+    {
+      "fecha": "20270325",
+      "precio_base": 167.0,
       "min_noches": 4
     }
   ]
