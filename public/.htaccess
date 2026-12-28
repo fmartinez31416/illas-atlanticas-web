@@ -105,13 +105,6 @@ ErrorDocument 404 /404.html
 </Files>
 AddType text/calendar .ics
 
-# API de SOLO LECTURA para agentes (28-dic-2026): CORS abierto + caché 1 h.
-# Son datos públicos (los mismos que el calendario visible); sin escritura.
-<FilesMatch "^api/(openapi|availability|condiciones)\.json$">
-  Header set Access-Control-Allow-Origin "*"
-  Header set Cache-Control "public, max-age=3600"
-</FilesMatch>
-
 # --- Rendimiento: caché de navegador (los assets llevan hash -> inmutables) ---
 <IfModule mod_expires.c>
   ExpiresActive On
