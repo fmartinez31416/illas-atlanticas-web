@@ -144,7 +144,7 @@ export function NiaChat() {
         >
           {abierto ? <X className="w-5 h-5" /> : <MessageCircle className="w-5 h-5" />}
           {!abierto && (
-            <span className="font-serif text-base tracking-wide">Nía</span>
+            <span className="font-serif text-base tracking-wide">Nía · chat</span>
           )}
           {!abierto && (
             <span className="absolute top-0.5 right-0.5 w-3 h-3 rounded-full bg-emerald-400 border-2 border-[#1A3A5C] animate-pulse" aria-hidden />

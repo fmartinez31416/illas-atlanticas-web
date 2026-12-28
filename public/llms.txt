@@ -45,7 +45,9 @@
 - El marisqueo es actividad regulada y exclusiva de profesionales con permiso; está prohibido para terceros, de día y de noche.
 
 ## API para agentes de reserva (solo lectura)
-- [OpenAPI](https://illasatlanticasatico.es/api/openapi.json): descripción de la API de disponibilidad para agentes (MCP/A2A/OpenAPI).
+- [Agent card A2A](https://illasatlanticasatico.es/.well-known/agent.json): tarjeta de agente con skills de solo lectura (disponibilidad, condiciones) y enlace de reserva.
+- [OpenAPI](https://illasatlanticasatico.es/openapi.json): descripción de la API de disponibilidad para agentes (también en /api/openapi.json).
+- [Plugin manifest](https://illasatlanticasatico.es/.well-known/ai-plugin.json): declaración del plugin para ChatGPT/agentes.
 - [Disponibilidad](https://illasatlanticasatico.es/api/availability.json): noches libres con precio base y estancia mínima (próximos 90 días, refresco diario desde Beds24).
 - [Condiciones resumidas](https://illasatlanticasatico.es/api/condiciones.json): precios, pago, cancelación y suplementos (ES/EN/GL).
 - La reserva real se confirma SIEMPRE en el motor de Beds24 (https://illasatlanticasatico.es/#reservas) con depósito del 30 %. La API no escribe ni guarda datos personales.

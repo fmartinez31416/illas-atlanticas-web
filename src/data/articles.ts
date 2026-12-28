@@ -1195,7 +1195,7 @@ Quien bebe la copa y cierra los ojos puede saborearlo todo: la abadía de piedra
     featured: false,
     cover: 'https://illasatlanticasatico.es/laminas/atico-aguino_v.webp',
     coverSquare: 'https://illasatlanticasatico.es/laminas/atico-aguino_c.webp',
-    content: `Una pareja que busca ático frente al mar en Galicia suele hacerse la misma pregunta: ¿y si el sitio bueno de verdad es uno que todavía no sale en las listas? Aguiño es ese lugar. Y esta casa, la de la ría: enfrente, el agua y O Grove; a la derecha, las islas.
+    content: `Una pareja que busca ático frente al mar en Galicia suele hacerse la misma pregunta: ¿y si el sitio bueno de verdad es uno que todavía no sale en las listas? Aguiño es ese lugar. Y esta casa, la de la ría: enfrente, el agua y O Grove; a la derecha, las islas. El ático de vacaciones en Aguiño junto al mar, para dos, existe y se reserva directo: desde 95 €/noche.
 
 ## La casa en un vistazo
 
