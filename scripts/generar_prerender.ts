@@ -247,7 +247,9 @@ ${posts}
 
 function urlDe(lang: Lang, path: string): string {
   const pref = LANG_URL[lang];
-  if (!path) return `${BASE}/${pref ? pref + '/' : ''}`;
+  // 28-dic-2026: raíces idiomáticas SIN barra final (/en, /gl): la variante con
+  // barra redirige 301 en el servidor y Google la contaba «página con redirección».
+  if (!path) return pref ? `${BASE}/${pref}` : `${BASE}/`;
   const ruta = [pref, path].filter(Boolean).join('/');
   return `${BASE}/${ruta}`;
 }
