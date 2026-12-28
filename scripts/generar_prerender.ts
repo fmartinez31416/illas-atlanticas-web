@@ -92,10 +92,10 @@ function fechaISO(date: string): string | undefined {
   return undefined;
 }
 
-const NAV_LABELS: Record<Lang, { inicio: string; club: string; gastro: string; bitacora: string; plan: string; lonja: string; musica: string; legal: string; reserva: string }> = {
-  es: { inicio: 'Inicio', club: 'El club', gastro: 'Gastronomía', bitacora: 'Bitácora', plan: 'Atalaia', lonja: 'La lonja', musica: 'Música', legal: 'Legal', reserva: 'Reserva directa' },
-  en: { inicio: 'Home', club: 'The club', gastro: 'Gastronomy', bitacora: 'Journal', plan: 'Atalaia', lonja: 'Fish market', musica: 'Music', legal: 'Legal', reserva: 'Direct booking' },
-  gl: { inicio: 'Inicio', club: 'O club', gastro: 'Gastronomía', bitacora: 'Bitácora', plan: 'Atalaia', lonja: 'A lonxa', musica: 'Música', legal: 'Legal', reserva: 'Reserva directa' },
+const NAV_LABELS: Record<Lang, { inicio: string; club: string; gastro: string; bitacora: string; plan: string; lonja: string; musica: string; legal: string; reserva: string; reservarAqui: string; whatsapp: string; telefono: string }> = {
+  es: { inicio: 'Inicio', club: 'El club', gastro: 'Gastronomía', bitacora: 'Bitácora', plan: 'Atalaia', lonja: 'La lonja', musica: 'Música', legal: 'Legal', reserva: 'Reserva directa', reservarAqui: 'Reservar el ático', whatsapp: 'WhatsApp', telefono: '606 025 318' },
+  en: { inicio: 'Home', club: 'The club', gastro: 'Gastronomy', bitacora: 'Journal', plan: 'Atalaia', lonja: 'Fish market', musica: 'Music', legal: 'Legal', reserva: 'Direct booking', reservarAqui: 'Book the penthouse', whatsapp: 'WhatsApp', telefono: '606 025 318' },
+  gl: { inicio: 'Inicio', club: 'O club', gastro: 'Gastronomía', bitacora: 'Bitácora', plan: 'Atalaia', lonja: 'A lonxa', musica: 'Música', legal: 'Legal', reserva: 'Reserva directa', reservarAqui: 'Reservar o ático', whatsapp: 'WhatsApp', telefono: '606 025 318' },
 };
 
 /** Navegación estática con <a> REALES dentro de #root: los rastreadores de HTML crudo
@@ -112,6 +112,11 @@ function shellNav(p: Pagina): string {
     [L.musica, urlDe(p.lang, 'musica')],
     [L.legal, urlDe(p.lang, 'legal')],
     [L.reserva, RESERVA],
+    // 28-dic-2026 (AgentGrader): enlaces planos en el HTML crudo — widget propio,
+    // WhatsApp y teléfono. Los agentes que no ejecutan JS deben ver cómo reservar.
+    [L.reservarAqui, `${BASE}/#reservas`],
+    [L.whatsapp, 'https://wa.me/34606025318'],
+    [L.telefono, 'tel:+34606025318'],
   ];
   const items = enlaces
     .map(([label, href]) => `<a href="${href}" style="color:#1A3A5C;text-decoration:none;margin:0.35rem 0.6rem;display:inline-block;border-bottom:1px solid #1A3A5C;">${esc(label)}</a>`)
