@@ -1211,7 +1211,7 @@ Desde la terraza, la perpendicular cruza la ría y termina en O Grove. A la izqu
 
 ## Precios para parejas
 
-- Desde **95 €/noche** para 2 personas, tarifa dinámica por fechas. El suplemento de 15 €/persona/noche empieza en la tercera persona: una pareja paga siempre el precio base.
+- Desde **95 €/noche** para 2 personas, tarifa dinámica por fechas. El suplemento de 12 €/persona/noche empieza en la tercera persona: una pareja paga siempre el precio base.
 - Estancia mínima de 2 noches. Señal del 30 % al reservar (tarjeta o PayPal); el 70 % restante, 7 días antes de la entrada.
 - **Cancelación gratuita hasta 24 h antes.** Limpieza final, sábanas y toallas incluidas. Sin comisiones de plataforma: la mejor tarifa oficial.
 

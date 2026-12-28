@@ -12,7 +12,7 @@
     "/api/availability.json": {
       "get": {
         "summary": "Noches libres con precio base y estancia mínima (próximos 90 días)",
-        "description": "Refrescado a diario desde Beds24 (getRoomDates). dias_libres[]: {fecha (YYYYMMDD), precio_base (EUR/noche para 2 personas), min_noches}. El suplemento es 15 EUR por persona y noche a partir de la 3ª persona (máximo 6). El total para una estancia = suma de precio_base de las noches + suplemento si procede.",
+        "description": "Refrescado a diario desde Beds24 (getRoomDates). dias_libres[]: {fecha (YYYYMMDD), precio_base (EUR/noche para 2 personas), min_noches}. El suplemento es 12 EUR por persona y noche a partir de la 3ª persona (máximo 6). El total para una estancia = suma de precio_base de las noches + suplemento si procede.",
         "responses": {
           "200": {
             "description": "Disponibilidad en formato JSON estático",

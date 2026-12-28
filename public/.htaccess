@@ -66,9 +66,9 @@ AddDefaultCharset utf-8
   RewriteCond %{THE_REQUEST} \s/+paginas/(\S+)
   RewriteRule ^paginas/(.+?)/?$ /$1 [R=301,L]
 
-  # Artículos: solo existe la versión ES (contenido único, canonical ES);
-  # las rutas /en/ y /gl/ de la bitácora consolidan en / (301).
-  RewriteRule ^(en|gl)/bitacora/(.+?)/?$ /bitacora/$2 [R=301,L]
+  # Artículos: ahora existen versiones ES/EN/GL reales prerenderizadas
+  # (cuerpo completo en el HTML estático). Se sirven tal cual: la regla 3
+  # resuelve cada ruta a su fichero paginas/<lang>/bitacora/<slug>/index.html.
 
   # --- 2. Ficheros reales (assets, fotos, favicon, ical, llms.txt...) se sirven tal cual ---
   RewriteCond %{REQUEST_FILENAME} -f

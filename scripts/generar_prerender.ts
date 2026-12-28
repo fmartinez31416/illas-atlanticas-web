@@ -14,6 +14,7 @@ import { dirname, join } from 'node:path';
 
 import { PAGE_META, VIEW_META } from '../src/i18n/LangContext';
 import { ARTICLES, REL } from '../src/data/articles';
+import { TRANSLATIONS, trc } from '../src/i18n/translations';
 import { VINOS } from '../src/data/vinos';
 import { seoTitle, seoDescription, seoTitleConMarca } from '../src/utils/seo';
 import { bandaLabel } from '../src/data/bandasG';
@@ -300,7 +301,7 @@ function cuerpoHome(lang: Lang): string {
     es: {
       casaH: 'La casa', casaP: 'Ático de 230 m² con tres dormitorios, tres baños y terraza panorámica de 50 m² sobre la ría, con O Grove enfrente y Sálvora y Ons a la derecha, en el puerto de Aguiño. Capacidad para 6 personas. Garaje privado (plaza n.º 12), chimenea de leña, bañera de hidromasaje en la suite principal, cama de 200×200 con ventana Velux, TV de 75 pulgadas, despacho con monitor externo y fibra de 1 Gbps con Wi-Fi 6. Café de bienvenida.',
       dondeH: 'Dónde está', dondeP: 'Rúa Francisco Lorenzo Mariño 93, Ático F · 15965 Aguiño (Ribeira, A Coruña). La lonja y el puerto pesquero, a 350 metros a pie — famosos por los percebes de los bajos de Aguiño. Playa a pocos minutos, Corrubedo a 6,5 km, Castro de Baroña a 22 km y Santiago de Compostela a 50 minutos por la autovía AG-11. Vivienda de uso turístico VUT-CO-007656.',
-      reservaH: 'Reserva directa: precios y pago', reservaP: 'Desde 95 €/noche (tarifa dinámica por fechas y ocupación; el precio real del mes se muestra en la portada junto al buscador). La limpieza final, la ropa de cama y las toallas están incluidas, sin comisiones de plataforma. Señal del 30 % al reservar (tarjeta Stripe o PayPal, enlace seguro); el 70 % restante se cobra 7 días antes de la entrada. Estancia mínima de 2 noches, suplemento de 15 € por persona y noche a partir de la tercera y fianza de 150 € que se libera 48 horas después de la salida.',
+      reservaH: 'Reserva directa: precios y pago', reservaP: 'Desde 95 €/noche (tarifa dinámica por fechas y ocupación; el precio real del mes se muestra en la portada junto al buscador). La limpieza final, la ropa de cama y las toallas están incluidas, sin comisiones de plataforma. Señal del 30 % al reservar (tarjeta Stripe o PayPal, enlace seguro); el 70 % restante se cobra 7 días antes de la entrada. Estancia mínima de 2 noches, suplemento de 12 € por persona y noche a partir de la tercera y fianza de 150 € que se libera 48 horas después de la salida.',
       cancelH: 'Cancelación flexible', cancelP: 'Cancelación gratuita y reembolso del 100 % hasta 24 horas antes de la entrada (17:00). Con menos de 24 horas solo se cobra la primera noche. Entrada a las 17:00 y salida a las 12:00.',
       garH: 'Garantías de la reserva directa', garP: 'Garantía de mejor precio: si en las 24 horas siguientes a tu reserva encuentras la misma estancia más barata en Booking, Airbnb, Vrbo, Expedia o HomeToGo, igualamos el precio y añadimos un 5 % extra. Garantía Sol: de mayo a septiembre, un día con más de 5 horas de lluvia entre las 10:00 y las 20:00 genera un crédito del 15 % de ese día para tu próxima estancia.',
       resH: 'Lo que dicen los huéspedes', resP: 'Calificación oficial 9,4 sobre 10 («Excepcional») en Booking.com con 61 reseñas verificadas: personal 9,5 · servicios 9,4 · confort 9,3 · ubicación 9,1. En Google, 5,0 sobre 5. Puedes comprobarlo en nuestro perfil público.',
@@ -330,7 +331,7 @@ function cuerpoHome(lang: Lang): string {
     gl: {
       casaH: 'A casa', casaP: 'Ático de 230 m² con tres dormitorios, tres baños e terraza panorámica de 50 m² sobre a ría, con O Grove enfronte e Sálvora e Ons á dereita, no porto de Aguiño. Capacidade para 6 persoas. Garaxe privado (praza n.º 12), cheminea de leña, bañeira de hidromasaxe na suite principal, cama de 200×200 con ventá Velux, TV de 75 polgadas, despacho con monitor externo e fibra de 1 Gbps con Wi-Fi 6. Café de benvida.',
       dondeH: 'Onde está', dondeP: 'Rúa Francisco Lorenzo Mariño 93, Ático F · 15965 Aguiño (Ribeira, A Coruña). A lonxa e o porto pesqueiro, a 350 metros a pé — famosos polos percebes dos baixos de Aguiño. Praia a poucos minutos, Corrubedo a 6,5 km, Castro de Baroña a 22 km e Santiago de Compostela a 50 minutos pola autovía AG-11. Vivenda de uso turístico VUT-CO-007656.',
-      reservaH: 'Reserva directa: prezos e pagamento', reservaP: 'Desde 95 €/noite (tarifa dinámica por datas e ocupación; o prezo real do mes móstrase na portada xunto ao buscador). A limpeza final, a roupa de cama e as toallas están incluídas, sen comisións de plataforma. Sinal do 30 % ao reservar (tarxeta Stripe ou PayPal, ligazón segura); o 70 % restante cóbrase 7 días antes da entrada. Estancia mínima de 2 noites, suplemento de 15 € por persoa e noite a partir da terceira e fianza de 150 € que se libera 48 horas despois da saída.',
+      reservaH: 'Reserva directa: prezos e pagamento', reservaP: 'Desde 95 €/noite (tarifa dinámica por datas e ocupación; o prezo real do mes móstrase na portada xunto ao buscador). A limpeza final, a roupa de cama e as toallas están incluídas, sen comisións de plataforma. Sinal do 30 % ao reservar (tarxeta Stripe ou PayPal, ligazón segura); o 70 % restante cóbrase 7 días antes da entrada. Estancia mínima de 2 noites, suplemento de 12 € por persoa e noite a partir da terceira e fianza de 150 € que se libera 48 horas despois da saída.',
       cancelH: 'Cancelación flexible', cancelP: 'Cancelación gratuíta e reembolso do 100 % ata 24 horas antes da entrada (17:00). Con menos de 24 horas só se cobra a primeira noite. Entrada ás 17:00 e saída ás 12:00.',
       garH: 'Garantías da reserva directa', garP: 'Garantía de mellor prezo: se nas 24 horas seguintes á túa reserva atopas a mesma estadía máis barata en Booking, Airbnb, Vrbo, Expedia ou HomeToGo, igualamos o prezo e engadimos un 5 % extra. Garantía Sol: de maio a setembro, un día con máis de 5 horas de chuvia entre as 10:00 e as 20:00 xera un crédito do 15 % dese día para a túa próxima estadía.',
       resH: 'O que din os hóspedes', resP: 'Cualificación oficial 9,4 sobre 10 («Excepcional») en Booking.com con 61 recensións verificadas: persoal 9,5 · servizos 9,4 · confort 9,3 · localización 9,1. En Google, 5,0 sobre 5. Podes comprobalo no noso perfil público.',
@@ -440,30 +441,80 @@ function relHtml(artId: string): string {
 </section>`;
 }
 
+/** Markdown mínimo → HTML para el cuerpo estático de los artículos (parrafos,
+ *  ## encabezados, listas -/1., negritas, cursivas y enlaces). */
+function mdHtml(md: string): string {
+  const escHtml = (x: string) => x.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const inline = (x: string) =>
+    escHtml(x)
+      .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+      .replace(/\*([^*]+)\*/g, '<em>$1</em>')
+      .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" style="color:#1A3A5C;text-decoration:underline;">$1</a>');
+  const out: string[] = [];
+  let lista: 'ul' | 'ol' | null = null;
+  let parrafo: string[] = [];
+  const cerrarLista = () => { if (lista) { out.push(`</${lista}>`); lista = null; } };
+  const cerrarParrafo = () => { if (parrafo.length) { out.push(`<p style="max-width:44rem;margin:0.6rem auto;padding:0 1.5rem;font-family:Georgia,'Times New Roman',serif;font-size:1rem;color:#3a4a5c;line-height:1.75;">${parrafo.join(' ')}</p>`); parrafo = []; } };
+  for (const linea of md.split('\n')) {
+    const t = linea.trim();
+    if (!t) { cerrarLista(); cerrarParrafo(); continue; }
+    const h = t.match(/^(#{2,4})\s+(.*)$/);
+    if (h) {
+      cerrarLista(); cerrarParrafo();
+      const n = h[1].length;
+      out.push(`<h${n} style="max-width:44rem;margin:1.6rem auto 0.4rem;padding:0 1.5rem;font-family:Georgia,'Times New Roman',serif;font-size:1.35rem;color:#1A3A5C;">${inline(h[2])}</h${n}>`);
+      continue;
+    }
+    const ul = t.match(/^[-•]\s+(.*)$/);
+    const ol = t.match(/^\d+\.\s+(.*)$/);
+    if (ul || ol) {
+      cerrarParrafo();
+      const tipo: 'ul' | 'ol' = ul ? 'ul' : 'ol';
+      if (lista !== tipo) { cerrarLista(); lista = tipo; out.push(`<${tipo} style="max-width:42rem;margin:0.4rem auto;padding:0 2.5rem;font-family:Georgia,'Times New Roman',serif;font-size:1rem;color:#3a4a5c;line-height:1.75;list-style:${tipo === 'ul' ? 'disc' : 'decimal'};">`); }
+      out.push(`<li>${inline((ul ?? ol)![1])}</li>`);
+      continue;
+    }
+    cerrarLista();
+    parrafo.push(inline(t));
+  }
+  cerrarLista(); cerrarParrafo();
+  return out.join('\n');
+}
+
 for (const art of ARTICLES) {
   if (!art.slug) continue;
   const path = `bitacora/${art.slug}`;
   const urlEs = urlDe('es', path);
-  const alts = [{ lang: 'es', url: urlEs }, { lang: 'x-default', url: urlEs }];
   for (const lang of LANGS) {
+    const key = `art.${art.id}`;
+    const trad = TRANSLATIONS[`${key}.content`];
+    const titulo = trc(`${key}.title`, lang, art.title);
+    const excerpt = trc(`${key}.excerpt`, lang, art.excerpt);
+    const contenidoMd = trad && trad[lang] ? trad[lang] : art.content;
+    const cuerpo = mdHtml(contenidoMd);
     paginas.push({
       archivo: archivoDe(lang, path),
-      url: urlEs,
-      lang: 'es',
-      title: seoTitle(art.title),
-      description: seoDescription(art.excerpt),
-      h1: art.title,
-      intro: art.excerpt,
-      cuerpo: relHtml(art.id),
-      alternates: alts,
+      url: urlDe(lang, path),
+      lang,
+      title: seoTitle(titulo),
+      description: seoDescription(excerpt),
+      h1: titulo,
+      intro: excerpt,
+      cuerpo,
+      alternates: [
+        { lang: 'es', url: urlEs },
+        { lang: 'en', url: urlDe('en', path) },
+        { lang: 'gl', url: urlDe('gl', path) },
+        { lang: 'x-default', url: urlEs },
+      ],
       breadcrumb: [
         { name: 'Illas Atlánticas Ático', url: `${BASE}/` },
         { name: 'Cuaderno de Bitácora', url: `${BASE}/bitacora` },
-        { name: art.title, url: urlEs },
+        { name: titulo, url: urlDe(lang, path) },
       ],
       article: {
-        headline: art.title,
-        description: art.excerpt,
+        headline: titulo,
+        description: excerpt,
         author: art.author ?? 'Cuaderno Atlántico',
         datePublished: fechaISO(art.date),
       },
