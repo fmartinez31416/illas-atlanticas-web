@@ -213,6 +213,34 @@ export function BookingWidget({ initialCheckIn, initialCheckOut }: BookingWidget
   };
 
   const locCal = lang === 'en' ? 'en-GB' : lang === 'gl' ? 'gl-ES' : 'es-ES';
+
+  // Noches libres como texto junto al calendario (AgentGrader #2): fechas REALES
+  // desde el JSON estático de SOLO LECTURA (/api/availability.json, refresco diario).
+  const [proximasLibres, setProximasLibres] = useState<{ texto: string; min: number } | null>(null);
+  useEffect(() => {
+    let vivo = true;
+    fetch(`${import.meta.env.BASE_URL}api/availability.json`)
+      .then((r) => r.json())
+      .then((d) => {
+        if (!vivo || !d?.dias_libres?.length) return;
+        const dias: string[] = d.dias_libres.map((x: { fecha: string }) => String(x.fecha));
+        const f = (s: string) => new Date(`${s.slice(0, 4)}-${s.slice(4, 6)}-${s.slice(6, 8)}T12:00:00`);
+        const fmt = (s: string) => f(s).toLocaleDateString(locCal, { day: 'numeric', month: 'short' });
+        const grupos: string[] = [];
+        let ini = dias[0];
+        let prev = dias[0];
+        for (let i = 1; i < dias.length; i++) {
+          const hoy = dias[i];
+          if ((f(hoy).getTime() - f(prev).getTime()) === 86400000) { prev = hoy; continue; }
+          grupos.push(fmt(ini) === fmt(prev) ? fmt(ini) : `${fmt(ini)}–${fmt(prev)}`);
+          ini = prev = hoy;
+        }
+        grupos.push(fmt(ini) === fmt(prev) ? fmt(ini) : `${fmt(ini)}–${fmt(prev)}`);
+        setProximasLibres({ texto: grupos.slice(0, 3).join(' · '), min: Number(d.estancia_minima_noches) || 2 });
+      })
+      .catch(() => { /* sin dato, sin línea */ });
+    return () => { vivo = false; };
+  }, []);
   // Calendario: UN mes visible con navegación (antes 3 meses siempre desplegados)
   const [mesOffset, setMesOffset] = useState(0); // 0 = mes actual … 2 = dentro de dos meses
   const mesActual = (() => {
@@ -549,6 +577,15 @@ export function BookingWidget({ initialCheckIn, initialCheckOut }: BookingWidget
                   : avail
                     ? t("disponibilidad.hint", { a: formatearFecha(avail.checkIn), b: formatearFecha(avail.checkOut), n: avail.noches || nights, total: avail.total || Math.round((avail.price || 0) * nights), p: avail.price })
                     : ''}
+            </p>
+          )}
+
+          {/* Noches libres como texto (AgentGrader #2) */}
+          {proximasLibres && (
+            <p className="mt-3 text-[11px] text-stone-600 text-center">
+              {t("Próximas noches libres:")}{' '}
+              <span className="font-semibold text-[#1A3A5C]">{proximasLibres.texto}</span>{' '}
+              · {t("noches.minimo", { n: proximasLibres.min })}
             </p>
           )}
 

@@ -43,3 +43,9 @@
 - Aguiño es el puerto de embarque hacia la isla de Sálvora (Parque Nacional Marítimo-Terrestre das Illas Atlánticas; cupo limitado de visitantes por día).
 - La lonja de Aguiño subasta a profesionales cuando regresa la flota del marisqueo, según especie y vedas. La de Ribeira, por la tarde tras la llegada de los barcos. El público compra en la plaza de abastos de Ribeira (conviene madrugar).
 - El marisqueo es actividad regulada y exclusiva de profesionales con permiso; está prohibido para terceros, de día y de noche.
+
+## API para agentes de reserva (solo lectura)
+- [OpenAPI](https://illasatlanticasatico.es/api/openapi.json): descripción de la API de disponibilidad para agentes (MCP/A2A/OpenAPI).
+- [Disponibilidad](https://illasatlanticasatico.es/api/availability.json): noches libres con precio base y estancia mínima (próximos 90 días, refresco diario desde Beds24).
+- [Condiciones resumidas](https://illasatlanticasatico.es/api/condiciones.json): precios, pago, cancelación y suplementos (ES/EN/GL).
+- La reserva real se confirma SIEMPRE en el motor de Beds24 (https://illasatlanticasatico.es/#reservas) con depósito del 30 %. La API no escribe ni guarda datos personales.
