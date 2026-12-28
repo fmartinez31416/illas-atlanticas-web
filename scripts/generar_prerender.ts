@@ -92,10 +92,10 @@ function fechaISO(date: string): string | undefined {
   return undefined;
 }
 
-const NAV_LABELS: Record<Lang, { inicio: string; club: string; gastro: string; bitacora: string; plan: string; lonja: string; musica: string; legal: string; reserva: string; reservarAqui: string; whatsapp: string; telefono: string }> = {
-  es: { inicio: 'Inicio', club: 'El club', gastro: 'Gastronomía', bitacora: 'Bitácora', plan: 'Atalaia', lonja: 'La lonja', musica: 'Música', legal: 'Legal', reserva: 'Reserva directa', reservarAqui: 'Reservar el ático', whatsapp: 'WhatsApp', telefono: '606 025 318' },
-  en: { inicio: 'Home', club: 'The club', gastro: 'Gastronomy', bitacora: 'Journal', plan: 'Atalaia', lonja: 'Fish market', musica: 'Music', legal: 'Legal', reserva: 'Direct booking', reservarAqui: 'Book the penthouse', whatsapp: 'WhatsApp', telefono: '606 025 318' },
-  gl: { inicio: 'Inicio', club: 'O club', gastro: 'Gastronomía', bitacora: 'Bitácora', plan: 'Atalaia', lonja: 'A lonxa', musica: 'Música', legal: 'Legal', reserva: 'Reserva directa', reservarAqui: 'Reservar o ático', whatsapp: 'WhatsApp', telefono: '606 025 318' },
+const NAV_LABELS: Record<Lang, { inicio: string; club: string; gastro: string; bitacora: string; plan: string; lonja: string; musica: string; legal: string; reserva: string; reservarAqui: string; whatsapp: string; telefono: string; chat: string }> = {
+  es: { inicio: 'Inicio', club: 'El club', gastro: 'Gastronomía', bitacora: 'Bitácora', plan: 'Atalaia', lonja: 'La lonja', musica: 'Música', legal: 'Legal', reserva: 'Reserva directa', reservarAqui: 'Reservar el ático', whatsapp: 'WhatsApp', telefono: '606 025 318', chat: 'Chat con Nía' },
+  en: { inicio: 'Home', club: 'The club', gastro: 'Gastronomy', bitacora: 'Journal', plan: 'Atalaia', lonja: 'Fish market', musica: 'Music', legal: 'Legal', reserva: 'Direct booking', reservarAqui: 'Book the penthouse', whatsapp: 'WhatsApp', telefono: '606 025 318', chat: 'Chat with Nía' },
+  gl: { inicio: 'Inicio', club: 'O club', gastro: 'Gastronomía', bitacora: 'Bitácora', plan: 'Atalaia', lonja: 'A lonxa', musica: 'Música', legal: 'Legal', reserva: 'Reserva directa', reservarAqui: 'Reservar o ático', whatsapp: 'WhatsApp', telefono: '606 025 318', chat: 'Chat con Nía' },
 };
 
 /** Navegación estática con <a> REALES dentro de #root: los rastreadores de HTML crudo
@@ -116,6 +116,7 @@ function shellNav(p: Pagina): string {
     // WhatsApp y teléfono. Los agentes que no ejecutan JS deben ver cómo reservar.
     [L.reservarAqui, `${BASE}/#reservas`],
     [L.whatsapp, 'https://wa.me/34606025318'],
+    [L.chat, 'https://nia.illasatlanticasatico.es/'],
     [L.telefono, 'tel:+34606025318'],
   ];
   const items = enlaces
@@ -183,7 +184,7 @@ function productLd(p: Pagina): string {
       "@context": "https://schema.org",
       "@type": "Product",
       "name": "Illas Atlánticas Ático — ático vacacional en Aguiño (Ribeira)",
-      "description": "Ático vacacional de 230 m² con terraza panorámica frente a las islas de Sálvora y Ons, a 350 m de la lonja de Aguiño. VUT-CO-007656.",
+      "description": "Ático vacacional de 230 m² con terraza panorámica sobre la ría —O Grove enfrente, Sálvora y Ons a la derecha—, a 350 m de la lonja de Aguiño. VUT-CO-007656.",
       "url": "${p.url}",
       "image": "${BASE}/01_hero_portada.webp",
       "brand": { "@type": "Organization", "name": "Illas Atlánticas Ático" },
@@ -297,7 +298,7 @@ function cuerpoHome(lang: Lang): string {
   const P = 'style="max-width:44rem;margin:0 auto 0.9rem;padding:0 1.5rem;color:#3a4a5c;line-height:1.85;font-size:0.95rem;"';
   const T: Record<Lang, Record<string, string>> = {
     es: {
-      casaH: 'La casa', casaP: 'Ático de 230 m² con tres dormitorios, tres baños y terraza panorámica de 50 m² frente a las islas de Sálvora y Ons, en el puerto de Aguiño. Capacidad para 6 personas. Garaje privado (plaza n.º 12), chimenea de leña, bañera de hidromasaje en la suite principal, cama de 200×200 con ventana Velux, TV de 75 pulgadas, despacho con monitor externo y fibra de 1 Gbps con Wi-Fi 6. Café de bienvenida.',
+      casaH: 'La casa', casaP: 'Ático de 230 m² con tres dormitorios, tres baños y terraza panorámica de 50 m² sobre la ría, con O Grove enfrente y Sálvora y Ons a la derecha, en el puerto de Aguiño. Capacidad para 6 personas. Garaje privado (plaza n.º 12), chimenea de leña, bañera de hidromasaje en la suite principal, cama de 200×200 con ventana Velux, TV de 75 pulgadas, despacho con monitor externo y fibra de 1 Gbps con Wi-Fi 6. Café de bienvenida.',
       dondeH: 'Dónde está', dondeP: 'Rúa Francisco Lorenzo Mariño 93, Ático F · 15965 Aguiño (Ribeira, A Coruña). La lonja y el puerto pesquero, a 350 metros a pie — famosos por los percebes de los bajos de Aguiño. Playa a pocos minutos, Corrubedo a 6,5 km, Castro de Baroña a 22 km y Santiago de Compostela a 50 minutos por la autovía AG-11. Vivienda de uso turístico VUT-CO-007656.',
       reservaH: 'Reserva directa: precios y pago', reservaP: 'Desde 95 €/noche (tarifa dinámica por fechas y ocupación; el precio real del mes se muestra en la portada junto al buscador). La limpieza final, la ropa de cama y las toallas están incluidas, sin comisiones de plataforma. Señal del 30 % al reservar (tarjeta Stripe o PayPal, enlace seguro); el 70 % restante se cobra 7 días antes de la entrada. Estancia mínima de 2 noches, suplemento de 15 € por persona y noche a partir de la tercera y fianza de 150 € que se libera 48 horas después de la salida.',
       cancelH: 'Cancelación flexible', cancelP: 'Cancelación gratuita y reembolso del 100 % hasta 24 horas antes de la entrada (17:00). Con menos de 24 horas solo se cobra la primera noche. Entrada a las 17:00 y salida a las 12:00.',
@@ -312,7 +313,7 @@ function cuerpoHome(lang: Lang): string {
       f5q: '¿Es necesario registrarse?', f5a: 'Sí: por normativa española (RD 933/2021) pedimos el DNI o pasaporte de cada viajero antes de la llegada mediante un enlace seguro (2 minutos por persona).',
     },
     en: {
-      casaH: 'The house', casaP: 'A 230 m² penthouse with three bedrooms, three bathrooms and a 50 m² panoramic terrace facing the islands of Sálvora and Ons, in the harbour of Aguiño. Sleeps 6. Private garage (space no. 12), wood-burning fireplace, whirlpool bathtub in the main suite, 200×200 bed with Velux window, 75-inch TV, study with external monitor and 1 Gbps fibre with Wi-Fi 6. Welcome coffee.',
+      casaH: 'The house', casaP: 'A 230 m² penthouse with three bedrooms, three bathrooms and a 50 m² panoramic terrace over the ría, with O Grove ahead and Sálvora and Ons to the right, in the harbour of Aguiño. Sleeps 6. Private garage (space no. 12), wood-burning fireplace, whirlpool bathtub in the main suite, 200×200 bed with Velux window, 75-inch TV, study with external monitor and 1 Gbps fibre with Wi-Fi 6. Welcome coffee.',
       dondeH: 'Location', dondeP: 'Rúa Francisco Lorenzo Mariño 93, Ático F · 15965 Aguiño (Ribeira, A Coruña). The fish market and harbour are 350 metres away on foot — famous for the goose barnacles of the Aguiño reefs. Beach minutes away, Corrubedo 6.5 km, Castro de Baroña 22 km, Santiago de Compostela 50 minutes via the AG-11 motorway. Tourist-use licence VUT-CO-007656.',
       reservaH: 'Direct booking: prices and payment', reservaP: 'From €95/night (dynamic rate by dates and occupancy; the current month\u2019s real price is shown on the homepage next to the booking widget). Final cleaning, bed linen and towels included, no platform commissions. 30% deposit at booking (Stripe card or PayPal, secure link); the remaining 70% is charged 7 days before check-in. Minimum stay 2 nights, €15 per person per night from the third guest, €150 damage hold released 48 hours after departure.',
       cancelH: 'Flexible cancellation', cancelP: 'Free cancellation with a 100% refund up to 24 hours before check-in (17:00). With less than 24 hours, only the first night is charged. Check-in 17:00, check-out 12:00.',
@@ -327,7 +328,7 @@ function cuerpoHome(lang: Lang): string {
       f5q: 'Do I need to register?', f5a: 'Yes: under Spanish law (RD 933/2021) we collect the ID or passport of every traveller before arrival via a secure link (2 minutes per person).',
     },
     gl: {
-      casaH: 'A casa', casaP: 'Ático de 230 m² con tres dormitorios, tres baños e terraza panorámica de 50 m² fronte ás illas de Sálvora e Ons, no porto de Aguiño. Capacidade para 6 persoas. Garaxe privado (praza n.º 12), cheminea de leña, bañeira de hidromasaxe na suite principal, cama de 200×200 con ventá Velux, TV de 75 polgadas, despacho con monitor externo e fibra de 1 Gbps con Wi-Fi 6. Café de benvida.',
+      casaH: 'A casa', casaP: 'Ático de 230 m² con tres dormitorios, tres baños e terraza panorámica de 50 m² sobre a ría, con O Grove enfronte e Sálvora e Ons á dereita, no porto de Aguiño. Capacidade para 6 persoas. Garaxe privado (praza n.º 12), cheminea de leña, bañeira de hidromasaxe na suite principal, cama de 200×200 con ventá Velux, TV de 75 polgadas, despacho con monitor externo e fibra de 1 Gbps con Wi-Fi 6. Café de benvida.',
       dondeH: 'Onde está', dondeP: 'Rúa Francisco Lorenzo Mariño 93, Ático F · 15965 Aguiño (Ribeira, A Coruña). A lonxa e o porto pesqueiro, a 350 metros a pé — famosos polos percebes dos baixos de Aguiño. Praia a poucos minutos, Corrubedo a 6,5 km, Castro de Baroña a 22 km e Santiago de Compostela a 50 minutos pola autovía AG-11. Vivenda de uso turístico VUT-CO-007656.',
       reservaH: 'Reserva directa: prezos e pagamento', reservaP: 'Desde 95 €/noite (tarifa dinámica por datas e ocupación; o prezo real do mes móstrase na portada xunto ao buscador). A limpeza final, a roupa de cama e as toallas están incluídas, sen comisións de plataforma. Sinal do 30 % ao reservar (tarxeta Stripe ou PayPal, ligazón segura); o 70 % restante cóbrase 7 días antes da entrada. Estancia mínima de 2 noites, suplemento de 15 € por persoa e noite a partir da terceira e fianza de 150 € que se libera 48 horas despois da saída.',
       cancelH: 'Cancelación flexible', cancelP: 'Cancelación gratuíta e reembolso do 100 % ata 24 horas antes da entrada (17:00). Con menos de 24 horas só se cobra a primeira noite. Entrada ás 17:00 e saída ás 12:00.',
@@ -374,10 +375,10 @@ for (const lang of LANGS) {
         ? 'The Atlantic at your feet — vacation penthouse in Aguiño (Ribeira, Galicia)'
         : 'O Atlántico aos teus pés — ático vacacional en Aguiño (Ribeira, Galicia)',
     intro: lang === 'es'
-      ? 'Tres dormitorios, tres baños y terraza panorámica frente a las islas de Sálvora y Ons, a cinco minutos de la lonja de Aguiño.'
+      ? 'Tres dormitorios, tres baños y terraza panorámica sobre la ría —enfrente, O Grove; a la derecha, Sálvora y Ons—, a cinco minutos de la lonja de Aguiño.'
       : lang === 'en'
-        ? 'Three bedrooms, three bathrooms and a panoramic terrace facing the islands of Sálvora and Ons, five minutes from the Aguiño fish market.'
-        : 'Tres dormitorios, tres baños e terraza panorámica fronte ás illas de Sálvora e Ons, a cinco minutos da lonxa de Aguiño.',
+        ? 'Three bedrooms, three bathrooms and a panoramic terrace over the ría — O Grove ahead; Sálvora and Ons to the right —, five minutes from the Aguiño fish market.'
+        : 'Tres dormitorios, tres baños e terraza panorámica sobre a ría —enfronte, O Grove; á dereita, Sálvora e Ons—, a cinco minutos da lonxa de Aguiño.',
     alternates: alternatesTrilingues(''),
     breadcrumb: [],
     listaArticulos: listaArticulosHtml(lang),
@@ -792,7 +793,7 @@ for (const p of paginas) {
   html = html.replace(
     /<h1 style="[^"]*">[\s\S]*?<\/p>/,
     esHome
-      ? `<img src="/01_hero_portada.webp" srcset="/01_hero_portada_900.webp 900w, /01_hero_portada.webp 1800w" sizes="100vw" alt="Vistas a la ría y a las islas de Sálvora y Ons desde Ático Illas Atlánticas en Aguiño" width="1800" height="1200" fetchpriority="high" decoding="async" style="position:absolute;top:0;left:0;width:100%;height:100vh;object-fit:cover;object-position:center;z-index:0;">\n      <div style="position:relative;z-index:1;padding-top:calc(100vh - 10rem);text-align:center;">\n        <h1 style="font-family:Georgia,'Times New Roman',serif;font-size:2rem;line-height:1.2;color:#f8fafc;text-shadow:0 2px 8px rgba(0,0,0,0.6);padding:2.5rem 1.5rem 0.5rem;">${esc(p.h1)}</h1>\n        <p style="font-family:Georgia,'Times New Roman',serif;font-size:1rem;color:#e7e5e4;text-shadow:0 1px 4px rgba(0,0,0,0.5);padding:0 1.5rem 2.5rem;">${esc(p.intro)}</p>\n      </div>${`<p style="max-width:44rem;margin:0 auto 1rem;padding:0 1.5rem;font-family:Georgia,'Times New Roman',serif;font-size:0.9rem;color:#3a4a5c;text-align:center;">${p.lang === 'en' ? 'Galicia tourist-use dwelling registration ·' : p.lang === 'gl' ? 'Vivenda de uso turístico rexistrada en Galicia ·' : 'Vivienda de uso turístico registrada en Galicia ·'} VUT-CO-007656</p>`}${shellNav(p)}${p.listaArticulos ?? ''}${p.cuerpo ?? ''}${pieEnlacesHtml(p.lang)}`
+      ? `<img src="/01_hero_portada.webp" srcset="/01_hero_portada_900.webp 900w, /01_hero_portada.webp 1800w" sizes="100vw" alt="Vistas de la ría con O Grove enfrente y las islas de Sálvora y Ons a la derecha, desde Ático Illas Atlánticas en Aguiño" width="1800" height="1200" fetchpriority="high" decoding="async" style="position:absolute;top:0;left:0;width:100%;height:100vh;object-fit:cover;object-position:center;z-index:0;">\n      <div style="position:relative;z-index:1;padding-top:calc(100vh - 10rem);text-align:center;">\n        <h1 style="font-family:Georgia,'Times New Roman',serif;font-size:2rem;line-height:1.2;color:#f8fafc;text-shadow:0 2px 8px rgba(0,0,0,0.6);padding:2.5rem 1.5rem 0.5rem;">${esc(p.h1)}</h1>\n        <p style="font-family:Georgia,'Times New Roman',serif;font-size:1rem;color:#e7e5e4;text-shadow:0 1px 4px rgba(0,0,0,0.5);padding:0 1.5rem 2.5rem;">${esc(p.intro)}</p>\n      </div>${`<p style="max-width:44rem;margin:0 auto 1rem;padding:0 1.5rem;font-family:Georgia,'Times New Roman',serif;font-size:0.9rem;color:#3a4a5c;text-align:center;">${p.lang === 'en' ? 'Galicia tourist-use dwelling registration ·' : p.lang === 'gl' ? 'Vivenda de uso turístico rexistrada en Galicia ·' : 'Vivienda de uso turístico registrada en Galicia ·'} VUT-CO-007656</p>`}${shellNav(p)}${p.listaArticulos ?? ''}${p.cuerpo ?? ''}${pieEnlacesHtml(p.lang)}`
       : `<h1 style="font-family:Georgia,'Times New Roman',serif;font-size:2rem;line-height:1.2;color:#1A3A5C;padding:2.5rem 1.5rem 0.5rem;text-align:center;">${esc(p.h1)}</h1>\n      <p style="font-family:Georgia,'Times New Roman',serif;font-size:1rem;color:#3a4a5c;padding:0 1.5rem 2.5rem;text-align:center;">${esc(p.intro)}</p>${`<p style="max-width:44rem;margin:0 auto 1rem;padding:0 1.5rem;font-family:Georgia,'Times New Roman',serif;font-size:0.9rem;color:#3a4a5c;text-align:center;">${p.lang === 'en' ? 'Galicia tourist-use dwelling registration ·' : p.lang === 'gl' ? 'Vivenda de uso turístico rexistrada en Galicia ·' : 'Vivienda de uso turístico registrada en Galicia ·'} VUT-CO-007656</p>`}${shellNav(p)}${p.listaArticulos ?? ''}${p.cuerpo ?? ''}${pieEnlacesHtml(p.lang)}`,
   );
   // JSON-LD por página: Article en artículos; Organization+WebSite en todas
