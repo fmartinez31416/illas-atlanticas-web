@@ -24,7 +24,7 @@ function getFaqItems() { return [
   },
   {
     q: t('¿Qué hay cerca del ático?'),
-    a: t('El puerto pesquero de Aguiño a cuatro minutos a pie (350 m), playas a pocos kilómetros, las islas de Sálvora y Ons enfrente (Parque Nacional Illas Atlánticas), y Santiago de Compostela a 50 minutos por autovía. En esta web tienes LonjaLens, la guía de la lonja y los sabores de Aguiño.'),
+    a: t('El puerto pesquero de Aguiño a cuatro minutos a pie (350 m), playas a pocos kilómetros, O Grove enfrente al otro lado de la ría y las islas de Sálvora y Ons a la derecha (Parque Nacional Illas Atlánticas), y Santiago de Compostela a 50 minutos por autovía. En esta web tienes LonjaLens, la guía de la lonja y los sabores de Aguiño.'),
   },
 ] };
 

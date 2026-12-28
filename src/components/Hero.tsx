@@ -71,7 +71,7 @@ export function Hero({ onOpenBooking }: HeroProps) {
           src={`${import.meta.env.BASE_URL}01_hero_portada.webp`}
           srcSet={`${import.meta.env.BASE_URL}01_hero_portada_900.webp 900w, ${import.meta.env.BASE_URL}01_hero_portada.webp 1800w`}
           sizes="100vw"
-          alt={t("Vistas a la ría y a las islas de Sálvora y Ons desde Ático Illas Atlánticas en Aguiño")}
+          alt={t("Vistas de la ría con O Grove enfrente y las islas de Sálvora y Ons a la derecha, desde Ático Illas Atlánticas en Aguiño")}
           className="absolute inset-0 w-full h-full object-cover object-center anim-scroll-zoom"
           loading="eager"
           fetchPriority="high"
@@ -125,7 +125,7 @@ export function Hero({ onOpenBooking }: HeroProps) {
             id="hero-subtitle"
             className="text-lg sm:text-xl md:text-2xl text-stone-100 font-light leading-relaxed font-serif [text-shadow:0_2px_18px_rgba(0,0,0,0.65)]"
           >
-            {t("Sálvora desde la cama. La ría desde la terraza. 230 m² frente al Atlántico con tres dormitorios — dos en suite —, tres baños y la puesta de sol sobre la ría, en Aguiño.")}
+            {t("La ría desde la cama. La ría y las islas desde la terraza. 230 m² frente al Atlántico con tres dormitorios — dos en suite —, tres baños y la puesta de sol sobre la ría, en Aguiño.")}
           </p>
         </div>
 

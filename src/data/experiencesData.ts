@@ -37,7 +37,7 @@ export const EXPERIENCES_DATA: GastroExperience[] = [
     subtitle: 'Barcos a Sálvora y Ons, dunas de Corrubedo y calas protegidas',
     category: 'nautica',
     image: '/fotos/pedra_da_ra_pueblo_51.jpg',
-    description: 'La isla de Sálvora preside el horizonte frente al ventanal del ático: su aldea abandonada, el faro y su colonia de aves marinas. Desde el puerto de Aguiño salen barcos a Sálvora y Ons, y para desembarcar en Sálvora hace falta autorización del Parque Nacional — te explicamos cómo pedirla. A diez minutos en coche, las dunas de Corrubedo y los senderos costeros.',
+    description: 'La isla de Sálvora se alza a la derecha de la vista del ático: su aldea abandonada, el faro y su colonia de aves marinas. Desde el puerto de Aguiño salen barcos a Sálvora y Ons, y para desembarcar en Sálvora hace falta autorización del Parque Nacional — te explicamos cómo pedirla. A diez minutos en coche, las dunas de Corrubedo y los senderos costeros.',
     highlights: [
       'Salidas en barco desde el puerto de Aguiño (a 300 m)',
       'Te explicamos los permisos para desembarcar en Sálvora',

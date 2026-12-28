@@ -46,7 +46,7 @@ export function SpacesGrid({ onOpenBooking }: SpacesGridProps) {
             {t("230 m² concebidos para vivir con amplitud")}
           </h2>
           <p className="text-stone-600 text-base sm:text-lg font-light leading-relaxed">
-            {t("Una planta ático con luz marina, 3 dormitorios (dos de ellos con baño en suite), 3 baños completos, despacho independiente y 50 m² de terraza abierta a la ría y a las islas de Sálvora y Ons.")}
+            {t("Una planta ático con luz marina, 3 dormitorios (dos de ellos con baño en suite), 3 baños completos, despacho independiente y 50 m² de terraza abierta a la ría, con O Grove enfrente y las islas de Sálvora y Ons a la derecha.")}
           </p>
         </div>
 

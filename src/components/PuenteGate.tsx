@@ -103,7 +103,7 @@ export function PuenteGate({ onEnter, onVolverCasa }: PuenteGateProps) {
 
         {/* Manifiesto — kaki oliva, 4 líneas */}
         <p className="mt-8 text-[17px] italic font-light leading-[1.55] text-[#9a9a78] max-w-[560px] mx-auto">
-          {t("Caoba, raíz de nogal y latón frente a Sálvora. Cada instrumento marca el estado real de la Ría de Arousa en este instante, y la luz de hoy —sol o luna— bañará el panel con su intensidad exacta.")}
+          {t("Caoba, raíz de nogal y latón sobre la ría, con Sálvora a la derecha. Cada instrumento marca el estado real de la Ría de Arousa en este instante, y la luz de hoy —sol o luna— bañará el panel con su intensidad exacta.")}
         </p>
 
         {/* Dato vivo */}

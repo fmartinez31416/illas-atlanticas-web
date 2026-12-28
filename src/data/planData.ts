@@ -160,7 +160,7 @@ export const ACTIVIDADES: Actividad[] = [
     tipo: 'celebracion', franjas: ['tarde', 'noche'], duracion: '1 h',
     precio: 0, fiabilidad: 'confirmado',
     lluvia: 'cubierto',
-    desc: 'El plan de cada tarde: Sálvora al fondo y la luz del atardecer sobre la ría. Sin moverte de casa.',
+    desc: 'El plan de cada tarde: la luz del atardecer sobre la ría, con Sálvora a la derecha. Sin moverte de casa.',
   },
   {
     id: 'cena',
@@ -191,7 +191,7 @@ export const ACTIVIDADES: Actividad[] = [
     tipo: 'teletrabajo', franjas: ['manana'], duracion: '4 h',
     precio: 0, fiabilidad: 'confirmado',
     lluvia: 'ok',
-    desc: 'Fibra, monitor externo y despacho propio: trabaja mirando a Sálvora y cierra el portátil a la hora de comer.',
+    desc: 'Fibra, monitor externo y despacho propio: trabaja mirando la ría y cierra el portátil a la hora de comer.',
   },
   {
     id: 'dunas_paseo',

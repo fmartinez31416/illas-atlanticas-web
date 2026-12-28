@@ -32,7 +32,7 @@ export function LocationAndSurroundings() {
             {t("Aguiño y la Ría de Arousa: autenticidad marinera")}
           </h2>
           <p className="text-stone-600 text-base sm:text-lg font-light leading-relaxed">
-            {t("Situado en el extremo sur de la península del Barbanza (Ribeira), Aguiño conserva el ritmo tranquilo de un pueblo marinero frente a las islas de Sálvora y Ons, con calas serenas y naturaleza abierta al Atlántico.")}
+            {t("Situado en el extremo sur de la península del Barbanza (Ribeira), Aguiño conserva el ritmo tranquilo de un pueblo marinero frente a la ría —al otro lado, O Grove— y con las islas de Sálvora y Ons a la derecha, con calas serenas y naturaleza abierta al Atlántico.")}
           </p>
           <a href={`/${lang === 'es' ? '' : lang + '/'}bitacora/alquiler-vacacional-ribeira`} className="inline-block mt-4 text-sm font-medium text-stone-900 underline decoration-amber-500/60 underline-offset-4 hover:decoration-amber-500">
             {t("Alquiler vacacional en Ribeira →")}

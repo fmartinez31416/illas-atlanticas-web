@@ -54,9 +54,9 @@ const TEXTOS = {
   volver: { es: 'Volver a la portada', en: 'Back to home', gl: 'Volver á portada' },
   casaTitulo: { es: 'La casa de la que escriben', en: 'The house they write about', gl: 'A casa da que escriben' },
   casaTexto: {
-    es: 'Compruébalo en primera persona: el paseo, la lonja y la terraza sobre Sálvora están a un clic.',
-    en: 'See it for yourself: the walk, the fish market and the terrace over Sálvora are one click away.',
-    gl: 'Compórobao en primeira persoa: o paseo, a lonxa e a terraza sobre Sálvora están a un clic.',
+    es: 'Compruébalo en primera persona: el paseo, la lonja y la terraza sobre la ría están a un clic.',
+    en: 'See it for yourself: the walk, the fish market and the terrace over the ría are one click away.',
+    gl: 'Compórobao en primeira persoa: o paseo, a lonxa e a terraza sobre a ría están a un clic.',
   },
   casaBoton: { es: 'Ver precio y reservar', en: 'Check price and book', gl: 'Ver prezo e reservar' },
 };

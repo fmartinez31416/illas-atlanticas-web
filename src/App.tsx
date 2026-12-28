@@ -411,14 +411,14 @@ function AppInner() {
         <section id="cierre" className="relative min-h-[70svh] w-full flex items-center justify-center overflow-hidden bg-stone-950">
           <img
             src={`${import.meta.env.BASE_URL}footer-bg.webp`}
-            alt={t("Vistas a la ría y a las islas de Sálvora y Ons desde Ático Illas Atlánticas en Aguiño")}
+            alt={t("Vistas de la ría con O Grove enfrente y las islas de Sálvora y Ons a la derecha, desde Ático Illas Atlánticas en Aguiño")}
             className="absolute inset-0 w-full h-full object-cover"
             loading="lazy"
             decoding="async"
           />
           <div className="absolute inset-0 bg-stone-950/65"></div>
           <div className="relative z-10 max-w-3xl mx-auto px-6 py-24 text-center flex flex-col items-center gap-7">
-            <p className="font-serif italic text-stone-200 text-lg sm:text-xl">{t("«Elige tus fechas. Nosotros ponemos la luz sobre Sálvora.»")}</p>
+            <p className="font-serif italic text-stone-200 text-lg sm:text-xl">{t("«Elige tus fechas. Nosotros ponemos la luz sobre la ría.»")}</p>
             <h2 className="text-4xl sm:text-6xl font-serif text-white font-normal tracking-tight leading-[1.1] drop-shadow-md">
               {t("El Atlántico te espera.")}
             </h2>

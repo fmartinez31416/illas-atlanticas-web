@@ -396,7 +396,7 @@ export function DashboardNautico({ onBack, onOpenBooking }: DashboardNauticoProp
         <div className="relative z-[7] mx-auto max-w-[1520px] px-3 pb-16 pt-8 sm:px-6 lg:px-10">
           <div className="mb-7 flex flex-col items-center gap-2 text-center">
             <Plaque title={t("PUENTE DE MANDO · ILLAS ATLÁNTICAS")} className="px-10 py-2.5">
-              {Ex(model.code)} {t("en Aguiño · la misma vista que tiene un capitán fondeado frente a Sálvora")}
+              {Ex(model.code)} {t("en Aguiño · la misma vista que tiene un capitán que sale del puerto: O Grove enfrente y Sálvora a la derecha")}
             </Plaque>
             <p className="mx-auto max-w-2xl px-4 text-center font-serif text-[13px] italic leading-relaxed text-zinc-300/80">
               {t("Previsión de modelo numérico: en Aguiño la ría disuelve las nubes que el píxel pinta. El horizonte manda.")}

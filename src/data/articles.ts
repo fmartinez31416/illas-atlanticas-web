@@ -297,7 +297,7 @@ Las dos playas del parque, A Ladeira y O Vilar —esta última de más de tres k
     tags: ['Invierno', 'Teletrabajo', 'La Casa'],
     featured: false,
     content: `El mar cambia en noviembre
-Aguiño en noviembre no es el pueblo del verano. Las terrazas cierran, las gamelas vuelven al muelle temprano y el Atlántico se queda para quien sabe mirarlo. A veinte metros del agua, la casa se asoma a la ría de Arousa con las islas de Sálvora y Ons al frente. Amanece directo sobre la terraza, y al atardecer la luz se queda sobre el mar: el sol no se ve caer, se ve su reflejo.
+Aguiño en noviembre no es el pueblo del verano. Las terrazas cierran, las gamelas vuelven al muelle temprano y el Atlántico se queda para quien sabe mirarlo. A veinte metros del agua, la casa se asoma a la ría de Arousa con O Grove enfrente y las islas de Sálvora y Ons a la derecha. Amanece directo sobre la terraza, y al atardecer la luz se queda sobre el mar: el sol no se ve caer, se ve su reflejo.
 
 El silencio no es ausencia
 Fuera sigue habiendo vida de pueblo: la lonja a 350 metros, la flota entrando, el astillero, algún coche. Dentro, poco de eso se escucha. No vendemos aislamiento absoluto, porque no existe: vendemos un estudio con chimenea de leña, un despacho con ventana al mar y al pueblo, y la certeza de que nadie va a interrumpirte.
@@ -359,7 +359,7 @@ Algunos ven una amenaza en la IA. Para mí ha sido una oportunidad, y estoy enca
 
 Ribeira es el municipio marinero de la península de O Barbanza, en la boca de la ría de Arousa. Aquí está la lonja más importante de Europa en pesca de bajura: cada tarde laborable, la flota descarga en Aguiño y el pescado y el marisco del día salen a la venta. Eso marca todo lo demás: los bares del puerto sirven lo que se descargó por la mañana, y el aire de la villa es el de un lugar que trabaja, no el de un parque temático.
 
-Frente a la costa quedan las islas de Sálvora y Ons, dentro del Parque Nacional Marítimo-Terrestre de las Islas Atlánticas, y al sur, las dunas y playas de Corrubedo. Santiago de Compostela está a 50 minutos por autovía. Es una de las pocas zonas de Galicia donde mar, ría, parque nacional y ciudad están a la misma distancia de una siesta.
+Frente a la costa, al otro lado de la ría, queda O Grove, y a la derecha las islas de Sálvora y Ons, dentro del Parque Nacional Marítimo-Terrestre de las Islas Atlánticas, y al sur, las dunas y playas de Corrubedo. Santiago de Compostela está a 50 minutos por autovía. Es una de las pocas zonas de Galicia donde mar, ría, parque nacional y ciudad están a la misma distancia de una siesta.
 
 ### Elegir zona: tres maneras de estar en Ribeira
 
@@ -374,7 +374,7 @@ Frente a la costa quedan las islas de Sálvora y Ons, dentro del Parque Nacional
 Somos propietarios, no una agencia: Illas Atlánticas Ático es nuestra casa y la alquilamos directo. Los datos, sin adornos:
 
 - **3 dormitorios y 3 baños, hasta 6 personas** — espacio real, no un sofá cama contado como habitación.
-- **Terraza panorámica de 50 m²** frente a Sálvora y Ons, a 20 metros del agua.
+- **Terraza panorámica de 50 m²** con O Grove enfrente y Sálvora y Ons a la derecha, a 20 metros del agua.
 - **A 4 minutos andando de la lonja** (350 m): el pulso del puerto, casi sin desplazarte; para tu mesa, la plaza de abastos de Ribeira.
 - **Registro oficial VUT-CO-007656** y **9,4 sobre 10 en 61 reseñas verificadas**.
 - Playas a 3 minutos andando; Corrubedo a 10 minutos en coche; Santiago a 50 minutos.
@@ -383,7 +383,7 @@ La casa se reserva directa por nuestra web, sin comisiones de plataforma: señal
 
 ### Preguntas frecuentes
 
-**¿Qué hay justo al lado de la casa?** El puerto pesquero y la lonja de Aguiño a 350 metros, playas a 3 minutos andando, y enfrente las islas de Sálvora y Ons, dentro del Parque Nacional.
+**¿Qué hay justo al lado de la casa?** El puerto pesquero y la lonja de Aguiño a 350 metros, playas a 3 minutos andando, y enfrente, al otro lado de la ría, O Grove, con las islas de Sálvora y Ons a la derecha (Parque Nacional).
 
 **¿Cuánta gente cabe?** Hasta 6 personas en 3 dormitorios con 3 baños. Los precios publicados son para 2 personas; a partir del tercer huésped se aplica un suplemento por persona y noche que se detalla siempre en el presupuesto.
 
@@ -1005,7 +1005,7 @@ Los [faros de la bocana](/bitacora/faros-boca-ria-salvora-corrubedo-ons), el [of
     author: 'Cuaderno Atlántico',
     tags: ['Digital', 'Oficio', 'Puente de Mando', 'Aguiño'],
     featured: true,
-    content: `Un huésped llega al atardecer, sube en el ascensor y abre la terraza. Enfrente, Sálvora y la bocana de la ría. Lo que no ve —porque no debe verlo— es la capa de ingeniería que sostiene esa estancia: sistemas de reserva, guardianes automáticos, un puente de mando meteorológico y un agente de a bordo que trabaja en silencio.
+    content: `Un huésped llega al atardecer, sube en el ascensor y abre la terraza. Enfrente, la ría y O Grove; a la derecha, Sálvora y la bocana. Lo que no ve —porque no debe verlo— es la capa de ingeniería que sostiene esa estancia: sistemas de reserva, guardianes automáticos, un puente de mando meteorológico y un agente de a bordo que trabaja en silencio.
 
 ### I. La capa invisible de la reserva
 
@@ -1039,7 +1039,7 @@ Desde la terraza no se ve nada de esto. Esa es la idea.
 
 ### Lo que el huésped ve
 
-Al final, el huésped solo ve la terraza, el mar y Sálvora al fondo. Que no vea el resto es la señal de que el sistema funciona. El mar se lee; la casa lo traduce.
+Al final, el huésped solo ve la terraza, el mar y Sálvora a la derecha. Que no vea el resto es la señal de que el sistema funciona. El mar se lee; la casa lo traduce.
 
 **Sigue leyendo:** [la guía del alquiler vacacional en Ribeira](/bitacora/alquiler-vacacional-ribeira) y [la guía gastronómica](/gastronomia). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`
   },
@@ -1082,7 +1082,7 @@ En el Puente de esta web, la carta náutica de la ría reproduce estas firmas: c
 
 ### Verlas desde Aguiño
 
-No hace falta barco: en una noche despejada, desde la terraza de la casa se distinguen dos luces —Sálvora al frente y, hacia el sur, Ons—. Para ver la tercera hay que subir al mirador de A Pedra da Ra, en lo alto del pueblo: desde allí, Corrubedo asoma por encima del Barbanza y se ven los tres faros de la bocana a la vez.
+No hace falta barco: en una noche despejada, desde la terraza de la casa se distinguen dos luces —Sálvora a la derecha y, más al sur, Ons—. Para ver la tercera hay que subir al mirador de A Pedra da Ra, en lo alto del pueblo: desde allí, Corrubedo asoma por encima del Barbanza y se ven los tres faros de la bocana a la vez.
 
 El mejor momento es la primera hora tras la puesta de sol, cuando el cielo aún conserva luz y las linternas ya han encendido. Un té en la terraza y los faros contando sus destellos: la manera más barata y más antigua de entender este mar.
 
@@ -1243,20 +1243,20 @@ export const FOOTERS: Record<string, string> = {
   '20': 'Volver a Aguiño al caer la tarde, con la ría en calma y la casa esperando con la chimenea encendida, es el cierre natural de este plan de invierno. Consulta las fechas y reserva tu escapada: en temporada baja el parque es más tuyo.',
   '17': 'El equipo no duerme y la casa tampoco: calendario, precios y puertas de servicio vigilados a todas horas. La mejor forma de verlo funcionar es llegar; mira las fechas.',
   '16': 'Elegiste bien la zona: la guía termina donde empieza la casa — en Aguiño, a diez minutos del centro de Ribeira y con la ría como vecina. Cuando quieras comprobar en persona lo que aquí se describe, mira las fechas.',
-  '14': 'Cortegada espera a doscientos metros de Carril, al otro lado de la ría; se llega en barco y se recuerda como la isla del lauredal. De vuelta a Aguiño te espera la casa — con Sálvora, esa sí, delante de la terraza.',
+  '14': 'Cortegada espera a doscientos metros de Carril, al otro lado de la ría; se llega en barco y se recuerda como la isla del lauredal. De vuelta a Aguiño te espera la casa — con Sálvora a la vista desde la terraza.',
   '15': 'La leyenda dice que la sirena se dejaba oír desde la costa; los huéspedes solo confirman el rumor del mar al amanecer. Duerme a un golpe de vista de la isla y juzga tú mismo.',
   '12': 'El tesoro de Rande sigue en el fondo de la ría, donde lo dejó la historia. Las Cíes, en cambio, asoman en el horizonte los días despejados — una vista lejana, como corresponde a una frontera del Atlántico.',
   '13': 'El Buraco ruge en Ons, la isla que cierra la bocana de la ría; su rumor llega a quien la navega, y su silueta, en días claros, al que mira desde la costa. El otro rumor de la casa es el de la lonja, a un paseo.',
   '10': 'La Laxe espera a quien camine Ons con la marea a favor; de vuelta, la casa espera con la bañera de hidromasaje para los que caminaron de más. Las vistas desde la terraza se agradecen sin andar un metro.',
   '11': 'César no pudo con las Cíes, y desde Aguiño no hay barcos que lleven hasta ellas: se ven a lo lejos, los días claros. A Sálvora sí se va en barco desde el puerto — a dos calles de la casa.',
-  '1': 'La memoria del Santa Isabel vive en Sálvora, y Sálvora se ve desde la casa. Ven a dormir frente a la isla que guarda una de las mayores gestas civiles del mar gallego.',
+  '1': 'La memoria del Santa Isabel vive en Sálvora, y Sálvora se ve desde la casa. Ven a dormir frente a la ría, con la isla que guarda una de las mayores gestas civiles del mar gallego.',
   '2': 'La línea recta de los mapas de reservas ignora el agua: O Grove y A Lanzada parecen a un paso y hay que rodear la ría. En la casa, las distancias son las reales: la lonja, a 350 metros andando.',
   '3': 'El percebe de Aguiño se juega la vida en la rompiente y se subasta en la lonja, a un paseo de la casa. Cómpralo por la mañana en la plaza de abastos de Ribeira, cuécelo por la noche y cómetelo mirando la ría.',
   '4': 'Las bateas son la arquitectura del mar: se ven todas desde la terraza, ordenadas como un viñedo flotante. Y el mejillón que crían, en la lonja de Aguiño, a cuatro minutos a pie.',
   'la-falacia-del-mapa-del-tiempo-microclima-aguiño': 'El mapa del tiempo miente a un kilómetro; la ría dice la verdad cada mañana. Si quieres tu propio pronóstico, la casa tiene el mejor observatorio: la terraza.',
   '6': 'La guía está escrita desde la casa: todo lo que en ella se cuenta queda a un paseo, en barco o a la vista. Ven con la guía leída y marca los lugares con los pies.',
   '7': 'Este artículo describe la casa por dentro; la única forma de comprobar que no exagera es dormir en ella. Las vistas no se describen dos veces: se comprueban.',
-  '8': 'Por la noche, desde la terraza, se ven dos faros de la bocana: Sálvora, delante, y Ons al fondo. Corrubedo queda para el mirador de A Pedra da Ra — y para quien navega.',
+  '8': 'Por la noche, desde la terraza, se ven dos faros de la bocana: Sálvora a la derecha y Ons al fondo. Corrubedo queda para el mirador de A Pedra da Ra — y para quien navega.',
   '9': 'El Índice puntúa con matemáticas; el paladar puntúa con la cena. Duerme en la casa y somete el ranking a prueba en persona: los 27 locales están a un paseo o a un paseo en coche.',
   '24': "La copa no miente: bebe el albariño y sabrás a qué sabe la niebla del Salnés.",
   '25': "Enfrente, la ría y O Grove; a la derecha, Sálvora y Ons. El ático, para dos, espera en illasatlanticasatico.es.",

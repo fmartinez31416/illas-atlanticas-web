@@ -5,7 +5,7 @@ const STORAGE_KEY = 'ia_consent'; // 'accepted' | 'necessary' | null
 
 function applyConsent(accepted: boolean) {
   try {
-    window.dispatchEvent(new CustomEvent('ia-consent', { detail: { accepted } }));
+    window.dispatchEvent(new CustomEvent('ia-consent', { detail: { accepted, rejected: !accepted } }));
   } catch {
     /* sin listener de gtag: no pasa nada */
   }
