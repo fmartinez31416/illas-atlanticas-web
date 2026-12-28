@@ -1,0 +1,43 @@
+{
+  "generado": "2026-12-28T15:18:56Z",
+  "fuente": "Beds24 getRoomDates (v1)",
+  "nota": "Disponibilidad de SOLO LECTURA para agentes, refrescada a diario. La reserva real se confirma SIEMPRE en Beds24 con el deposito del 30%.",
+  "estancia_minima_noches": 2,
+  "dias_libres": [
+    {
+      "fecha": "20270211",
+      "precio_base": 100.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270212",
+      "precio_base": 98.0,
+      "min_noches": 2
+    },
+    {
+      "fecha": "20270213",
+      "precio_base": 98.0,
+      "min_noches": 3
+    },
+    {
+      "fecha": "20270214",
+      "precio_base": 106.0,
+      "min_noches": 3
+    },
+    {
+      "fecha": "20270326",
+      "precio_base": 168.0,
+      "min_noches": 4
+    },
+    {
+      "fecha": "20270327",
+      "precio_base": 168.0,
+      "min_noches": 4
+    },
+    {
+      "fecha": "20270328",
+      "precio_base": 132.0,
+      "min_noches": 4
+    }
+  ]
+}

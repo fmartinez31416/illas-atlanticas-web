@@ -1,0 +1,77 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Illas Atlánticas Ático — API de disponibilidad para agentes",
+    "description": "API de SOLO LECTURA para agentes de reserva (MCP, A2A o cliente OpenAPI): noches libres, precio base por noche y condiciones. La reserva real se confirma SIEMPRE en el motor de Beds24 (https://illasatlanticasatico.es/#reservas) con un depósito del 30 %. Sin escritura, sin datos personales, refresco diario.",
+    "version": "1.0.0"
+  },
+  "servers": [
+    { "url": "https://illasatlanticasatico.es" }
+  ],
+  "paths": {
+    "/api/availability.json": {
+      "get": {
+        "summary": "Noches libres con precio base y estancia mínima (próximos 90 días)",
+        "description": "Refrescado a diario desde Beds24 (getRoomDates). dias_libres[]: {fecha (YYYYMMDD), precio_base (EUR/noche para 2 personas), min_noches}. El suplemento es 15 EUR por persona y noche a partir de la 3ª persona (máximo 6). El total para una estancia = suma de precio_base de las noches + suplemento si procede.",
+        "responses": {
+          "200": {
+            "description": "Disponibilidad en formato JSON estático",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/Availability" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/condiciones.json": {
+      "get": {
+        "summary": "Condiciones de reserva resumidas (es/en/gl)",
+        "responses": {
+          "200": {
+            "description": "Condiciones de reserva",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "es": { "type": "string" },
+                    "en": { "type": "string" },
+                    "gl": { "type": "string" }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Availability": {
+        "type": "object",
+        "properties": {
+          "generado": { "type": "string", "description": "Fecha de generación (ISO 8601 UTC, refresco diario)" },
+          "fuente": { "type": "string" },
+          "nota": { "type": "string" },
+          "estancia_minima_noches": { "type": "integer" },
+          "dias_libres": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "fecha": { "type": "string", "pattern": "^[0-9]{8}$", "description": "YYYYMMDD" },
+                "precio_base": { "type": "number", "description": "EUR/noche para 2 personas" },
+                "min_noches": { "type": "integer" }
+              },
+              "required": ["fecha", "precio_base", "min_noches"]
+            }
+          }
+        },
+        "required": ["generado", "dias_libres"]
+      }
+    }
+  }
+}
