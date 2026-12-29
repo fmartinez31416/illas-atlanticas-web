@@ -59,7 +59,7 @@ export function useI18n(): I18n {
 export const PAGE_META: Record<Lang, { title: string; description: string }> = {
   es: {
     title: 'Ático frente al mar en Aguiño · Illas Atlánticas Ático',
-    description: 'Ático de 230 m² frente al Atlántico en Aguiño (Ribeira, Rías Baixas). Marisqueo, islas de Sálvora y Ons, lonja y calma. Reserva directa sin comisiones.',
+    description: 'Ático de 230 m² frente al Atlántico en Aguiño (Ribeira, Rías Baixas). Percebes en la lonja, islas de Sálvora y Ons y calma. Reserva directa sin comisiones.',
   },
   en: {
     title: 'Seafront penthouse in Aguiño, Ribeira · Illas Atlánticas',
@@ -67,7 +67,7 @@ export const PAGE_META: Record<Lang, { title: string; description: string }> = {
   },
   gl: {
     title: 'Ático fronte ao mar en Aguiño · Illas Atlánticas Ático',
-    description: 'Ático de 230 m² diante do Atlántico en Aguiño (Ribeira, Rías Baixas). Marisqueo, illas de Sálvora e Ons, lonxa e calma. Reserva directa sen comisións.',
+    description: 'Ático de 230 m² diante do Atlántico en Aguiño (Ribeira, Rías Baixas). Percebes na lonxa, illas de Sálvora e Ons e calma. Reserva directa sen comisións.',
   },
 };
 
