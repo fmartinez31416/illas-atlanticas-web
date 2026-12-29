@@ -36,4 +36,29 @@
       analytics_storage: ok ? 'granted' : 'denied'
     });
   });
+  // Embudo de reserva (auditoría 29-dic): medir cada clic hacia la reserva.
+  // begin_checkout = clic en cualquier CTA de reserva (Beds24, #reservas, botones).
+  // generate_lead = clic en el WhatsApp del anfitrión (canal de venta alternativo).
+  document.addEventListener('click', function (e) {
+    var el = e.target;
+    if (!el || !el.closest) return;
+    var a = el.closest('a,button');
+    if (!a) return;
+    var href = (a.getAttribute && a.getAttribute('href')) || '';
+    var texto = ((a.innerText || a.textContent || '') + ' ' + (a.getAttribute('aria-label') || '')).trim();
+    var esWhats = /wa\.me|whatsapp/.test(href);
+    var esReserva = /beds24\.com/.test(href) || /reserv/i.test(texto) || /reserv/i.test(href) || (a.id === 'reservar');
+    if (esReserva) {
+      gtag('event', 'begin_checkout', {
+        cta: texto.slice(0, 80) || href.slice(0, 80),
+        cta_url: href.slice(0, 160),
+        page: location.pathname
+      });
+    } else if (esWhats) {
+      gtag('event', 'generate_lead', {
+        cta: texto.slice(0, 80) || 'WhatsApp',
+        page: location.pathname
+      });
+    }
+  }, true);
 })();
