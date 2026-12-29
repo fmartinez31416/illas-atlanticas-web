@@ -1203,7 +1203,7 @@ Quien bebe la copa y cierra los ojos puede saborearlo todo: la abadía de piedra
 - **Suite principal** con cama de 200×200, dos ventanas (una Velux a la ría y al pueblo, otra a la perpendicular de la terraza) y **bañera de hidromasaje** en su baño, con otra Velux.
 - **3 baños y 3 dormitorios** para 6 personas: una pareja usa una habitación y tiene la casa entera para dos.
 - **Salida a las 12:00** y entrada a las 17:00: desayuno sin prisa el último día.
-- Chimenea de leña, garaje privado, fibra de 1 Gbps con Wi-Fi 6 y café de bienvenida.
+- Chimenea de leña (el centro de la casa en otoño e invierno), garaje privado, fibra de 1 Gbps con Wi-Fi 6 y café de bienvenida.
 
 ## Qué se ve desde la casa
 
@@ -1213,7 +1213,7 @@ Desde la terraza, la perpendicular cruza la ría y termina en O Grove. A la izqu
 
 - Desde **95 €/noche** para 2 personas, tarifa dinámica por fechas. El suplemento de 12 €/persona/noche empieza en la tercera persona: una pareja paga siempre el precio base.
 - Estancia mínima de 2 noches. Tres tarifas: Flexible (30 % al reservar y 70 % 5 días antes, o 100 % a 30 días o menos), Semiflexible −8 % (sin reembolso, un cambio de fecha) y No reembolsable −12 %. Pagos con tarjeta o PayPal.
-- **Cancelación gratuita hasta 24 h antes.** Limpieza final, sábanas y toallas incluidas. Sin comisiones de plataforma: la mejor tarifa oficial.
+- **Cancelación gratuita hasta 24 h antes.** Limpieza final, sábanas y toallas incluidas. Sin comisiones de plataforma: la mejor tarifa oficial.\n\n## Pack Invierno en Parejas (+35 €/noche)\n\n- Para dos, de octubre a marzo. A la llegada: botella de albariño gallego bien fría, briquetas para la chimenea con el fuego a punto y salida a las 14:00 — una mañana sin reloj — con tu plaza de garaje.\n- Se añade a la estancia en el motor de reservas (selecciona el pack al confirmar). La tarifa clásica para dos se mantiene.
 
 ## El plan de dos en Aguiño
 
