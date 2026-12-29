@@ -1212,7 +1212,7 @@ Desde la terraza, la perpendicular cruza la ría y termina en O Grove. A la izqu
 ## Precios para parejas
 
 - Desde **95 €/noche** para 2 personas, tarifa dinámica por fechas. El suplemento de 12 €/persona/noche empieza en la tercera persona: una pareja paga siempre el precio base.
-- Estancia mínima de 2 noches. Señal del 30 % al reservar (tarjeta o PayPal); el 70 % restante, 7 días antes de la entrada.
+- Estancia mínima de 2 noches. Tres tarifas: Flexible (30 % al reservar y 70 % 5 días antes, o 100 % a 30 días o menos), Semiflexible −8 % (sin reembolso, un cambio de fecha) y No reembolsable −12 %. Pagos con tarjeta o PayPal.
 - **Cancelación gratuita hasta 24 h antes.** Limpieza final, sábanas y toallas incluidas. Sin comisiones de plataforma: la mejor tarifa oficial.
 
 ## El plan de dos en Aguiño
