@@ -543,7 +543,7 @@ function cuerpoVista(lang: Lang, key: string): string {
   const L = 'style="max-width:44rem;margin:0 auto 1.5rem;padding:0 1.5rem 0 2.4rem;font-family:Georgia,\'Times New Roman\',serif;font-size:0.95rem;color:#3a4a5c;line-height:1.75;"';
   const A = 'style="color:#1A3A5C;"';
   const pref = LANG_URL[lang] ? `/${LANG_URL[lang]}` : '';
-  const v = (p: string) => `${pref}/${p}`;
+  const v = (p: string) => (p ? `${pref}/${p}` : (pref || '/'));
   const a = (href: string, texto: string) => `<a href="${href}" ${A}>${texto}</a>`;
   const p = (txt: string) => `<p ${P}>${txt}</p>`;
   const li = (txt: string) => `<li>${txt}</li>`;
@@ -706,7 +706,7 @@ function cuerpoVista(lang: Lang, key: string): string {
 // salientes oficiales a las páginas sin ninguno (React lo reemplaza al hidratar).
 function pieEnlacesHtml(lang: Lang): string {
   const pref = LANG_URL[lang] ? `/${LANG_URL[lang]}` : '';
-  const v = (p: string) => `${pref}/${p}`;
+  const v = (p: string) => (p ? `${pref}/${p}` : (pref || '/'));
   const A = 'style="color:#1A3A5C;"';
   const P = 'style="max-width:44rem;margin:0 auto 0.4rem;padding:0 1.5rem;font-family:Georgia,\'Times New Roman\',serif;font-size:0.8rem;color:#5a6a7c;line-height:1.9;text-align:center;"';
   const items: Record<Lang, [string, string][]> = {

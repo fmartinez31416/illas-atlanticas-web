@@ -763,7 +763,7 @@ En la actualidad, la Isla de Sálvora forma parte del **Parque Nacional Marítim
   },
   {
     id: '2',
-    slug: 'la-ilusion-de-la-linea-recta-cartografia-aguiño-a-lanzada',
+    slug: 'la-ilusion-de-la-linea-recta-cartografia-aguino-a-lanzada',
     cover: 'https://illasatlanticasatico.es/laminas/cartografia-linea-recta_v.webp',
     coverSquare: 'https://illasatlanticasatico.es/laminas/cartografia-linea-recta_c.webp',
     category: 'Cartografía & Territorio',
@@ -800,7 +800,7 @@ El trayecto real entre Aguiño y O Grove o A Lanzada se sitúa entre los **75 y 
   },
   {
     id: '3',
-    slug: 'percebe-bravura-rompiente-aguiño-tabla-salmuera',
+    slug: 'percebe-bravura-rompiente-aguino-tabla-salmuera',
     cover: 'https://illasatlanticasatico.es/laminas/percebe-bajos_v.webp',
     coverSquare: 'https://illasatlanticasatico.es/laminas/percebe-bajos_c.webp',
     category: 'Tratado de Producto & Lonja',
@@ -919,7 +919,7 @@ Comprender el microclima de Aguiño no es solo una curiosidad técnica; es una d
 Sentarse en la terraza frente a las bateas al atardecer, bajo un cielo abierto que los telediarios daban por perdido, es el mejor recordatorio de que en el Atlántico, la verdad meteorológica siempre la dicta el mar.
     
 
-**Sigue leyendo:** [Atalaia, el planificador](/planificador) y [la trampa de A Lanzada](/bitacora/la-ilusion-de-la-linea-recta-cartografia-aguiño-a-lanzada). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`
+**Sigue leyendo:** [Atalaia, el planificador](/planificador) y [la trampa de A Lanzada](/bitacora/la-ilusion-de-la-linea-recta-cartografia-aguino-a-lanzada). Para dormir frente a la ría de Arousa, [reserva directa sin comisiones](https://beds24.com/booking2.php?propid=349411&lang=es).`
   },
   {
     id: '6',
@@ -960,7 +960,7 @@ Navieras: la empresa local **Mar de Aguiño** (mardeaguiño.es) opera travesías
 
 ### La lonja y el percebe: el oficio, en vivo
 
-La lonja de Aguiño está a unos 350 metros del pueblo —cuatro minutos a pie— y su fama la ganan los percebes: la de Aguiño es una de las cofradías más reconocidas de Galicia en este marisco, gestionado hoy con planes de explotación que cuidan el recurso. Desde el muelle se ve el oficio en directo: los percebeiros salen al mar según marca la marea y vuelven con la captura, que entra en la lonja para su subasta entre profesionales. La subasta en sí no es visitable; lo que sí se ve, y se entiende, es el pulso de una lonja pequeña que espera a su flota. El [oficio del percebe](/bitacora/percebe-bravura-rompiente-aguiño-tabla-salmuera) tiene crónica propia en esta bitácora.
+La lonja de Aguiño está a unos 350 metros del pueblo —cuatro minutos a pie— y su fama la ganan los percebes: la de Aguiño es una de las cofradías más reconocidas de Galicia en este marisco, gestionado hoy con planes de explotación que cuidan el recurso. Desde el muelle se ve el oficio en directo: los percebeiros salen al mar según marca la marea y vuelven con la captura, que entra en la lonja para su subasta entre profesionales. La subasta en sí no es visitable; lo que sí se ve, y se entiende, es el pulso de una lonja pequeña que espera a su flota. El [oficio del percebe](/bitacora/percebe-bravura-rompiente-aguino-tabla-salmuera) tiene crónica propia en esta bitácora.
 
 El percebe tiene aquí también su fiesta: la **Festa do Percebe** se celebra en el puerto el último fin de semana de julio, con degustación y el orgullo de un producto que no admite atajos.
 
@@ -986,7 +986,7 @@ Verano: barcos a las islas en temporada, playas y la Festa do Percebe a finales 
 
 ### Para seguir leyendo
 
-Los [faros de la bocana](/bitacora/faros-boca-ria-salvora-corrubedo-ons), el [oficio del percebe](/bitacora/percebe-bravura-rompiente-aguiño-tabla-salmuera), [Corrubedo en invierno](/bitacora/corrubedo-en-invierno) o [las dos orillas de la ría](/bitacora/dos-orillas-ria-arousa) tienen crónica propia en esta bitácora, igual que [la leyenda de Julio César en las Cíes](/bitacora/julio-cesar-cies-leyenda-herminios). La guía [Dónde comer en el Barbanza](/gastronomia) revisa sitio a sitio la mesa de la comarca, con reseñas verificadas. Y para la mesa, [la guía del vino de Galicia](/vinos). Para dormir en la zona, la casa publica su [guía del alquiler vacacional en Ribeira](/bitacora/alquiler-vacacional-ribeira).
+Los [faros de la bocana](/bitacora/faros-boca-ria-salvora-corrubedo-ons), el [oficio del percebe](/bitacora/percebe-bravura-rompiente-aguino-tabla-salmuera), [Corrubedo en invierno](/bitacora/corrubedo-en-invierno) o [las dos orillas de la ría](/bitacora/dos-orillas-ria-arousa) tienen crónica propia en esta bitácora, igual que [la leyenda de Julio César en las Cíes](/bitacora/julio-cesar-cies-leyenda-herminios). La guía [Dónde comer en el Barbanza](/gastronomia) revisa sitio a sitio la mesa de la comarca, con reseñas verificadas. Y para la mesa, [la guía del vino de Galicia](/vinos). Para dormir en la zona, la casa publica su [guía del alquiler vacacional en Ribeira](/bitacora/alquiler-vacacional-ribeira).
 
 *Fuentes: Parque Nacional das Illas Atlánticas (illasatlanticas.gal); Consellería do Mar — DOG (vedas y planes de explotación); Decreto 139/1992 (Parque Natural de Corrubedo); Concello de Ribeira; naviera Mar de Aguiño; observaciones del propietario (fuente primaria local).*
 
@@ -1187,7 +1187,7 @@ Quien bebe la copa y cierra los ojos puede saborearlo todo: la abadía de piedra
     slug: 'alquiler-vacacional-aguino',
     category: 'Guías & Entorno',
     title: 'Alquiler vacacional en Aguiño: ático frente a la ría para parejas',
-    excerpt: 'La perpendicular de la terraza cruza la ría hasta O Grove; a la derecha, Noro, Sálvora y Ons. Ático de 230 m² con suite, hidromasaje y tres baños, desde 95 €/noche para dos.',
+    excerpt: 'La terraza mira a la ría y a O Grove; a la derecha, Noro, Sálvora y Ons. Ático de 230 m² con suite, hidromasaje y tres baños, desde 95 €/noche.',
     readTime: '3 min de lectura',
     date: 'Diciembre 2026',
     author: 'Cuaderno Atlántico',
@@ -1266,7 +1266,7 @@ export const REL: Record<string, string> = {
   '1': "### Para seguir leyendo\n\n- [**la leyenda de la sirena de Sálvora**](/bitacora/sirena-salvora-leyenda-marino-o-almacen)\n- [**los faros de la bocana**](/bitacora/faros-boca-ria-salvora-corrubedo-ons)\n- [**los tesoros de Rande**](/bitacora/tesoros-rande-drake-galeon-cies)\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)",
   '2': "### Para seguir leyendo\n\n- [**las dos orillas de la ría de Arousa**](/bitacora/dos-orillas-ria-arousa)\n- [**la falacia del mapa del tiempo**](/bitacora/falacia-mapa-tiempo-modelos-neuronales-aguino)\n- [**Cortegada, la isla del lauredal**](/bitacora/cortegada-isla-rey-lauredal-europa)",
   '3': "### Para seguir leyendo\n\n- [**el cultivo del mejillón en las bateas**](/bitacora/cultivo-mejillon-ria-arousa-dinamica-bateas)\n- [**la mariscada de invierno en la ría de Arousa**](/bitacora/mariscada-invierno-ria-arousa)\n- [**dónde comer en el Barbanza**](/gastronomia)",
-  '4': "### Para seguir leyendo\n\n- [**el percebe de los bajos de Aguiño**](/bitacora/percebe-bravura-rompiente-aguiño-tabla-salmuera)\n- [**dónde comer en el Barbanza**](/gastronomia)",
+  '4': "### Para seguir leyendo\n\n- [**el percebe de los bajos de Aguiño**](/bitacora/percebe-bravura-rompiente-aguino-tabla-salmuera)\n- [**dónde comer en el Barbanza**](/gastronomia)",
   '6': "### Para seguir leyendo\n\n- [**los faros de la bocana**](/bitacora/faros-boca-ria-salvora-corrubedo-ons)\n- [**la leyenda de la sirena de Sálvora**](/bitacora/sirena-salvora-leyenda-marino-o-almacen)\n- [**la mariscada de invierno en la ría de Arousa**](/bitacora/mariscada-invierno-ria-arousa)\n- [**dónde comer en el Barbanza**](/gastronomia)",
   '7': "### Para seguir leyendo\n\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)\n- [**escribir en Aguiño**](/bitacora/escribir-en-aguino)\n- [**volver a tener equipo**](/bitacora/volver-a-tener-equipo)",
   '8': "### Para seguir leyendo\n\n- [**la guía del Parque Nacional y sus islas**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)\n- [**el naufragio del Santa Isabel**](/bitacora/salvora-tragedia-santa-isabel-parque-nacional)\n- [**las dos orillas de la ría de Arousa**](/bitacora/dos-orillas-ria-arousa)",
@@ -1281,10 +1281,10 @@ export const REL: Record<string, string> = {
   '17': "### Para seguir leyendo\n\n- [**escribir en Aguiño**](/bitacora/escribir-en-aguino)\n- [**la casa que lee el mar**](/bitacora/casa-lee-el-mar-ingenieria-interna-alojamiento-salvora)",
   '18': "### Para seguir leyendo\n\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)\n- [**la casa que lee el mar**](/bitacora/casa-lee-el-mar-ingenieria-interna-alojamiento-salvora)\n- [**volver a tener equipo**](/bitacora/volver-a-tener-equipo)",
   '20': "### Para seguir leyendo\n\n- [**la guía del Parque Nacional**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)\n- [**las dos orillas de la ría de Arousa**](/bitacora/dos-orillas-ria-arousa)",
-  '21': "### Para seguir leyendo\n\n- [**la centolla de la ría de Arousa: temporada**](/bitacora/centolla-temporada-ria-arousa)\n- [**el oficio del percebe**](/bitacora/percebe-bravura-rompiente-aguiño-tabla-salmuera)\n- [**la guía del vino de Galicia**](/vinos)",
+  '21': "### Para seguir leyendo\n\n- [**la centolla de la ría de Arousa: temporada**](/bitacora/centolla-temporada-ria-arousa)\n- [**el oficio del percebe**](/bitacora/percebe-bravura-rompiente-aguino-tabla-salmuera)\n- [**la guía del vino de Galicia**](/vinos)",
   '22': "### Para seguir leyendo\n\n- [**la mariscada de invierno en la ría de Arousa**](/bitacora/mariscada-invierno-ria-arousa)\n- [**las bateas: el cultivo del mejillón**](/bitacora/cultivo-mejillon-ria-arousa-dinamica-bateas)\n- [**dónde comer en el Barbanza**](/gastronomia)\n- [**el Índice G: cómo puntuamos la gastronomía**](/bitacora/indice-atlantico-como-puntuamos-gastronomia-barbanza)",
-  '23': "### Para seguir leyendo\n\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)\n- [**Corrubedo en invierno**](/bitacora/corrubedo-en-invierno)\n- [**la ilusión de la línea recta**](/bitacora/la-ilusion-de-la-linea-recta-cartografia-aguiño-a-lanzada)\n- [**la mariscada de invierno en la ría de Arousa**](/bitacora/mariscada-invierno-ria-arousa)\n- [**la guía del vino de Galicia**](/vinos)",
-  'la-falacia-del-mapa-del-tiempo-microclima-aguiño': "### Para seguir leyendo\n\n- [**la casa que lee el mar**](/bitacora/casa-lee-el-mar-ingenieria-interna-alojamiento-salvora)\n- [**la ilusión de la línea recta**](/bitacora/la-ilusion-de-la-linea-recta-cartografia-aguiño-a-lanzada)",
+  '23': "### Para seguir leyendo\n\n- [**qué ver en Aguiño**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)\n- [**Corrubedo en invierno**](/bitacora/corrubedo-en-invierno)\n- [**la ilusión de la línea recta**](/bitacora/la-ilusion-de-la-linea-recta-cartografia-aguino-a-lanzada)\n- [**la mariscada de invierno en la ría de Arousa**](/bitacora/mariscada-invierno-ria-arousa)\n- [**la guía del vino de Galicia**](/vinos)",
+  'la-falacia-del-mapa-del-tiempo-microclima-aguiño': "### Para seguir leyendo\n\n- [**la casa que lee el mar**](/bitacora/casa-lee-el-mar-ingenieria-interna-alojamiento-salvora)\n- [**la ilusión de la línea recta**](/bitacora/la-ilusion-de-la-linea-recta-cartografia-aguino-a-lanzada)",
   '24': "### Para seguir leyendo\n\n- [**la guía del vino de Galicia**](/vinos)\n- [**la mariscada de invierno en la ría de Arousa**](/bitacora/mariscada-invierno-ria-arousa)\n- [**las dos orillas de la ría de Arousa**](/bitacora/dos-orillas-ria-arousa)\n- [**el Índice G: cómo puntuamos la gastronomía**](/bitacora/indice-atlantico-como-puntuamos-gastronomia-barbanza)",
   '25': "### Para seguir leyendo\n\n- [**la guía del alquiler vacacional en Ribeira**](/bitacora/alquiler-vacacional-ribeira)\n- [**qué ver en Aguiño y las Islas Atlánticas**](/bitacora/guia-aguino-parque-nacional-illas-atlanticas)\n- [**dónde comer en el Barbanza**](/gastronomia)",
 };

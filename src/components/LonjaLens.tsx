@@ -15,7 +15,7 @@ interface LonjaLensProps {
 
 // Especies con historia completa en el Cuaderno de Bitácora
 const ARTICULOS_POR_ESPECIE: Record<string, string> = {
-  percebe: 'percebe-bravura-rompiente-aguiño-tabla-salmuera',
+  percebe: 'percebe-bravura-rompiente-aguino-tabla-salmuera',
 };
 
 // Datos en vivo de la lonja (lonxasgalegas40.gal)
