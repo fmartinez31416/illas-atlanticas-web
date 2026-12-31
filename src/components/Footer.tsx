@@ -119,7 +119,7 @@ export function Footer({ onOpenLegal }: FooterProps) {
               </span>
             </div>
             <p className="text-xs text-stone-100 font-light leading-relaxed">
-              {t("Exclusivo ático en primera línea sobre el puerto de Aguiño. Calificación 9,5 sobre 10 con terraza panorámica sobre la ría: O Grove enfrente y Sálvora y Ons a la derecha.")}
+              {t("Exclusivo ático en primera línea sobre el puerto de Aguiño. Calificación 9,4 sobre 10 con terraza panorámica sobre la ría: O Grove enfrente y Sálvora y Ons a la derecha.")}
             </p>
 
             <div className="pt-2">
